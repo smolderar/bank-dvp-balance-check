@@ -1,7 +1,7 @@
 // Opens the Enygma testnet app in a headless browser as one test bank and runs the app's own client from there.
 // Testnet only: the wallet below refuses any other chain.
 import { chromium } from "playwright";
-import { JsonRpcProvider, Wallet, concat, getBytes, keccak256, toBeHex, toUtf8Bytes } from "ethers";
+import { JsonRpcProvider, TypedDataEncoder, Wallet, concat, getBytes, keccak256, toBeHex, toUtf8Bytes } from "ethers";
 
 export const APP = "https://enygma-testnet.rayls.com/";
 export const RPC = "https://testnet-rpc.rayls.com";
@@ -45,7 +45,9 @@ async function walletRpc(wallet, seen, { method, params = [] }) {
       if (typed.domain?.chainId !== undefined && Number(typed.domain.chainId) !== CHAIN_ID)
         throw new Error("refused: not the Rayls testnet");
       const { EIP712Domain, ...types } = typed.types;
-      return wallet.signTypedData(typed.domain, types, typed.message);
+      const domain = TypedDataEncoder.hashStruct("EIP712Domain", { EIP712Domain }, typed.domain);
+      const message = TypedDataEncoder.hashStruct(typed.primaryType, types, typed.message);
+      return wallet.signingKey.sign(keccak256(concat(["0x1901", domain, message]))).serialized;
     }
     case "eth_sendTransaction": {
       const { to, data, value } = params[0];
