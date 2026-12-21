@@ -1,0 +1,221 @@
+{
+  "chainId": 7295799,
+  "accounts": {
+    "bank-a": {
+      "username": "testbank_a",
+      "address": "0xc57C6783CaBE3BC06f6ed66CA0e57D162AFf933C",
+      "shielded": {
+        "USDr": "0.0000",
+        "RLS": "2001.4800",
+        "tBOND": "37.3100",
+        "tCASH": "1000.0000"
+      }
+    },
+    "bank-b": {
+      "username": "testbank_b",
+      "address": "0xF61d8C20CbBe926D850893F92e4FEceb5230Efc3",
+      "shielded": {
+        "USDr": "0.0000",
+        "RLS": "2128.4400",
+        "tCASH": "4120.7700",
+        "tBOND": "10.0000"
+      }
+    },
+    "treasury": {
+      "username": "testbank_vault",
+      "address": "0x8D80d86cD4B12c317034Fcdf7077F6Ff8aC8873A",
+      "shielded": {
+        "USDr": "0.0000",
+        "RLS": "1731.8800",
+        "tBOND": "499952.6900",
+        "tCASH": "499994879.2300"
+      }
+    },
+    "outsider": {
+      "username": "testbank_c",
+      "address": "0x50e2044c1299fC2Ef8bdB7fce9bc3E5028cE0Cce",
+      "shielded": {
+        "USDr": "0.0000",
+        "RLS": "2283.0000",
+        "tBOND": "0.0000",
+        "tCASH": "0.0000"
+      }
+    }
+  },
+  "tokens": {
+    "tBOND": {
+      "address": "0xF8f72017BF56a06ab441f0f916f97D85848f77C5",
+      "name": "Test Bond",
+      "symbol": "tBOND",
+      "decimals": 18,
+      "deposit": "permit",
+      "creationTx": "0x237a9e7d1eb8b2c880154129a525f45a102cf23a61e7b1e2ba0c498941550ad1",
+      "stablecoin": false,
+      "gasToken": false,
+      "publicRemainder": "0",
+      "shieldTx": "0x6b2ec8776700b0475a3af21c15c50f0e532b3c90b00724b5223f5eacfbc9607d"
+    },
+    "tCASH": {
+      "address": "0x1f3FD81de01D0BF13e4fE712E6D5d34347cb5aD7",
+      "name": "Test Cash",
+      "symbol": "tCASH",
+      "decimals": 18,
+      "deposit": "permit",
+      "creationTx": "0xc1e47447825e37a980951afd2870ed5f2977b9fee5c14218c30cc656384527ac",
+      "stablecoin": false,
+      "gasToken": false,
+      "publicRemainder": "0",
+      "shieldTx": "0x9b210ce5e0035fffc0f63ddd8019888df00cb5a29ffcf747133cfe6e64e8113d"
+    }
+  },
+  "steps": [
+    {
+      "at": "2026-12-21T22:27:18Z",
+      "what": "stopped: page.waitForFunction: EvalError: Refused to evaluate a string as JavaScript because 'unsafe-eval' is not an allowed source of script in the following Content Security Policy directive: \"script-src 'self' 'wasm-unsafe-eval'\".\n\n    at eval (<anonymous>)\n    at predicate (eval at evaluate (:234:30), <anonymous>:11:37)\n    at next (eval at evaluate (:234:30), <anonymous>:32:31)"
+    },
+    {
+      "at": "2026-12-21T22:28:24Z",
+      "what": "bank-a: public test RLS from the faucet"
+    },
+    {
+      "at": "2026-12-21T22:28:29Z",
+      "what": "stopped: bank-a: RelayRevertedError: The contract function \"forward\" reverted with the following signature:\n0xfb8f41b2",
+      "progress": [
+        "preparing",
+        "signing"
+      ]
+    },
+    {
+      "at": "2026-12-21T22:30:02Z",
+      "what": "bank-a: registered as @testbank_a",
+      "tx": "0x2faed0a9c4c80ec61f0cbbeba9517b684c5b1a485e7a568272117f69b8720447"
+    },
+    {
+      "at": "2026-12-21T22:30:14Z",
+      "what": "bank-b: public test RLS from the faucet"
+    },
+    {
+      "at": "2026-12-21T22:30:21Z",
+      "what": "bank-b: registered as @testbank_b",
+      "tx": "0xc14fec3fb53f94a3473d3a6d6b3027ada54674a83109c373b6d18936101055ab"
+    },
+    {
+      "at": "2026-12-21T22:30:32Z",
+      "what": "treasury: public test RLS from the faucet"
+    },
+    {
+      "at": "2026-12-21T22:30:39Z",
+      "what": "treasury: registered as @testbank_vault",
+      "tx": "0x064572b001c89618e229b0563a4955902cbd71537865e06b7b8709dca0c8998f"
+    },
+    {
+      "at": "2026-12-21T22:30:51Z",
+      "what": "outsider: public test RLS from the faucet"
+    },
+    {
+      "at": "2026-12-21T22:30:58Z",
+      "what": "outsider: registered as @testbank_c",
+      "tx": "0x0ada8991523a03ce30b036797dc6779ad0e926fbcd76f146e87b7cad2c75fe69"
+    },
+    {
+      "at": "2026-12-21T22:33:00Z",
+      "what": "stopped: timed out: shielded RLS"
+    },
+    {
+      "at": "2026-12-21T22:35:24Z",
+      "what": "treasury: created tBOND",
+      "tx": "0x237a9e7d1eb8b2c880154129a525f45a102cf23a61e7b1e2ba0c498941550ad1"
+    },
+    {
+      "at": "2026-12-21T22:35:28Z",
+      "what": "treasury: created tCASH",
+      "tx": "0xc1e47447825e37a980951afd2870ed5f2977b9fee5c14218c30cc656384527ac"
+    },
+    {
+      "at": "2026-12-21T22:35:28Z",
+      "what": "stopped: treasury: InsufficientPublicBalanceError: The public tBOND balance is 1000000000000000000000000 base units.",
+      "progress": [
+        "preparing"
+      ]
+    },
+    {
+      "at": "2026-12-21T22:37:23Z",
+      "what": "treasury: shielded 500000 tBOND",
+      "tx": "0x6b2ec8776700b0475a3af21c15c50f0e532b3c90b00724b5223f5eacfbc9607d"
+    },
+    {
+      "at": "2026-12-21T22:37:26Z",
+      "what": "stopped: treasury: RelayRevertedError: The contract function \"forward\" reverted with the following signature:\n0x1d8af046",
+      "progress": [
+        "preparing",
+        "signing"
+      ]
+    },
+    {
+      "at": "2026-12-21T22:39:39Z",
+      "what": "treasury: shielded 500000000 tCASH",
+      "tx": "0x9b210ce5e0035fffc0f63ddd8019888df00cb5a29ffcf747133cfe6e64e8113d"
+    },
+    {
+      "at": "2026-12-21T22:39:42Z",
+      "what": "bank-a: shielded 2283.0000 RLS for gas",
+      "tx": "0xda8747578b680031709f8e1e254c205f4079f8ff59cd7a1245a580fd78652646"
+    },
+    {
+      "at": "2026-12-21T22:39:45Z",
+      "what": "bank-b: shielded 2283.0000 RLS for gas",
+      "tx": "0x6abe5d90a8a12add499ddf0bba5f4dc58704e2ecd7c07f380e88b3b88c0f02a3"
+    },
+    {
+      "at": "2026-12-21T22:39:47Z",
+      "what": "treasury: shielded 2041.0000 RLS for gas",
+      "tx": "0x5124c8d5e590fd06c79323dc1d520827b54b41f7ebb90703a504ceea127b39a9"
+    },
+    {
+      "at": "2026-12-21T22:39:50Z",
+      "what": "outsider: shielded 2283.0000 RLS for gas",
+      "tx": "0xf6f9a8651cc0be042e26bf792f9c448cbb151e0426faf306fe53893232335507"
+    },
+    {
+      "at": "2026-12-21T22:45:51Z",
+      "what": "stopped: bank-a: RelayerRejectedError: The faucet gives again in 163 min.",
+      "progress": []
+    },
+    {
+      "at": "2026-12-21T22:47:24Z",
+      "what": "bank-a: test USDr for public steps",
+      "tx": "0x9a182659c3591194e3c406be03225386ff0a8a5cfbe7214db5f75d09f881ee5e"
+    },
+    {
+      "at": "2026-12-21T22:47:30Z",
+      "what": "bank-b: test USDr for public steps",
+      "tx": "0x22210901258523016bbbdccd6102ed245ba16da8d0ae1fddf8676a3230573a2a"
+    },
+    {
+      "at": "2026-12-21T22:47:35Z",
+      "what": "treasury: test USDr for public steps",
+      "tx": "0xc487bb35d8399da6c84285193466bbcab131b77b8035c8ae3aeb0cb53780fec3"
+    },
+    {
+      "at": "2026-12-21T22:47:40Z",
+      "what": "outsider: test USDr for public steps",
+      "tx": "0xfae77892f465296ce2e3db8b79a117c7bd7cee36deb703a1e7c8487e03213be2"
+    },
+    {
+      "at": "2026-12-21T22:47:45Z",
+      "what": "treasury: deployed PublicDvp",
+      "tx": "0x0096b90f19e55555bc686959992faef16a3aded82c2a5244578298511c541570"
+    },
+    {
+      "at": "2026-12-21T22:47:50Z",
+      "what": "bank-a: allowed PublicDvp to move its test tBOND",
+      "tx": "0xc30871580aea559b9e418fdcadba499d8bbcdce18fa09527659115e32822529d"
+    },
+    {
+      "at": "2026-12-21T22:47:55Z",
+      "what": "bank-b: allowed PublicDvp to move its test tCASH",
+      "tx": "0x8718e99903c7605a2fda8d678dcd23565b8378e6c7474dcf11c547c7b1f3e965"
+    }
+  ],
+  "publicDvp": "0xBDA3dB4be850B2F74831715dd360e869b00d4441"
+}
