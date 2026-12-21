@@ -175,6 +175,11 @@
       "at": "2026-12-21T22:39:50Z",
       "what": "outsider: shielded 2283.0000 RLS for gas",
       "tx": "0xf6f9a8651cc0be042e26bf792f9c448cbb151e0426faf306fe53893232335507"
+    },
+    {
+      "at": "2026-12-21T22:45:51Z",
+      "what": "stopped: bank-a: RelayerRejectedError: The faucet gives again in 163 min.",
+      "progress": []
     }
   ]
 }
