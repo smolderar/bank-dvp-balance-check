@@ -1,0 +1,90 @@
+📝 Recorded proxy: 0x4826533B4897376654Bb4d4AD88B7faFD0C98528
+💾 Saved manifest: .openzeppelin/unknown-12348.json
+📝 Recorded implementation: 0x70e0bA845a1A0F2DA3359C97E0285013525FFC49
+   Layout hash: 4f53cda18c2baa0c...
+   Storage slots: 0
+💾 Saved manifest: .openzeppelin/unknown-12348.json
+       ✅ Manifest recording complete (16ms)
+  ✅ Batch complete - 1 contracts deployed in 2568ms
+  ✓ RaylsAccessManagerV1 deployed at 0x4826533B4897376654Bb4d4AD88B7faFD0C98528
+📋 STEP 2: DEPLOYING CONTRACTS IN BATCHES
+📦 BATCH 1 (COMBINED): Registries + RN Independent Contracts
+  📦 Deploying batch of 4 contracts...
+    📦 Deploying 4 UUPS proxies in PARALLEL...
+       🔍 Phase 0: Validating 4 contracts IN PARALLEL...
+    ✅ DeploymentProxyRegistryV1: UUPS validation passed
+    ✅ DeploymentProxyRegistryV1: Storage safety checks passed
+    ✅ RNMessageExecutorV1: UUPS validation passed
+    ✅ RNMessageExecutorV1: Storage safety checks passed
+    ✅ RNMessageDispatcherV1: UUPS validation passed
+    ✅ RNMessageDispatcherV1: Storage safety checks passed
+    ✅ RNUserGovernanceV1: UUPS validation passed
+    ✅ RNUserGovernanceV1: Storage safety checks passed
+       ✅ Validation complete (64ms)
+       🔧 Phase 1: Preparing 4 factories...
+       ✅ Factories ready (75ms)
+       🔧 Phase 2: Deploying 4 implementations IN PARALLEL...
+  🎫 Allocated nonce: 42
+         [1/4] Submitting impl DeploymentProxyRegistry (nonce 42)...
+  🎫 Allocated nonce: 43
+         [2/4] Submitting impl RNUserGovernance (nonce 43)...
+  🎫 Allocated nonce: 44
+         [3/4] Submitting impl RNMessageExecutor (nonce 44)...
+  🎫 Allocated nonce: 45
+         [4/4] Submitting impl RNMessageDispatcher (nonce 45)...
+       🔧 Phase 2b: Waiting for 4 impls to mine...
+         [3] ✓ Impl RNMessageExecutor mined at 0x8f86403A4DE0BB5791fa46B8e795C547942fE4Cf
+         [1] ✓ Impl DeploymentProxyRegistry mined at 0x99bbA657f2BbC93c02D617f8bA121cB8Fc104Acf
+         [4] ✓ Impl RNMessageDispatcher mined at 0x9d4454B023096f34B160D6B654540c56A1F81688
+         [2] ✓ Impl RNUserGovernance mined at 0x0E801D84Fa97b50751Dbf25036d067dCf18858bF
+       ✅ All impls deployed (1046ms)
+       🔧 Phase 3: Deploying 4 proxies IN PARALLEL...
+  🎫 Allocated nonce: 46
+         [1/4] Submitting proxy DeploymentProxyRegistry (nonce 46)...
+  🎫 Allocated nonce: 47
+         [2/4] Submitting proxy RNUserGovernance (nonce 47)...
+  🎫 Allocated nonce: 48
+         [3/4] Submitting proxy RNMessageExecutor (nonce 48)...
+  🎫 Allocated nonce: 49
+         [4/4] Submitting proxy RNMessageDispatcher (nonce 49)...
+       🔧 Phase 3b: Waiting for 4 proxies to mine...
+         [1] ✓ Proxy DeploymentProxyRegistry mined at 0x5eb3Bc0a489C5A8288765d2336659EbCA68FCd00
+         [2] ✓ Proxy RNUserGovernance mined at 0x36C02dA8a0983159322a80FFE9F24b1acfF8B570
+         [3] ✓ Proxy RNMessageExecutor mined at 0x809d550fca64d94Bd9F66E60752A544199cfAC3D
+         [4] ✓ Proxy RNMessageDispatcher mined at 0x4c5859f0F772848b2D91F1D83E2Fe57935348029
+       ✅ All proxies deployed (1530ms)
+       🎯 TOTAL: 2651ms for 4 proxies
+       📝 Recording 4 deployments to manifest...
+📝 Recorded proxy: 0x5eb3Bc0a489C5A8288765d2336659EbCA68FCd00
+💾 Saved manifest: .openzeppelin/unknown-12348.json
+📝 Recorded implementation: 0x99bbA657f2BbC93c02D617f8bA121cB8Fc104Acf
+   Layout hash: 091ab4362d429225...
+   Storage slots: 2
+💾 Saved manifest: .openzeppelin/unknown-12348.json
+📝 Recorded proxy: 0x36C02dA8a0983159322a80FFE9F24b1acfF8B570
+💾 Saved manifest: .openzeppelin/unknown-12348.json
+ℹ️  Implementation with same layout already recorded
+📝 Recorded proxy: 0x809d550fca64d94Bd9F66E60752A544199cfAC3D
+💾 Saved manifest: .openzeppelin/unknown-12348.json
+📝 Recorded implementation: 0x8f86403A4DE0BB5791fa46B8e795C547942fE4Cf
+   Layout hash: 00cd5d81c2a81da6...
+   Storage slots: 5
+💾 Saved manifest: .openzeppelin/unknown-12348.json
+📝 Recorded proxy: 0x4c5859f0F772848b2D91F1D83E2Fe57935348029
+💾 Saved manifest: .openzeppelin/unknown-12348.json
+📝 Recorded implementation: 0x9d4454B023096f34B160D6B654540c56A1F81688
+   Layout hash: 4756e5a4f1695d6c...
+   Storage slots: 1
+💾 Saved manifest: .openzeppelin/unknown-12348.json
+       ✅ Manifest recording complete (94ms)
+  ✅ Batch complete - 4 contracts deployed in 2745ms
+📋  RN System
+📦 BATCH 2: Rayls Node Dependent Contracts
+An unexpected error occurred:
+Error: PUBLIC_CHAIN_ID not set
+    at deployRaylsNodeSystemBatch (/parfin/rayls-privacy-contracts/hardhat/tasks/deploy/privacy-node-batches.ts:40:24)
+    at SimpleTaskDefinition.action (/parfin/rayls-privacy-contracts/hardhat/tasks/deploy/privacy-node.ts:164:39)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async Environment._runTaskDefinition (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:351:14)
+    at async Environment.run (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:184:14)
+    at async main (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/cli/cli.ts:325:7)

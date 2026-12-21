@@ -1,1 +1,13 @@
-service "contracts" is not running
+🔨 Running forge build...
+⏱️  Compilation Timing Summary:
+   1. Forge build:           0.27s (no changes)
+   2. Artifact conversion:   skipped (cached)
+   3. TypeChain generation:  skipped (cached)
+   ────────────────────────────────────
+   Total:                    0.29s
+An unexpected error occurred:
+Error: TokenRegistry address not found. Set PRIVACY_NODE_A_TOKEN_REGISTRY_ADDRESS environment variable
+    at SimpleTaskDefinition.approveAllPnTokens [as action] (/parfin/rayls-privacy-contracts/hardhat/tasks/tokens/approveAllTokens.ts:50:11)
+    at async Environment._runTaskDefinition (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:351:14)
+    at async Environment.run (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:184:14)
+    at async main (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/cli/cli.ts:325:7)

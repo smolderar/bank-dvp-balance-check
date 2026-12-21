@@ -1,1 +1,18 @@
-service "contracts" is not running
+undefined
+An unexpected error occurred:
+TypeError: invalid value for Contract target (argument="target", value=null, code=INVALID_ARGUMENT, version=6.17.0)
+    at makeError (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/utils/errors.ts:691:21)
+    at assert (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/utils/errors.ts:719:25)
+    at assertArgument (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/utils/errors.ts:731:5)
+    at new BaseContract (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/contract/contract.ts:686:23)
+    at new Contract (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/contract/contract.ts:1120:1)
+    at getContractAtFromArtifact (/parfin/rayls-privacy-contracts/node_modules/@nomicfoundation/hardhat-ethers/src/internal/helpers.ts:426:18)
+    at getContractAt (/parfin/rayls-privacy-contracts/node_modules/@nomicfoundation/hardhat-ethers/src/internal/helpers.ts:334:12)
+    at async PrivateHub.getContractAt (/parfin/rayls-privacy-contracts/hardhat/test/utils/Constants.ts:106:22)
+    at async PrivateHub.getProxyRegistryDeployment (/parfin/rayls-privacy-contracts/hardhat/test/utils/Constants.ts:164:37)
+    at async PrivateHub.initialize (/parfin/rayls-privacy-contracts/hardhat/test/utils/Constants.ts:156:5) {
+  code: 'INVALID_ARGUMENT',
+  argument: 'target',
+  value: undefined,
+  shortMessage: 'invalid value for Contract target'
+}
