@@ -26,6 +26,8 @@ export async function privateRound({ banks, tokens, targetA, targetB, log, trade
   const deadline = BigInt(Math.floor(Date.now() / 1000) + 86400);
   const offered = await B.offer(a, { to: b.address, give: bond, giveAmount: trade.bonds, get: cash, getAmount: trade.cash, deadline });
   log("offered", offered);
+  // The note under offer was made by the split, so its own transaction is the split.
+  const offeredNote = await B.until("the note under offer", async () => (await B.holdings(a, all)).notes.find((n) => n.locked && n.token === "tBOND" && n.amount === trade.bonds));
   const seenByB = await B.until("the offer at Bank B", async () => (await B.offers(b, all)).find((o) => !o.mine && o.hash === offered.hash));
   const seenByC = (await B.offers(outsider, all)).some((o) => o.hash === offered.hash);
   const bondsBefore = await total(b, all, "tBOND");
@@ -34,7 +36,7 @@ export async function privateRound({ banks, tokens, targetA, targetB, log, trade
   await B.until("settlement", async () => (await total(b, all, "tBOND")) === bondsBefore + trade.bonds);
 
   const txs = { offer: await readTx(offered.hash), accept: await readTx(accepted.hash) };
-  const splitHash = offered.split ? offered.hashes.find((h) => h !== offered.hash) : undefined;
+  const splitHash = offered.split ? offeredNote.hash : undefined;
   if (splitHash) txs.split = await readTx(splitHash);
   const messages = ["split", "offer", "accept"].flatMap((k) => (txs[k] ? sealedMessages(txs[k], k) : []));
   const [byA, byB, byC] = [await B.openSealed(a, messages), await B.openSealed(b, messages), await B.openSealed(outsider, messages)];

@@ -1,2 +1,2 @@
-setup pilot
+setup rounds:0-0
 attempt 1

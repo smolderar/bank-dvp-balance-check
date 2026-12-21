@@ -1,7 +1,7 @@
 name: testnet run
 on:
   push:
-    branches: [dev]
+    branches: [dev, main]
     paths: ["run/job.txt"]
 permissions:
   contents: write
@@ -23,7 +23,9 @@ jobs:
         env:
           TESTNET_SENDER_KEY: ${{ secrets.TESTNET_SENDER_KEY }}
         run: |
-          for s in $(head -1 run/job.txt); do node src/$s.mjs || exit 1; done
+          for s in $(head -1 run/job.txt); do
+            name=${s%%:*}; arg=${s#"$name"}; node src/$name.mjs ${arg#:} || exit 1
+          done
       - name: Commit the results
         run: |
           git config user.name "github-actions[bot]"

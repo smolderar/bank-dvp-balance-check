@@ -171,7 +171,7 @@ export const holdings = (b, tokens = []) =>
       const h = await c.holdings(chainId, address, undefined, a.tokens);
       return {
         balances: h.balances,
-        notes: h.notes.filter((n) => !n.spent && n.amount > 0n).map((n) => ({ token: n.token, amount: n.amount, locked: !!n.locked, commitment: n.commitment })),
+        notes: h.notes.filter((n) => !n.spent && n.amount > 0n).map((n) => ({ token: n.token, amount: n.amount, locked: !!n.locked, commitment: n.commitment, hash: n.hash })),
       };
     },
     { tokens },
@@ -222,6 +222,14 @@ export async function shieldRls(b) {
   const amount = ((held - (fee * 12n) / 10n) / E18) * E18;
   if (amount < 200n * E18) return undefined;
   return { amount, ...(await shield(b, { symbol: "RLS" }, amount, "public")) };
+}
+
+// Test USDr for ordinary public transactions, from the app's faucet (once a day per account).
+export async function publicGas(b) {
+  if ((await provider.getBalance(b.address)) >= E18 / 5n) return undefined;
+  await faucet(b, "stable");
+  await until(`${b.name} test USDr`, async () => (await provider.getBalance(b.address)) >= E18 / 5n);
+  return true;
 }
 
 // Same choice the app's DvP page makes: if no note is exactly the offered amount, split it off first.

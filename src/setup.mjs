@@ -1,5 +1,6 @@
 // One-time setup: four test accounts, two test tokens, shielded test money.
 import fs from "node:fs";
+import { ContractFactory } from "ethers";
 import * as B from "./bank.mjs";
 
 const FILE = "data/setup.json";
@@ -49,6 +50,19 @@ try {
   for (const [id, b] of Object.entries(banks)) {
     const r = await B.again(() => B.shieldRls(b));
     if (r) step(`${id}: shielded ${B.show(r.amount)} RLS for gas`, r);
+  }
+  if (!state.publicDvp) {
+    for (const [id, b] of Object.entries(banks)) if (await B.publicGas(b)) step(`${id}: test USDr from the faucet`);
+    const art = JSON.parse(fs.readFileSync("contracts/PublicDvp.json", "utf8"));
+    const c = await new ContractFactory(art.abi, art.bytecode, t.wallet).deploy();
+    await c.waitForDeployment();
+    state.publicDvp = await c.getAddress();
+    step("treasury: deployed PublicDvp", { hash: c.deploymentTransaction().hash });
+    for (const [id, symbol] of [["bank-a", "tBOND"], ["bank-b", "tCASH"]]) {
+      const tx = await B.erc20(state.tokens[symbol].address, banks[id].wallet).approve(state.publicDvp, 2n ** 256n - 1n);
+      await tx.wait();
+      step(`${id}: allowed PublicDvp to move its test ${symbol}`, tx);
+    }
   }
   await B.sleep(5000);
   for (const [id, b] of Object.entries(banks)) {
