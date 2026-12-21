@@ -1,0 +1,140 @@
+// What happens when a trade does not go to plan, and does the public record change with the size or the asset?
+import fs from "node:fs";
+import { Contract } from "ethers";
+import * as B from "./bank.mjs";
+import { DVP, readTx } from "./chain.mjs";
+import { edit } from "./more.mjs";
+
+const setup = JSON.parse(fs.readFileSync("data/setup.json", "utf8"));
+const [bond, cash] = [B.asToken(setup.tokens.tBOND), B.asToken(setup.tokens.tCASH)];
+const both = [bond, cash];
+const FILE = "data/stress.json";
+const out = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, "utf8")) : {};
+const save = () => fs.writeFileSync(FILE, B.json(out) + "\n");
+const swaps = new Contract(DVP, ["function offerOf(uint256) view returns (tuple(uint256 deadline,uint256 treeNumber,uint256 nullifier,uint256 changeA,uint256 commitA,uint256 revertCommitA,bytes32 takeBackHash))"], B.provider);
+const now = () => BigInt(Math.floor(Date.now() / 1000));
+const held = async (b, t) => (await B.holdings(b, both)).balances[t.symbol] ?? 0n;
+const num = (v) => Number(v / 10n ** 14n) / 1e4;
+const refused = async (run) => {
+  try {
+    const r = await run();
+    return { refused: false, tx: r.hash };
+  } catch (e) {
+    return { refused: true, answer: e.message.replace(/^[\w-]+: /, "").slice(0, 160) };
+  }
+};
+const record = async (hash) => {
+  const t = await readTx(hash);
+  return { hash, block: t.block, ...t.record };
+};
+
+const browser = await B.launch();
+let failed;
+try {
+  const banks = {};
+  for (const id of ["bank-a", "bank-b", "treasury", "outsider"]) banks[id] = await B.openBank(browser, id);
+  const { "bank-a": a, "bank-b": b, treasury: t, outsider: c } = banks;
+  const topUp = async (bank, token, need) => {
+    const has = await held(bank, token);
+    if (has >= need) return;
+    await B.sendPrivately(t, token, bank.address, need - has + B.units(1));
+    await B.until("top-up", async () => (await held(bank, token)) >= need);
+  };
+  const make = async (from, to, give, giveAmount, get, getAmount, seconds = 86400) => {
+    const r = await B.offer(from, { to: to.address, give, giveAmount, get, getAmount, deadline: now() + BigInt(seconds) });
+    const seen = await B.until("the offer", async () => (await B.offers(to, both)).find((o) => !o.mine && o.hash === r.hash));
+    const mine = (await B.offers(from, both)).find((o) => o.mine && o.commitB === seen.commitB);
+    return { r, seen, mine };
+  };
+  await topUp(a, bond, B.units(60));
+  await topUp(b, cash, B.units(2500));
+
+  if (!out.takeBack) {
+    const before = await held(a, bond);
+    const x = await make(a, b, bond, B.units(10), cash, B.units(1000));
+    const stored = await swaps.offerOf(x.seen.commitB);
+    const openForOutsider = (await B.offers(c, both)).some((o) => o.commitB === x.seen.commitB);
+    const back = await B.reclaim(a, x.mine, bond);
+    await B.until("the bonds back", async () => (await held(a, bond)) === before);
+    out.takeBack = {
+      what: "Bank A takes the offer back before Bank B accepts",
+      offer: x.r.hash,
+      contractStores: Object.fromEntries(["deadline", "treeNumber", "nullifier", "changeA", "commitA", "revertCommitA", "takeBackHash"].map((k) => [k, String(stored[k])])),
+      offerVisibleToOutsider: openForOutsider,
+      takeBack: await record(back.hash),
+      bankAHasEverythingBack: (await held(a, bond)) === before,
+      bankBTriesAnyway: await refused(() => B.accept(b, x.seen, cash, bond)),
+    };
+    save();
+  }
+  if (!out.deadline) {
+    const [bondsBefore, cashBefore] = [await held(a, bond), await held(b, cash)];
+    const x = await make(a, b, bond, B.units(10), cash, B.units(1000), 420);
+    await B.sleep(Number(x.seen.deadline - now() + 20n) * 1000);
+    const late = await refused(() => B.accept(b, x.seen, cash, bond));
+    const lateAnyway = await refused(() =>
+      B.inApp(b, async ({ c, who, cap, chainId }, p) => (c.tokens(chainId, [p.cash, p.bond]), c.execute(c.prepareAccept, who, { offer: p.o, give: p.cash, get: p.bond, now: p.o.deadline - 1n }, cap)), { o: x.seen, cash, bond }),
+    );
+    const back = await B.reclaim(a, x.mine, bond);
+    await B.until("the bonds back", async () => (await held(a, bond)) === bondsBefore);
+    out.deadline = {
+      what: "Nobody accepts before the deadline",
+      offer: x.r.hash,
+      deadline: Number(x.seen.deadline),
+      bankBAcceptsLate: late,
+      bankBSkipsTheAppsCheck: lateAnyway,
+      reclaim: await record(back.hash),
+      bankAHasEverythingBack: (await held(a, bond)) === bondsBefore,
+      bankBPaidNothing: (await held(b, cash)) === cashBefore,
+    };
+    save();
+  }
+  if (!out.edit) {
+    const cashHeld = await held(b, cash);
+    const x = await make(a, b, bond, B.units(10), cash, cashHeld + B.units(1000));
+    const tooDear = await refused(() => B.accept(b, x.seen, cash, bond));
+    const statusForA = (await B.offers(a, both)).find((o) => o.mine && o.commitB === x.seen.commitB)?.status;
+    const e = await edit(a, x.mine, { to: b.address, give: bond, giveAmount: B.units(10), get: cash, getAmount: B.units(900), deadline: now() + 86400n });
+    const again = await B.until("the edited offer", async () => (await B.offers(b, both)).find((o) => !o.mine && o.hash === e.hash));
+    const bonds = await held(b, bond);
+    const s = await B.accept(b, again, cash, bond);
+    await B.until("settlement", async () => (await held(b, bond)) === bonds + B.units(10));
+    out.edit = {
+      what: "Bank B can't afford the price, Bank A lowers it, Bank B accepts, then tries to accept again",
+      offer: x.r.hash,
+      bankBTriesToAccept: tooDear,
+      offerStatusAtBankAAfterThat: statusForA,
+      edit: await record(e.hash),
+      accept: await record(s.hash),
+      paid: num(cashHeld - (await held(b, cash))),
+      acceptsTheSameOfferTwice: await refused(() => B.accept(b, again, cash, bond)),
+      acceptsTheOldTerms: await refused(() => B.accept(b, { ...x.seen, get: x.seen.get }, cash, bond)),
+    };
+    save();
+  }
+  out.sizes ??= [];
+  const SIZES = [
+    { name: "1 tBOND for 100 tCASH", from: a, to: b, give: bond, giveAmount: 1, get: cash, getAmount: 100 },
+    { name: "4,000 tBOND for 400,000 tCASH", from: a, to: b, give: bond, giveAmount: 4000, get: cash, getAmount: 400000 },
+    { name: "1,000 tCASH for 10 tBOND (Bank A pays cash)", from: a, to: b, give: cash, giveAmount: 1000, get: bond, getAmount: 10 },
+  ];
+  for (const z of SIZES) {
+    if (out.sizes.some((x) => x.name === z.name)) continue;
+    await topUp(z.from, z.give, B.units(z.giveAmount + 7));
+    await topUp(z.to, z.get, B.units(z.getAmount + 7));
+    const x = await make(z.from, z.to, z.give, B.units(z.giveAmount), z.get, B.units(z.getAmount));
+    const got = await held(z.to, z.give);
+    const s = await B.accept(z.to, x.seen, z.get, z.give);
+    await B.until("settlement", async () => (await held(z.to, z.give)) === got + B.units(z.giveAmount));
+    out.sizes.push({ name: z.name, offer: await record(x.r.hash), accept: await record(s.hash) });
+    save();
+  }
+} catch (e) {
+  failed = e;
+  out.stopped = { at: B.iso(), why: e.message.slice(0, 300), steps: e.steps };
+  console.error(e);
+}
+if (!failed) delete out.stopped;
+save();
+await browser.close();
+process.exit(failed ? 1 : 0);
