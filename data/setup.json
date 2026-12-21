@@ -18,7 +18,24 @@
       "address": "0x50e2044c1299fC2Ef8bdB7fce9bc3E5028cE0Cce"
     }
   },
-  "tokens": {},
+  "tokens": {
+    "tBOND": {
+      "address": "0xF8f72017BF56a06ab441f0f916f97D85848f77C5",
+      "name": "Test Bond",
+      "symbol": "tBOND",
+      "decimals": 18,
+      "deposit": "permit",
+      "creationTx": "0x237a9e7d1eb8b2c880154129a525f45a102cf23a61e7b1e2ba0c498941550ad1"
+    },
+    "tCASH": {
+      "address": "0x1f3FD81de01D0BF13e4fE712E6D5d34347cb5aD7",
+      "name": "Test Cash",
+      "symbol": "tCASH",
+      "decimals": 18,
+      "deposit": "permit",
+      "creationTx": "0xc1e47447825e37a980951afd2870ed5f2977b9fee5c14218c30cc656384527ac"
+    }
+  },
   "steps": [
     {
       "at": "2026-12-21T22:27:18Z",
@@ -71,6 +88,23 @@
     {
       "at": "2026-12-21T22:33:00Z",
       "what": "stopped: timed out: shielded RLS"
+    },
+    {
+      "at": "2026-12-21T22:35:24Z",
+      "what": "treasury: created tBOND",
+      "tx": "0x237a9e7d1eb8b2c880154129a525f45a102cf23a61e7b1e2ba0c498941550ad1"
+    },
+    {
+      "at": "2026-12-21T22:35:28Z",
+      "what": "treasury: created tCASH",
+      "tx": "0xc1e47447825e37a980951afd2870ed5f2977b9fee5c14218c30cc656384527ac"
+    },
+    {
+      "at": "2026-12-21T22:35:28Z",
+      "what": "stopped: treasury: InsufficientPublicBalanceError: The public tBOND balance is 1000000000000000000000000 base units.",
+      "progress": [
+        "preparing"
+      ]
     }
   ]
 }
