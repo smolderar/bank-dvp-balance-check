@@ -160,7 +160,7 @@ export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // ---- what a bank can do, through the app's client ----
 
-export const faucet = (b, kind) => inApp(b, async ({ c, chainId, address }, a) => c.testFaucet.request(chainId, address, a.kind), { kind });
+export const faucet = (b, kind, to = b.address) => inApp(b, async ({ c, chainId }, a) => c.testFaucet.request(chainId, a.to, a.kind), { kind, to });
 export const faucetStatus = (b) => inApp(b, async ({ c, chainId, address }) => c.testFaucet.offers(chainId, address));
 
 export const holdings = (b, tokens = []) =>
@@ -224,12 +224,17 @@ export async function shieldRls(b) {
   return { amount, ...(await shield(b, { symbol: "RLS" }, amount, "public")) };
 }
 
-// Test USDr for ordinary public transactions, from the app's faucet (once a day per account).
+// Test USDr for ordinary public transactions. It comes from the app's faucet to the repository's own test wallet, which shares it out.
 export async function publicGas(b) {
   if ((await provider.getBalance(b.address)) >= E18 / 5n) return undefined;
-  await faucet(b, "stable");
-  await until(`${b.name} test USDr`, async () => (await provider.getBalance(b.address)) >= E18 / 5n);
-  return true;
+  const f = funder();
+  if ((await provider.getBalance(f.address)) < (E18 * 12n) / 10n) {
+    await faucet(b, "stable", f.address);
+    await until("test USDr", async () => (await provider.getBalance(f.address)) >= (E18 * 12n) / 10n);
+  }
+  const tx = await f.sendTransaction({ to: b.address, value: E18 });
+  await tx.wait();
+  return tx;
 }
 
 // Same choice the app's DvP page makes: if no note is exactly the offered amount, split it off first.

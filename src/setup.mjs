@@ -52,7 +52,10 @@ try {
     if (r) step(`${id}: shielded ${B.show(r.amount)} RLS for gas`, r);
   }
   if (!state.publicDvp) {
-    for (const [id, b] of Object.entries(banks)) if (await B.publicGas(b)) step(`${id}: test USDr from the faucet`);
+    for (const [id, b] of Object.entries(banks)) {
+      const tx = await B.publicGas(b);
+      if (tx) step(`${id}: test USDr for public steps`, tx);
+    }
     const art = JSON.parse(fs.readFileSync("contracts/PublicDvp.json", "utf8"));
     const c = await new ContractFactory(art.abi, art.bytecode, t.wallet).deploy();
     await c.waitForDeployment();
