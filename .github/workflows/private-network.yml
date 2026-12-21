@@ -19,12 +19,9 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/raylsnetwork/rayls-sovereign-cli.git "$RUNNER_TEMP/cli"
           cd "$RUNNER_TEMP/cli" && git rev-parse HEAD && go build -o "$RUNNER_TEMP/bin/rayls" . && echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
-      - name: Start the network
+      - name: Start the network, then trade
         continue-on-error: true
-        run: bash local/start.sh
-      - name: Trade
-        continue-on-error: true
-        run: bash local/trade.sh
+        run: bash local/start.sh && bash local/trade.sh
       - name: Commit the logs
         run: |
           git config user.name "github-actions[bot]"
