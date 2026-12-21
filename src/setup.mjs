@@ -36,18 +36,18 @@ try {
   const t = banks.treasury;
   for (const [symbol, name, supply] of [["tBOND", "Test Bond", 1000000], ["tCASH", "Test Cash", 1000000000]]) {
     if (state.tokens[symbol]) continue;
-    const r = await B.createToken(t, { name, symbol, decimals: 18, supply: B.units(supply) });
+    const r = await B.again(() => B.createToken(t, { name, symbol, decimals: 18, supply: B.units(supply) }));
     state.tokens[symbol] = { ...B.asToken(r.token), creationTx: r.hash };
     step(`treasury: created ${symbol}`, r);
   }
   for (const [symbol, amount] of [["tBOND", 500000], ["tCASH", 500000000]]) {
     if (state.tokens[symbol].shieldTx) continue;
-    const r = await B.shield(t, state.tokens[symbol], B.units(amount), "public");
+    const r = await B.again(() => B.shield(t, state.tokens[symbol], B.units(amount), "public"));
     state.tokens[symbol].shieldTx = r.hash;
     step(`treasury: shielded ${amount} ${symbol}`, r);
   }
   for (const [id, b] of Object.entries(banks)) {
-    const r = await B.shieldRls(b);
+    const r = await B.again(() => B.shieldRls(b));
     if (r) step(`${id}: shielded ${B.show(r.amount)} RLS for gas`, r);
   }
   await B.sleep(5000);

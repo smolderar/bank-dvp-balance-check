@@ -284,6 +284,18 @@ export const openSealed = (b, messages) =>
     { messages },
   );
 
+// Two relayed steps in a row can read the same account nonce (InvalidNonce, 0x1d8af046). Nothing was sent then, so wait and ask again.
+export async function again(run, tries = 4) {
+  for (let i = 1; ; i++) {
+    try {
+      return await run();
+    } catch (e) {
+      if (i === tries || !/0x1d8af046|InvalidNonce/.test(e.message)) throw e;
+      await sleep(6000);
+    }
+  }
+}
+
 export async function until(what, check, seconds = 120) {
   const end = Date.now() + seconds * 1000;
   for (;;) {

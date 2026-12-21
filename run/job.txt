@@ -1,0 +1,2 @@
+setup pilot
+attempt 1

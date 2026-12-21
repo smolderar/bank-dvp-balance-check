@@ -5,6 +5,7 @@
   "description": "Can one bank read the other bank's balance after an on-chain trade? Test scripts for the Rayls testnet.",
   "dependencies": {
     "ethers": "6.13.4",
-    "playwright": "1.49.1"
+    "playwright": "1.49.1",
+    "solc": "0.8.24"
   }
 }
