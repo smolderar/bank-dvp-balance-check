@@ -1,25 +1,12 @@
 🔨 Running forge build...
 ⏱️  Compilation Timing Summary:
-   1. Forge build:           0.41s (no changes)
+   1. Forge build:           0.32s (no changes)
    2. Artifact conversion:   skipped (cached)
    3. TypeChain generation:  skipped (cached)
    ────────────────────────────────────
-   Total:                    0.46s
+   Total:                    0.35s
 Deploying ProductionEnygmaToken token on B...
-An unexpected error occurred:
-TypeError: invalid value for Contract target (argument="target", value=null, code=INVALID_ARGUMENT, version=6.17.0)
-    at makeError (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/utils/errors.ts:691:21)
-    at assert (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/utils/errors.ts:719:25)
-    at assertArgument (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/utils/errors.ts:731:5)
-    at new BaseContract (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/contract/contract.ts:686:23)
-    at new Contract (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/contract/contract.ts:1120:1)
-    at getContractAtFromArtifact (/parfin/rayls-privacy-contracts/node_modules/@nomicfoundation/hardhat-ethers/src/internal/helpers.ts:426:18)
-    at getContractAt (/parfin/rayls-privacy-contracts/node_modules/@nomicfoundation/hardhat-ethers/src/internal/helpers.ts:334:12)
-    at async getDeploymentProxyRegistryAddress (/parfin/rayls-privacy-contracts/hardhat/tasks/utils/deploymentProxyHelper.ts:4:32)
-    at async SimpleTaskDefinition.action (/parfin/rayls-privacy-contracts/hardhat/tasks/tokens/enygma/enygmaDeploy.ts:45:27)
-    at async Environment._runTaskDefinition (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:351:14) {
-  code: 'INVALID_ARGUMENT',
-  argument: 'target',
-  value: undefined,
-  shortMessage: 'invalid value for Contract target'
-}
+-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/Token Deployed At Address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+Stored TOKEN_TCASH_ADDRESS=0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB in /parfin/rayls-privacy-contracts/.env
+Next step — register the token:
+npx hardhat tokens:register --pn B --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB

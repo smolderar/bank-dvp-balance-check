@@ -1,26 +1,32 @@
 audit-explorer Up 2 seconds
-certs-init Exited (0) 10 seconds ago
-contracts Up 9 seconds (healthy)
-governance-api Up 1 second
+certs-init Exited (0) 4 minutes ago
+contracts Up 4 minutes (healthy)
+governance-api Restarting (0) Less than a second ago
 governance-flagger Restarting (0) Less than a second ago
 governance-listener Restarting (0) Less than a second ago
-kos-a Restarting (1) Less than a second ago
-kos-b Up 1 second
-kos-c Up 1 second
-kos-d Up 1 second
-nats Up 2 minutes (healthy)
-postgres Up 2 minutes (healthy)
-privacy-node-a Up 2 minutes (healthy)
-privacy-node-a-init Exited (0) 10 seconds ago
-privacy-node-b Up 2 minutes (healthy)
-privacy-node-b-init Exited (0) 10 seconds ago
-privacy-node-c Up 2 minutes (healthy)
-privacy-node-c-init Exited (0) 10 seconds ago
-privacy-node-d Up 2 minutes (healthy)
-privacy-node-d-init Exited (0) 10 seconds ago
-private-network-hub Up 2 minutes (healthy)
-proofs-api Up 2 minutes (healthy)
-relayer-a Restarting (1) Less than a second ago
-relayer-b Restarting (1) Less than a second ago
-relayer-c Up 1 second
-relayer-d Up 1 second
+kos-a Up 3 seconds
+kos-b Up 3 seconds
+kos-c Up 3 seconds
+kos-d Up 3 seconds
+nats Up 4 minutes (healthy)
+postgres Up 4 minutes (healthy)
+privacy-node-a Up 4 minutes (healthy)
+privacy-node-a-init Exited (0) 4 minutes ago
+privacy-node-b Up 4 minutes (healthy)
+privacy-node-b-init Exited (0) 4 minutes ago
+privacy-node-c Up 4 minutes (healthy)
+privacy-node-c-init Exited (0) 4 minutes ago
+privacy-node-d Up 4 minutes (healthy)
+privacy-node-d-init Exited (0) 4 minutes ago
+private-network-hub Up 4 minutes (healthy)
+proofs-api Up 4 minutes (healthy)
+public-chain Up 4 minutes (healthy)
+public-chain-init Exited (0) 4 minutes ago
+pubrelayer-a Up 1 second
+pubrelayer-b Up Less than a second
+pubrelayer-c Up 1 second
+pubrelayer-d Up 1 second
+relayer-a Up 2 seconds
+relayer-b Up 2 seconds
+relayer-c Up 2 seconds
+relayer-d Up 2 seconds
