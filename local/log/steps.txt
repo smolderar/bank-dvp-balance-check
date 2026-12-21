@@ -1,0 +1,11 @@
+[22:58:59] rayls init --full --members 4
+[23:03:18] init exit 1
+[23:13:25] contracts container: none after 600 s
+[23:13:25] npx hardhat help
+[23:13:25] npx hardhat participants:get-all
+[23:13:25] npx hardhat tokens:enygma:deploy --pn B --name TestCash --symbol TCASH
+[23:13:25] npx hardhat dvp:erc1155:deploy --pn A --uri test://bond --name TBOND
+[23:13:45] npx hardhat tokens:approve-all-pn --pn A
+[23:13:45] npx hardhat tokens:approve-all-pn --pn B
+[23:14:16] npx hardhat tokens:approve-all-hub
+[23:14:46] npx hardhat getAllTokens

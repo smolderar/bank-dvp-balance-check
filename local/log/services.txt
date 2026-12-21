@@ -1,0 +1,26 @@
+audit-explorer Created
+certs-init Exited (0) 12 minutes ago
+contracts Exited (3) 10 minutes ago
+governance-api Created
+governance-flagger Created
+governance-listener Created
+kos-a Created
+kos-b Created
+kos-c Created
+kos-d Created
+nats Up 12 minutes (healthy)
+postgres Up 12 minutes (healthy)
+privacy-node-a Up 12 minutes (healthy)
+privacy-node-a-init Exited (0) 12 minutes ago
+privacy-node-b Up 12 minutes (healthy)
+privacy-node-b-init Exited (0) 12 minutes ago
+privacy-node-c Up 12 minutes (healthy)
+privacy-node-c-init Exited (0) 12 minutes ago
+privacy-node-d Up 12 minutes (healthy)
+privacy-node-d-init Exited (0) 12 minutes ago
+private-network-hub Up 12 minutes (healthy)
+proofs-api Up 12 minutes (healthy)
+relayer-a Created
+relayer-b Created
+relayer-c Created
+relayer-d Created
