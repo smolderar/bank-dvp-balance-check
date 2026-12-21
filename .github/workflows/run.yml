@@ -1,0 +1,38 @@
+name: testnet run
+on:
+  push:
+    branches: [main]
+    paths: ["run/job.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: testnet
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium && node contracts/compile.mjs
+      - name: Bring the setup and trial records from the dev branch, once
+        run: |
+          if [ ! -f data/setup.json ]; then git fetch origin dev && git checkout FETCH_HEAD -- data/setup.json data/rounds; fi
+      - name: Run the scripts named in run/job.txt
+        continue-on-error: true
+        env:
+          TESTNET_SENDER_KEY: ${{ secrets.TESTNET_SENDER_KEY }}
+        run: |
+          for s in $(head -1 run/job.txt); do
+            name=${s%%:*}; arg=${s#"$name"}; node src/$name.mjs ${arg#:} || exit 1
+          done
+      - name: Commit the results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data contracts
+          git commit -m "Results: $(head -1 run/job.txt)" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
