@@ -6,9 +6,9 @@
       "address": "0xc57C6783CaBE3BC06f6ed66CA0e57D162AFf933C",
       "shielded": {
         "USDr": "0.0000",
-        "RLS": "2283.0000",
-        "tBOND": "0.0000",
-        "tCASH": "0.0000"
+        "RLS": "2001.4800",
+        "tBOND": "37.3100",
+        "tCASH": "1000.0000"
       }
     },
     "bank-b": {
@@ -16,9 +16,9 @@
       "address": "0xF61d8C20CbBe926D850893F92e4FEceb5230Efc3",
       "shielded": {
         "USDr": "0.0000",
-        "RLS": "2283.0000",
-        "tBOND": "0.0000",
-        "tCASH": "0.0000"
+        "RLS": "2128.4400",
+        "tCASH": "4120.7700",
+        "tBOND": "10.0000"
       }
     },
     "treasury": {
@@ -26,9 +26,9 @@
       "address": "0x8D80d86cD4B12c317034Fcdf7077F6Ff8aC8873A",
       "shielded": {
         "USDr": "0.0000",
-        "RLS": "2041.0000",
-        "tCASH": "500000000.0000",
-        "tBOND": "500000.0000"
+        "RLS": "1731.8800",
+        "tBOND": "499952.6900",
+        "tCASH": "499994879.2300"
       }
     },
     "outsider": {
@@ -180,6 +180,42 @@
       "at": "2026-12-21T22:45:51Z",
       "what": "stopped: bank-a: RelayerRejectedError: The faucet gives again in 163 min.",
       "progress": []
+    },
+    {
+      "at": "2026-12-21T22:47:24Z",
+      "what": "bank-a: test USDr for public steps",
+      "tx": "0x9a182659c3591194e3c406be03225386ff0a8a5cfbe7214db5f75d09f881ee5e"
+    },
+    {
+      "at": "2026-12-21T22:47:30Z",
+      "what": "bank-b: test USDr for public steps",
+      "tx": "0x22210901258523016bbbdccd6102ed245ba16da8d0ae1fddf8676a3230573a2a"
+    },
+    {
+      "at": "2026-12-21T22:47:35Z",
+      "what": "treasury: test USDr for public steps",
+      "tx": "0xc487bb35d8399da6c84285193466bbcab131b77b8035c8ae3aeb0cb53780fec3"
+    },
+    {
+      "at": "2026-12-21T22:47:40Z",
+      "what": "outsider: test USDr for public steps",
+      "tx": "0xfae77892f465296ce2e3db8b79a117c7bd7cee36deb703a1e7c8487e03213be2"
+    },
+    {
+      "at": "2026-12-21T22:47:45Z",
+      "what": "treasury: deployed PublicDvp",
+      "tx": "0x0096b90f19e55555bc686959992faef16a3aded82c2a5244578298511c541570"
+    },
+    {
+      "at": "2026-12-21T22:47:50Z",
+      "what": "bank-a: allowed PublicDvp to move its test tBOND",
+      "tx": "0xc30871580aea559b9e418fdcadba499d8bbcdce18fa09527659115e32822529d"
+    },
+    {
+      "at": "2026-12-21T22:47:55Z",
+      "what": "bank-b: allowed PublicDvp to move its test tCASH",
+      "tx": "0x8718e99903c7605a2fda8d678dcd23565b8378e6c7474dcf11c547c7b1f3e965"
     }
-  ]
+  ],
+  "publicDvp": "0xBDA3dB4be850B2F74831715dd360e869b00d4441"
 }
