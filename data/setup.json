@@ -25,7 +25,11 @@
       "symbol": "tBOND",
       "decimals": 18,
       "deposit": "permit",
-      "creationTx": "0x237a9e7d1eb8b2c880154129a525f45a102cf23a61e7b1e2ba0c498941550ad1"
+      "creationTx": "0x237a9e7d1eb8b2c880154129a525f45a102cf23a61e7b1e2ba0c498941550ad1",
+      "stablecoin": false,
+      "gasToken": false,
+      "publicRemainder": "0",
+      "shieldTx": "0x6b2ec8776700b0475a3af21c15c50f0e532b3c90b00724b5223f5eacfbc9607d"
     },
     "tCASH": {
       "address": "0x1f3FD81de01D0BF13e4fE712E6D5d34347cb5aD7",
@@ -33,7 +37,10 @@
       "symbol": "tCASH",
       "decimals": 18,
       "deposit": "permit",
-      "creationTx": "0xc1e47447825e37a980951afd2870ed5f2977b9fee5c14218c30cc656384527ac"
+      "creationTx": "0xc1e47447825e37a980951afd2870ed5f2977b9fee5c14218c30cc656384527ac",
+      "stablecoin": false,
+      "gasToken": false,
+      "publicRemainder": "0"
     }
   },
   "steps": [
@@ -104,6 +111,19 @@
       "what": "stopped: treasury: InsufficientPublicBalanceError: The public tBOND balance is 1000000000000000000000000 base units.",
       "progress": [
         "preparing"
+      ]
+    },
+    {
+      "at": "2026-12-21T22:37:23Z",
+      "what": "treasury: shielded 500000 tBOND",
+      "tx": "0x6b2ec8776700b0475a3af21c15c50f0e532b3c90b00724b5223f5eacfbc9607d"
+    },
+    {
+      "at": "2026-12-21T22:37:26Z",
+      "what": "stopped: treasury: RelayRevertedError: The contract function \"forward\" reverted with the following signature:\n0x1d8af046",
+      "progress": [
+        "preparing",
+        "signing"
       ]
     }
   ]
