@@ -3,19 +3,43 @@
   "accounts": {
     "bank-a": {
       "username": "testbank_a",
-      "address": "0xc57C6783CaBE3BC06f6ed66CA0e57D162AFf933C"
+      "address": "0xc57C6783CaBE3BC06f6ed66CA0e57D162AFf933C",
+      "shielded": {
+        "USDr": "0.0000",
+        "RLS": "2283.0000",
+        "tBOND": "0.0000",
+        "tCASH": "0.0000"
+      }
     },
     "bank-b": {
       "username": "testbank_b",
-      "address": "0xF61d8C20CbBe926D850893F92e4FEceb5230Efc3"
+      "address": "0xF61d8C20CbBe926D850893F92e4FEceb5230Efc3",
+      "shielded": {
+        "USDr": "0.0000",
+        "RLS": "2283.0000",
+        "tBOND": "0.0000",
+        "tCASH": "0.0000"
+      }
     },
     "treasury": {
       "username": "testbank_vault",
-      "address": "0x8D80d86cD4B12c317034Fcdf7077F6Ff8aC8873A"
+      "address": "0x8D80d86cD4B12c317034Fcdf7077F6Ff8aC8873A",
+      "shielded": {
+        "USDr": "0.0000",
+        "RLS": "2041.0000",
+        "tCASH": "500000000.0000",
+        "tBOND": "500000.0000"
+      }
     },
     "outsider": {
       "username": "testbank_c",
-      "address": "0x50e2044c1299fC2Ef8bdB7fce9bc3E5028cE0Cce"
+      "address": "0x50e2044c1299fC2Ef8bdB7fce9bc3E5028cE0Cce",
+      "shielded": {
+        "USDr": "0.0000",
+        "RLS": "2283.0000",
+        "tBOND": "0.0000",
+        "tCASH": "0.0000"
+      }
     }
   },
   "tokens": {
@@ -40,7 +64,8 @@
       "creationTx": "0xc1e47447825e37a980951afd2870ed5f2977b9fee5c14218c30cc656384527ac",
       "stablecoin": false,
       "gasToken": false,
-      "publicRemainder": "0"
+      "publicRemainder": "0",
+      "shieldTx": "0x9b210ce5e0035fffc0f63ddd8019888df00cb5a29ffcf747133cfe6e64e8113d"
     }
   },
   "steps": [
@@ -125,6 +150,31 @@
         "preparing",
         "signing"
       ]
+    },
+    {
+      "at": "2026-12-21T22:39:39Z",
+      "what": "treasury: shielded 500000000 tCASH",
+      "tx": "0x9b210ce5e0035fffc0f63ddd8019888df00cb5a29ffcf747133cfe6e64e8113d"
+    },
+    {
+      "at": "2026-12-21T22:39:42Z",
+      "what": "bank-a: shielded 2283.0000 RLS for gas",
+      "tx": "0xda8747578b680031709f8e1e254c205f4079f8ff59cd7a1245a580fd78652646"
+    },
+    {
+      "at": "2026-12-21T22:39:45Z",
+      "what": "bank-b: shielded 2283.0000 RLS for gas",
+      "tx": "0x6abe5d90a8a12add499ddf0bba5f4dc58704e2ecd7c07f380e88b3b88c0f02a3"
+    },
+    {
+      "at": "2026-12-21T22:39:47Z",
+      "what": "treasury: shielded 2041.0000 RLS for gas",
+      "tx": "0x5124c8d5e590fd06c79323dc1d520827b54b41f7ebb90703a504ceea127b39a9"
+    },
+    {
+      "at": "2026-12-21T22:39:50Z",
+      "what": "outsider: shielded 2283.0000 RLS for gas",
+      "tx": "0xf6f9a8651cc0be042e26bf792f9c448cbb151e0426faf306fe53893232335507"
     }
   ]
 }

@@ -1,0 +1,222 @@
+{
+  "startedAt": "2026-12-21T22:39:58Z",
+  "steps": [
+    {
+      "at": "2026-12-21T22:40:34Z",
+      "what": "bank-a balance set",
+      "tx": "0x9efd919e2c21147f665ef5aed8c6ac9a53c8b68aacfe2ebcdf6a832274a6c1d7"
+    },
+    {
+      "at": "2026-12-21T22:40:46Z",
+      "what": "bank-b balance set",
+      "tx": "0x82ea3b62a08fcd89ed681d90f74a17806562030227125512d0253c0b5c7f3762"
+    },
+    {
+      "at": "2026-12-21T22:41:10Z",
+      "what": "offered",
+      "tx": "0x8f5239e79345b122bc606ff08824ef551cc9e4aaad07994a3e32a3803f73863a"
+    },
+    {
+      "at": "2026-12-21T22:41:25Z",
+      "what": "accepted",
+      "tx": "0x9f1f6a292e2186b3c7b5d986e03348c1368e6ca1d868f39a4da8be97dfde086c"
+    }
+  ],
+  "rlsBefore": {
+    "bank-a": "2283.0000",
+    "bank-b": "2283.0000",
+    "treasury": "2041.0000",
+    "outsider": "2283.0000"
+  },
+  "private": {
+    "view": {
+      "txs": {
+        "offer": {
+          "hash": "0x8f5239e79345b122bc606ff08824ef551cc9e4aaad07994a3e32a3803f73863a",
+          "block": 29648123,
+          "time": 1797892870,
+          "from": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+          "gasUsed": 1791093,
+          "gasLimit": 2201715,
+          "callDataBytes": 12036,
+          "callDataNonZeroBytes": 9627,
+          "logs": 15,
+          "logBytes": 9792,
+          "notes": 5,
+          "nullifiers": 1,
+          "commitments": 1,
+          "locked": 1,
+          "tokenTransfers": 3,
+          "transferred": 253.92
+        },
+        "accept": {
+          "hash": "0x9f1f6a292e2186b3c7b5d986e03348c1368e6ca1d868f39a4da8be97dfde086c",
+          "block": 29648150,
+          "time": 1797892885,
+          "from": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+          "gasUsed": 2175413,
+          "gasLimit": 2715257,
+          "callDataBytes": 5060,
+          "callDataNonZeroBytes": 3576,
+          "logs": 18,
+          "logBytes": 3008,
+          "notes": 2,
+          "nullifiers": 3,
+          "commitments": 5,
+          "locked": 0,
+          "tokenTransfers": 3,
+          "transferred": 309.12
+        }
+      },
+      "addressInPublicData": false,
+      "settleSeconds": 15,
+      "offerVisibleToOutsider": false,
+      "messages": [
+        {
+          "id": "offer.note1",
+          "opensFor": {
+            "bankA": false,
+            "bankB": true,
+            "outsider": false
+          }
+        },
+        {
+          "id": "offer.note2",
+          "opensFor": {
+            "bankA": true,
+            "bankB": false,
+            "outsider": false
+          }
+        },
+        {
+          "id": "offer.note3",
+          "opensFor": {
+            "bankA": true,
+            "bankB": false,
+            "outsider": false
+          }
+        },
+        {
+          "id": "offer.note4",
+          "opensFor": {
+            "bankA": true,
+            "bankB": false,
+            "outsider": false
+          }
+        },
+        {
+          "id": "offer.terms",
+          "opensFor": {
+            "bankA": false,
+            "bankB": true,
+            "outsider": false
+          }
+        },
+        {
+          "id": "offer.keys",
+          "opensFor": {
+            "bankA": false,
+            "bankB": true,
+            "outsider": false
+          }
+        },
+        {
+          "id": "offer.note5",
+          "opensFor": {
+            "bankA": true,
+            "bankB": false,
+            "outsider": false
+          }
+        },
+        {
+          "id": "accept.note1",
+          "opensFor": {
+            "bankA": false,
+            "bankB": true,
+            "outsider": false
+          }
+        },
+        {
+          "id": "accept.note2",
+          "opensFor": {
+            "bankA": false,
+            "bankB": true,
+            "outsider": false
+          }
+        }
+      ],
+      "bankBReads": [
+        {
+          "id": "offer.note1",
+          "token": "tBOND",
+          "amount": 10
+        },
+        {
+          "id": "offer.terms",
+          "token": "tCASH",
+          "amount": 1000
+        },
+        {
+          "id": "offer.keys",
+          "payTo": "a public spend key"
+        },
+        {
+          "id": "accept.note1",
+          "token": "tCASH",
+          "amount": 4120.77
+        },
+        {
+          "id": "accept.note2",
+          "token": "RLS",
+          "amount": 2128.44
+        }
+      ],
+      "bankBSeesOffer": {
+        "from": "0xc57C6783CaBE3BC06f6ed66CA0e57D162AFf933C",
+        "give": 1000,
+        "get": 10,
+        "deadline": 1797979250
+      }
+    },
+    "secret": {
+      "bankABonds": {
+        "before": 47.31,
+        "after": 37.31
+      },
+      "bankBCash": {
+        "before": 5120.77,
+        "after": 4120.77
+      },
+      "bankAReads": [
+        {
+          "id": "offer.note2",
+          "token": "tBOND",
+          "amount": 0
+        },
+        {
+          "id": "offer.note3",
+          "token": "tCASH",
+          "amount": 1000
+        },
+        {
+          "id": "offer.note4",
+          "token": "tBOND",
+          "amount": 10
+        },
+        {
+          "id": "offer.note5",
+          "token": "RLS",
+          "amount": 2001.48
+        }
+      ]
+    }
+  },
+  "privateSeconds": 69,
+  "rlsAfter": {
+    "bank-a": "2001.4800",
+    "bank-b": "2128.4400",
+    "treasury": "1731.8800",
+    "outsider": "2283.0000"
+  },
+  "stopped": "missing revert data (action=\"estimateGas\", data=null, reason=null, transaction={ \"data\": \"0x\", \"from\": \"0x8aC95C63a29E62d101d3dd117A3a603fCFc9db84\", \"to\": \"0xc57C6783CaBE3BC06f6ed66CA0e57D162AFf933C\" }, invocation=null, revert=null, code=CALL_EXCEPTION, version=6.13.4)"
+}
