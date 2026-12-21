@@ -295,4 +295,4 @@ export async function until(what, check, seconds = 120) {
 }
 
 // Token records are stored as JSON; the app's client wants its numbers back as big integers.
-export const asToken = (t) => ({ ...t, publicRemainder: BigInt(t.publicRemainder ?? 0) });
+export const asToken = (t) => ({ ...t, stablecoin: false, gasToken: false, publicRemainder: BigInt(t.publicRemainder ?? 0) });
