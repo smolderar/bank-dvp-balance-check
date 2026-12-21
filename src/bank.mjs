@@ -83,7 +83,7 @@ export async function openBank(browser, name) {
     };
   });
   await page.goto(APP, { waitUntil: "load" });
-  await page.waitForFunction(findClient, null, { timeout: 60000, polling: 500 });
+  await until("the app's client", () => page.evaluate(findClient), 90);
   await page.evaluate(async (chainId) => {
     const config = window.__cfg;
     const connector = config.connectors.find((c) => c.type === "injected");
