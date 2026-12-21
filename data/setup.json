@@ -1,0 +1,11 @@
+{
+  "chainId": 7295799,
+  "accounts": {},
+  "tokens": {},
+  "steps": [
+    {
+      "at": "2026-12-21T22:27:18Z",
+      "what": "stopped: page.waitForFunction: EvalError: Refused to evaluate a string as JavaScript because 'unsafe-eval' is not an allowed source of script in the following Content Security Policy directive: \"script-src 'self' 'wasm-unsafe-eval'\".\n\n    at eval (<anonymous>)\n    at predicate (eval at evaluate (:234:30), <anonymous>:11:37)\n    at next (eval at evaluate (:234:30), <anonymous>:32:31)"
+    }
+  ]
+}
