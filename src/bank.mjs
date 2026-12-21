@@ -1,7 +1,7 @@
 // Opens the Enygma testnet app in a headless browser as one test bank and runs the app's own client from there.
 // Testnet only: the wallet below refuses any other chain.
 import { chromium } from "playwright";
-import { JsonRpcProvider, TypedDataEncoder, Wallet, concat, getBytes, keccak256, toBeHex, toUtf8Bytes } from "ethers";
+import { Contract, JsonRpcProvider, TypedDataEncoder, Wallet, concat, getBytes, keccak256, toBeHex, toUtf8Bytes } from "ethers";
 
 export const APP = "https://enygma-testnet.rayls.com/";
 export const RPC = "https://testnet-rpc.rayls.com";
@@ -130,21 +130,26 @@ export async function inApp(bank, fn, args = {}) {
     const revive = (k, v) => (typeof v === "string" && /^-?\\d+n$/.test(v) ? BigInt(v.slice(0, -1)) : v);
     const hex = (u) => "0x" + [...u].map((b) => b.toString(16).padStart(2, "0")).join("");
     const flat = (k, v) => (typeof v === "bigint" ? v + "n" : v instanceof Uint8Array ? hex(v) : v);
-    const steps = [];
+    const steps = [], hashes = [];
     const [chainId, address] = [${CHAIN_ID}, "${bank.address}"];
-    const onProgress = (p) => steps.push(p.phase ? p.step + ":" + p.phase : p.step);
+    const onProgress = (p) => { steps.push(p.phase ? p.step + ":" + p.phase : p.step); if (p.hash) hashes.push(p.hash); };
     const ctx = { c: window.__c, chainId, address, cap: 10n ** 24n, who: { sender: { chainId, address }, onProgress } };
     try {
       const result = await (${fn.toString()})(ctx, JSON.parse(${JSON.stringify(text)}, revive));
-      return JSON.stringify({ result, steps }, flat);
+      return JSON.stringify({ result, steps, hashes }, flat);
     } catch (e) {
       return JSON.stringify({ error: e.name + ": " + e.message, cause: e.cause ? String(e.cause.message || e.cause) : undefined, steps }, flat);
     }
   })()`);
   const o = JSON.parse(out, (k, v) => (typeof v === "string" && /^-?\d+n$/.test(v) ? BigInt(v.slice(0, -1)) : v));
   if (o.error) throw Object.assign(new Error(`${bank.name}: ${o.error}${o.cause ? ` (${o.cause})` : ""}`), { steps: o.steps });
+  if (o.hashes.length && o.result && typeof o.result === "object") o.result.hashes = o.hashes;
   return o.result;
 }
+
+const ERC20 = ["function balanceOf(address) view returns (uint256)", "function transfer(address,uint256) returns (bool)", "function approve(address,uint256) returns (bool)"];
+export const erc20 = (address, signer = provider) => new Contract(address, ERC20, signer);
+export const RLS = "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA";
 
 export const E18 = 10n ** 18n;
 export const units = (n) => BigInt(n) * E18;
@@ -174,6 +179,8 @@ export const holdings = (b, tokens = []) =>
 
 export const register = (b, username) =>
   inApp(b, async ({ c, who, cap }, a) => c.execute(c.prepareRegistration, who, { username: a.username }, cap), { username });
+
+export const gasFor = (b, action) => inApp(b, async ({ c, chainId }, a) => c.actionGas(chainId, a.action), { action });
 
 export const isRegistered = (b) => inApp(b, async ({ c, chainId, address }) => !!(await c.recipientKeys(chainId, address)));
 
@@ -207,6 +214,15 @@ export const sendPrivately = (b, token, to, amount) =>
     },
     { token, to, amount },
   );
+
+// Moves the public test RLS a bank holds into its shielded balance, which pays for every private step.
+export async function shieldRls(b) {
+  const held = await erc20(RLS).balanceOf(b.address);
+  const { fee } = await gasFor(b, "shield");
+  const amount = ((held - (fee * 12n) / 10n) / E18) * E18;
+  if (amount < 200n * E18) return undefined;
+  return { amount, ...(await shield(b, { symbol: "RLS" }, amount, "public")) };
+}
 
 // Same choice the app's DvP page makes: if no note is exactly the offered amount, split it off first.
 export const offer = (b, { to, give, giveAmount, get, getAmount, deadline }) =>
@@ -277,3 +293,6 @@ export async function until(what, check, seconds = 120) {
     await sleep(3000);
   }
 }
+
+// Token records are stored as JSON; the app's client wants its numbers back as big integers.
+export const asToken = (t) => ({ ...t, publicRemainder: BigInt(t.publicRemainder ?? 0) });
