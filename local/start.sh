@@ -5,8 +5,8 @@ OUT="$GITHUB_WORKSPACE/local/log"; rm -rf "$OUT"; mkdir -p "$OUT"
 say() { echo "[$(date -u +%H:%M:%S)] $*" | tee -a "$OUT/steps.txt"; }
 clean() { sed 's/\x1b\[[0-9;?]*[A-Za-z]//g' | tr '\r' '\n' | grep -v '^[[:space:]]*$' | grep -viE 'private.?key|secret' | cut -c1-260; }
 mkdir -p "$HOME/stack" && cd "$HOME/stack"
-say "rayls init --full --members ${MEMBERS:-4}"
-rayls init --full --members "${MEMBERS:-4}" --no-blockscout < /dev/null > "$HOME/init.log" 2>&1; code=$?
+say "rayls init --full --members ${MEMBERS:-4} --public-chain local"
+rayls init --full --members "${MEMBERS:-4}" --public-chain local --no-blockscout < /dev/null > "$HOME/init.log" 2>&1; code=$?
 say "init exit $code"
 if [ $code -ne 0 ]; then
   docker compose logs --no-color --no-log-prefix contracts 2>&1 | clean | tail -n 90 > "$OUT/contracts-log.txt"
