@@ -4,6 +4,18 @@
     "bank-a": {
       "username": "testbank_a",
       "address": "0xc57C6783CaBE3BC06f6ed66CA0e57D162AFf933C"
+    },
+    "bank-b": {
+      "username": "testbank_b",
+      "address": "0xF61d8C20CbBe926D850893F92e4FEceb5230Efc3"
+    },
+    "treasury": {
+      "username": "testbank_vault",
+      "address": "0x8D80d86cD4B12c317034Fcdf7077F6Ff8aC8873A"
+    },
+    "outsider": {
+      "username": "testbank_c",
+      "address": "0x50e2044c1299fC2Ef8bdB7fce9bc3E5028cE0Cce"
     }
   },
   "tokens": {},
@@ -23,6 +35,42 @@
         "preparing",
         "signing"
       ]
+    },
+    {
+      "at": "2026-12-21T22:30:02Z",
+      "what": "bank-a: registered as @testbank_a",
+      "tx": "0x2faed0a9c4c80ec61f0cbbeba9517b684c5b1a485e7a568272117f69b8720447"
+    },
+    {
+      "at": "2026-12-21T22:30:14Z",
+      "what": "bank-b: public test RLS from the faucet"
+    },
+    {
+      "at": "2026-12-21T22:30:21Z",
+      "what": "bank-b: registered as @testbank_b",
+      "tx": "0xc14fec3fb53f94a3473d3a6d6b3027ada54674a83109c373b6d18936101055ab"
+    },
+    {
+      "at": "2026-12-21T22:30:32Z",
+      "what": "treasury: public test RLS from the faucet"
+    },
+    {
+      "at": "2026-12-21T22:30:39Z",
+      "what": "treasury: registered as @testbank_vault",
+      "tx": "0x064572b001c89618e229b0563a4955902cbd71537865e06b7b8709dca0c8998f"
+    },
+    {
+      "at": "2026-12-21T22:30:51Z",
+      "what": "outsider: public test RLS from the faucet"
+    },
+    {
+      "at": "2026-12-21T22:30:58Z",
+      "what": "outsider: registered as @testbank_c",
+      "tx": "0x0ada8991523a03ce30b036797dc6779ad0e926fbcd76f146e87b7cad2c75fe69"
+    },
+    {
+      "at": "2026-12-21T22:33:00Z",
+      "what": "stopped: timed out: shielded RLS"
     }
   ]
 }
