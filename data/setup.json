@@ -1,11 +1,28 @@
 {
   "chainId": 7295799,
-  "accounts": {},
+  "accounts": {
+    "bank-a": {
+      "username": "testbank_a",
+      "address": "0xc57C6783CaBE3BC06f6ed66CA0e57D162AFf933C"
+    }
+  },
   "tokens": {},
   "steps": [
     {
       "at": "2026-12-21T22:27:18Z",
       "what": "stopped: page.waitForFunction: EvalError: Refused to evaluate a string as JavaScript because 'unsafe-eval' is not an allowed source of script in the following Content Security Policy directive: \"script-src 'self' 'wasm-unsafe-eval'\".\n\n    at eval (<anonymous>)\n    at predicate (eval at evaluate (:234:30), <anonymous>:11:37)\n    at next (eval at evaluate (:234:30), <anonymous>:32:31)"
+    },
+    {
+      "at": "2026-12-21T22:28:24Z",
+      "what": "bank-a: public test RLS from the faucet"
+    },
+    {
+      "at": "2026-12-21T22:28:29Z",
+      "what": "stopped: bank-a: RelayRevertedError: The contract function \"forward\" reverted with the following signature:\n0xfb8f41b2",
+      "progress": [
+        "preparing",
+        "signing"
+      ]
     }
   ]
 }
