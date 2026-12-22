@@ -7,6 +7,7 @@ import { PRACTICE, SCORED, coin, sha256, target } from "./coins.mjs";
 import { load, play } from "./guess.mjs";
 import { everyClue } from "./everyclue.mjs";
 import { PLANTS, playPlanted } from "./plants.mjs";
+import { together } from "./together.mjs";
 
 const read = (f) => JSON.parse(fs.readFileSync(f, "utf8"));
 const online = process.argv[2] !== "offline";
@@ -45,6 +46,8 @@ check(
     return r.length === 3 && r[0].token === "tBOND" && r[0].amount === 10 && r[1].token === "tCASH" && r[1].amount === 1000 && r[2].payTo;
   }),
 );
+const size = (step) => [...new Set(all.map((i) => rounds[i].private.txs[step].callDataBytes))];
+check("each step of the private trade has the same size in every round", ["split", "offer", "accept"].every((x) => size(x).length === 1), ["split", "offer", "accept"].map((x) => `${x} ${size(x).join("/")} bytes`).join(", "));
 check("none of the test addresses is in the public data of the private trades", all.every((i) => !rounds[i].private.addressInPublicData));
 check("Bank C never saw an offer", all.every((i) => !rounds[i].private.offerVisibleToOutsider));
 check("both balances moved by exactly the trade", all.every((i) => rounds[i].balancesMatchThePlan));
@@ -67,6 +70,27 @@ for (const [name, plant] of Object.entries(PLANTS))
 for (const about of ["A", "B"]) {
   const e = everyClue(rounds, about, (i) => coin(s, i, about));
   check(`second look, balance of Bank ${about}: same result`, JSON.stringify(e) === JSON.stringify(reveal.secondLook[`balance of Bank ${about}`]), `best clue "${e.bestClue}" ${e.right} of ${e.of}, luck does as well ${Math.round(e.luckDoesAsWell * 1000) / 10}% of the time`);
+}
+if (fs.existsSync("data/together.json")) {
+  const saved = read("data/together.json").results;
+  for (const kind of ["private", "public"])
+    for (const x of ["A", "B"]) {
+      const key = `${kind} trades, balance of Bank ${x}`;
+      const t = together(rounds, x, kind, (i) => coin(s, i, kind === "public" ? `${x}-public` : x));
+      check(`all clues together, ${key}: same result`, JSON.stringify(t) === JSON.stringify(saved[key]), `${t.right} of ${t.of}, luck does as well ${Math.round(t.luckDoesAsWell * 1000) / 10}% of the time`);
+    }
+}
+if (fs.existsSync("data/match.json")) {
+  const m = read("data/match.json");
+  check("trying every amount: the formula is right and the control finds the cash Bank B paid", m.formulaRebuildsBankBsOwnNote && m.control.found.some((h) => h.amount === 1000));
+  check("trying every amount: Bank B's salts never match one of Bank A's bond notes", m.bankBTries.every((t) => t.found.length === 0) && !m.balanceFoundByBankB, `${m.triedInAll} tries`);
+}
+if (fs.existsSync("data/stress.json")) {
+  const { takeBack: t, deadline: d, edit: e, sizes } = read("data/stress.json");
+  if (t) check("taken back: Bank A has everything again and Bank B can't accept any more", t.bankAHasEverythingBack && t.bankBTriesAnyway.refused);
+  if (d) check("deadline passed: Bank B can't accept, Bank A has everything again, Bank B paid nothing", d.bankBAcceptsLate.refused && d.bankBSkipsTheAppsCheck.refused && d.bankAHasEverythingBack && d.bankBPaidNothing);
+  if (e) check("edited offer: too dear is refused, the new price is paid once, the old terms and a second try are refused", e.bankBTriesToAccept.refused && e.paid === 900 && e.acceptsTheSameOfferTwice.refused && e.acceptsTheOldTerms.refused);
+  for (const z of sizes ?? []) check(`${z.name}: same size as every other trade`, z.offer.callDataBytes === size("offer")[0] && z.accept.callDataBytes === size("accept")[0], `offer ${z.offer.callDataBytes} bytes, accept ${z.accept.callDataBytes} bytes`);
 }
 
 if (online) {
