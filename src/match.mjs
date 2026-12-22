@@ -4,7 +4,7 @@
 //   node src/match.mjs 28
 import fs from "node:fs";
 import { Worker, isMainThread, parentPort, workerData } from "node:worker_threads";
-import { poseidon4 } from "poseidon-lite/poseidon4.js";
+import { poseidon4 } from "poseidon-lite/poseidon4";
 
 const CENT = 10n ** 16n;
 const TOP = 600000; // 6,000.00 in cents
