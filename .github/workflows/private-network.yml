@@ -8,9 +8,10 @@ permissions:
 jobs:
   local:
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: 120
     strategy:
       fail-fast: false
+      max-parallel: 1
       matrix:
         run: [1, 2, 3]
     env:
@@ -27,11 +28,18 @@ jobs:
           cd "$RUNNER_TEMP/cli" && echo "CLI_COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV" && go build -o "$RUNNER_TEMP/bin/rayls" . && echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
       - name: Start the network, then trade
         continue-on-error: true
-        run: bash local/start.sh && bash local/trade.sh
+        run: |
+          rm -rf local/run-$RUN
+          for attempt in 1 2 3; do
+            bash local/start.sh && bash local/trade.sh
+            [ -f local/run-$RUN/hub.json ] || [ -f local/run-$RUN/hub.enc ] && break
+            echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) attempt $attempt did not finish" >> local/run-$RUN/steps.txt
+            (cd "$HOME/stack" && rayls down -v -y > /dev/null 2>&1); rm -rf "$HOME/stack"; sleep 60
+          done
       - name: Commit the logs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add local/run-$RUN
+          git add -A local/run-$RUN
           git commit -m "Local network, run $RUN" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep $((i*4)); done

@@ -9,8 +9,9 @@ rayls init --full --members 4 --public-chain local --no-blockscout < /dev/null >
 step "init exit $code"
 for t in 1 2 3; do
   [ $code -eq 0 ] && break
-  step "docker compose up -d, try $t"
+  sleep 90; step "docker compose up -d, try $t"
   docker compose up -d > /dev/null 2>&1; code=$?; step "exit $code"
 done
+[ $code -eq 0 ] && sleep 120
 { echo "rayls-sovereign-cli ${CLI_COMMIT:-unknown}"; docker images --digests --format '{{.Repository}}:{{.Tag}} {{.Digest}}' | sort; } > "$OUT/versions.txt"
 exit $code
