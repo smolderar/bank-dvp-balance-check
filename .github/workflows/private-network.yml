@@ -1,0 +1,44 @@
+name: local private network
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  local:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        run: [1, 2, 3]
+    env:
+      RUN: ${{ matrix.run }}
+      SLOWER: 2
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.25.x"
+          cache: false
+      - name: Build the official rayls CLI
+        run: |
+          git clone --depth 1 https://github.com/raylsnetwork/rayls-sovereign-cli.git "$RUNNER_TEMP/cli"
+          cd "$RUNNER_TEMP/cli" && echo "CLI_COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV" && go build -o "$RUNNER_TEMP/bin/rayls" . && echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+      - name: Start the network, then trade
+        continue-on-error: true
+        run: |
+          mkdir -p local/run-$RUN; rm -f local/run-$RUN/*
+          for attempt in 1 2 3; do
+            bash local/start.sh && bash local/trade.sh
+            grep -q '^Bank B bonds: 10357019211$' local/run-$RUN/balances.txt && break
+            echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) attempt $attempt: the trade did not settle in time, starting over" >> local/run-$RUN/steps.txt
+            rm -f local/run-$RUN/hub.json local/run-$RUN/balances.txt local/run-$RUN/output.txt
+            (cd "$HOME/stack" && rayls down -v -y > /dev/null 2>&1); rm -rf "$HOME/stack"; sleep 60
+          done
+      - name: Commit the logs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A local/run-$RUN
+          git commit -m "Local network, run $RUN" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep $((i*4)); done

@@ -1,0 +1,4 @@
+Bank B bonds: 10357019211
+Bank A cash: 1223.0
+Bank A bonds: 894489983808
+Bank B cash: 505046.0
