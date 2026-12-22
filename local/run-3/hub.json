@@ -1,8 +1,8 @@
 {
- "blocks": 998,
- "transactions": 446,
- "events": 7074,
- "bytesSearched": 8552277,
+ "blocks": 1632,
+ "transactions": 582,
+ "events": 11876,
+ "bytesSearched": 14111761,
  "looked": {
   "bonds Bank A issued": "7300451929313",
   "bonds Bank A put on deposit": "71911027443",
@@ -28,7 +28,8 @@
   "bonds traded": {},
   "cash Bank B issued": {
    "call updateSupply": 1,
-   "event EnygmaSupplyUpdated": 1
+   "event EnygmaSupplyUpdated": 1,
+   "event SupplyMinted": 1
   },
   "cash Bank B put on deposit": {},
   "cash left on deposit": {},
@@ -70,21 +71,24 @@
   "setRoleGuardian": 2,
   "labelRole": 4,
   "seedStandardTemplate": 12,
-  "0xf8c51578": 1,
-  "0xe445a479": 1,
+  "0x237d4c7d": 1,
+  "0x8acd57cf": 1,
   "initiateKeyAgreement": 14,
   "setAuditInfo": 4,
-  "addBatchHeaders": 131,
   "setPaymentSpendPublicKey": 4,
-  "0x4a447bd3": 1,
+  "addBatchHeaders": 259,
   "receivePayload": 11,
-  "0x58f35804": 1,
-  "0xeef0d4c5": 1,
+  "0x85b087cd": 1,
+  "0xb6670d61": 1,
+  "transferBatch": 4,
   "mint": 1,
   "updateSupply": 1,
   "setApprovalForAll": 1,
   "depositERC1155": 1,
-  "storeEncryptedDataBatch": 2,
-  "initiateSwap": 1
+  "depositToDvp": 1,
+  "storeEncryptedDataBatch": 4,
+  "initiateSwap": 1,
+  "completeSwap": 1,
+  "withdrawFromDvp": 1
  }
 }

@@ -16,22 +16,22 @@ Next step — register the token:
 npx hardhat tokens:register --pn A --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
 
 ## register cash
- i [01:41:44] ✅ Token successfully registered on TokenRegistry!
- i [01:41:44] 📄 Transaction Hash: 0x94edaea8438f06c943cfcdddbf76369a424e003c989900e42fd57668303f4e9a
- i [01:41:44] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
- i [01:41:44] 📛 Token Name: TestCash
- i [01:41:44] 🔤 Token Symbol: TCASH
- i [01:41:44] 📊 Token Standard: enygma (4)
- i [01:41:44] ✅ Token Exists: true
+ i [02:27:18] ✅ Token successfully registered on TokenRegistry!
+ i [02:27:18] 📄 Transaction Hash: 0x94edaea8438f06c943cfcdddbf76369a424e003c989900e42fd57668303f4e9a
+ i [02:27:18] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+ i [02:27:18] 📛 Token Name: TestCash
+ i [02:27:18] 🔤 Token Symbol: TCASH
+ i [02:27:18] 📊 Token Standard: enygma (4)
+ i [02:27:18] ✅ Token Exists: true
 
 ## register bond
- i [01:41:51] ✅ Token successfully registered on TokenRegistry!
- i [01:41:51] 📄 Transaction Hash: 0xe9da70f0a580f75d323428c2e1932c550fcdb5d0b967d0e3b3928b1104982df2
- i [01:41:51] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
- i [01:41:51] 📛 Token Name: TBOND
- i [01:41:51] 🔤 Token Symbol: N/A
- i [01:41:51] 📊 Token Standard: erc1155-dvp (6)
- i [01:41:51] ✅ Token Exists: true
+ i [02:27:24] ✅ Token successfully registered on TokenRegistry!
+ i [02:27:24] 📄 Transaction Hash: 0xe9da70f0a580f75d323428c2e1932c550fcdb5d0b967d0e3b3928b1104982df2
+ i [02:27:24] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+ i [02:27:24] 📛 Token Name: TBOND
+ i [02:27:24] 🔤 Token Symbol: N/A
+ i [02:27:24] 📊 Token Standard: erc1155-dvp (6)
+ i [02:27:24] ✅ Token Exists: true
 
 ## approve on A
 Authorizing TBOND...
@@ -42,44 +42,44 @@ Authorizing TCASH...
 The token "TestCash" (TCASH) got authorized!
 
 ## cash to hub
- i [01:42:09] ✅ Token submitted to the Private Hub!
- i [01:42:09] 📄 Transaction Hash: 0xad9f22f650c0e2eca220ae790cd0739820c5959f84501d148df73e747d0f0b03
- i [01:42:09] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
- i [01:42:09] 📛 Token Name: TestCash (TCASH)
- i [01:42:09] 📊 hubStatus is now WAITING_APPROVAL (1)
- i [01:42:09] 
- i [01:42:09] 📋 Next steps (hub path):
- i [01:42:09] 
- i [01:42:09] 1) Once the relayer has registered the token on the Private Hub, fetch its resourceId from the hub:
- i [01:42:09]      npx hardhat tokens:check-resource-id --symbol TCASH
- i [01:42:09]    Add the printed TOKEN_TCASH_RESOURCE_ID=0x... line to your .env.
- i [01:42:09] 
- i [01:42:09] 2) The PNH operator approves the token on the Private Hub:
- i [01:42:09]      npx hardhat tokens:approve-hub --symbol TCASH
- i [01:42:09] 
- i [01:42:09] Once approved, the PNH callback sets hubStatus = AUTHORIZED (2) and private cross-chain operations are enabled.
+ i [02:27:43] ✅ Token submitted to the Private Hub!
+ i [02:27:43] 📄 Transaction Hash: 0xad9f22f650c0e2eca220ae790cd0739820c5959f84501d148df73e747d0f0b03
+ i [02:27:43] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+ i [02:27:43] 📛 Token Name: TestCash (TCASH)
+ i [02:27:43] 📊 hubStatus is now WAITING_APPROVAL (1)
+ i [02:27:43] 
+ i [02:27:43] 📋 Next steps (hub path):
+ i [02:27:43] 
+ i [02:27:43] 1) Once the relayer has registered the token on the Private Hub, fetch its resourceId from the hub:
+ i [02:27:43]      npx hardhat tokens:check-resource-id --symbol TCASH
+ i [02:27:43]    Add the printed TOKEN_TCASH_RESOURCE_ID=0x... line to your .env.
+ i [02:27:43] 
+ i [02:27:43] 2) The PNH operator approves the token on the Private Hub:
+ i [02:27:43]      npx hardhat tokens:approve-hub --symbol TCASH
+ i [02:27:43] 
+ i [02:27:43] Once approved, the PNH callback sets hubStatus = AUTHORIZED (2) and private cross-chain operations are enabled.
 
 ## bond to hub
- i [01:42:16] ✅ Token submitted to the Private Hub!
- i [01:42:16] 📄 Transaction Hash: 0x607689da57e27b7dacfd2ca410f1bf1f929064851629ac834d49b42279e271f5
- i [01:42:16] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
- i [01:42:16] 📛 Token Name: TBOND (TBOND)
- i [01:42:16] 📊 hubStatus is now WAITING_APPROVAL (1)
- i [01:42:16] 
- i [01:42:16] 📋 Next steps (hub path):
- i [01:42:16] 
- i [01:42:16] 1) Once the relayer has registered the token on the Private Hub, fetch its resourceId from the hub:
- i [01:42:16]      npx hardhat tokens:check-resource-id --symbol TBOND
- i [01:42:16]    Add the printed TOKEN_TBOND_RESOURCE_ID=0x... line to your .env.
- i [01:42:16] 
- i [01:42:16] 2) The PNH operator approves the token on the Private Hub:
- i [01:42:16]      npx hardhat tokens:approve-hub --symbol TBOND
- i [01:42:16] 
- i [01:42:16] Once approved, the PNH callback sets hubStatus = AUTHORIZED (2) and private cross-chain operations are enabled.
+ i [02:27:49] ✅ Token submitted to the Private Hub!
+ i [02:27:49] 📄 Transaction Hash: 0x607689da57e27b7dacfd2ca410f1bf1f929064851629ac834d49b42279e271f5
+ i [02:27:49] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+ i [02:27:49] 📛 Token Name: TBOND (TBOND)
+ i [02:27:49] 📊 hubStatus is now WAITING_APPROVAL (1)
+ i [02:27:49] 
+ i [02:27:49] 📋 Next steps (hub path):
+ i [02:27:49] 
+ i [02:27:49] 1) Once the relayer has registered the token on the Private Hub, fetch its resourceId from the hub:
+ i [02:27:49]      npx hardhat tokens:check-resource-id --symbol TBOND
+ i [02:27:49]    Add the printed TOKEN_TBOND_RESOURCE_ID=0x... line to your .env.
+ i [02:27:49] 
+ i [02:27:49] 2) The PNH operator approves the token on the Private Hub:
+ i [02:27:49]      npx hardhat tokens:approve-hub --symbol TBOND
+ i [02:27:49] 
+ i [02:27:49] Once approved, the PNH callback sets hubStatus = AUTHORIZED (2) and private cross-chain operations are enabled.
 
 ## hub id of TCASH
 Checking token information on the Private Hub...
--The token got successfully registered with the resourceId 0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563
+The token got successfully registered with the resourceId 0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563
 Name: "TestCash" | Symbol: "TCASH" | Status: Not Approved
 👉 Add the variable below in .env to interact with this token. Always mention by symbol with flag --token TCASH
 TOKEN_TCASH_RESOURCE_ID=0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563
@@ -134,69 +134,36 @@ Depositing token 1 on A ...
 ## Bank B deposits
 Depositing 7331 (7331000000000000000000 base units) of token TCASH to Dvp
 -Transaction hash: 0xf9bc43a71db543fd6ebdeac606381869777fc08d4740df9ff6ed8ad9c2f19561
-Transaction confirmed in block 934
+Transaction confirmed in block 1320
 Deposit completed successfully
 
 ## Bank A offers
 Swap token 1 on A ...
-Swapping ERC1155 -> Enygma id=1 with chain=12346 sharedId=0xe308f92b02b4bf5f8f9db24cdee412598d387ba962399fe3fb74dc5e0cf2a622
+Swapping ERC1155 -> Enygma id=1 with chain=12346 sharedId=0x2e8bf5c8cff11f4399a9670093f3942d38dba91aa6df2082653bde700f612d40
 ✅ Swap on PN A completed
 
 ## Bank B accepts
-Swapping Enygma -> ERC1155 id=1 with chain=12345 sharedId=0xe308f92b02b4bf5f8f9db24cdee412598d387ba962399fe3fb74dc5e0cf2a622
+Swapping Enygma -> ERC1155 id=1 with chain=12345 sharedId=0x2e8bf5c8cff11f4399a9670093f3942d38dba91aa6df2082653bde700f612d40
 
 ## Bank A withdraws the cash
-Error during withdraw: missing revert data (action="call", data=null, reason=null, transaction={ "data": "0x313ce567", "from": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266", "to": "0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057" }, invocation=null, revert=null, cod
+Withdrawing 1223 (1223000000000000000000 base units) of token TCASH from Dvp
+-Transaction hash: 0xd41c7064f343daaefff6d4ff4aeadee28c807a25e812c5fd0bbab7daedd32b69
+Transaction confirmed in block 2511
+Withdraw completed successfully
 
 ## balance
 Checking balance information...
-An unexpected error occurred:
-Error: missing revert data (action="call", data=null, reason=null, transaction={ "data": "0x00fdd58e000000000000000000000000f39fd6e51aad88f6f4ce6ab8827279cfffb922660000000000000000000000000000000000000000000000000000000000000001", "from": "0xf39Fd6e51aad88F6F4
-  code: 'CALL_EXCEPTION',
-  action: 'call',
-  data: null,
-  reason: null,
-  transaction: {
-    to: '0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057',
-    data: '0x00fdd58e000000000000000000000000f39fd6e51aad88f6f4ce6ab8827279cfffb922660000000000000000000000000000000000000000000000000000000000000001',
-    from: '0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266'
-  },
-  invocation: null,
-  revert: null,
-  shortMessage: 'missing revert data',
-  info: {
-    error: { code: 3, message: 'execution reverted' },
-    payload: { method: 'eth_call', params: [Array], id: 5, jsonrpc: '2.0' }
-  }
-}
+Balance of 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 for token ID 1: 10357019211
 
 ## balance
 Getting infos... 🔎
-An unexpected error occurred:
-Error: missing revert data (action="call", data=null, reason=null, transaction={ "data": "0x313ce567", "from": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266", "to": "0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057" }, invocation=null, revert=null, code=CALL_EXCEPTION
-  code: 'CALL_EXCEPTION',
-  action: 'call',
-  data: null,
-  reason: null,
-  transaction: {
-    to: '0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057',
-    data: '0x313ce567',
-    from: '0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266'
-  },
-  invocation: null,
-  revert: null,
-  shortMessage: 'missing revert data',
-  info: {
-    error: { code: 3, message: 'execution reverted' },
-    payload: { method: 'eth_call', params: [Array], id: 5, jsonrpc: '2.0' }
-  }
-}
+balance: 1223.0
 
 ## balance
 Checking balance information...
-Balance of 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 for token ID 1: 7300451929313
+Balance of 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 for token ID 1: 7290094910102
 
 ## balance
 Getting infos... 🔎
-balance: 19447.0
+balance: 12116.0
 
