@@ -6,6 +6,7 @@
   "dependencies": {
     "ethers": "6.13.4",
     "playwright": "1.49.1",
-    "solc": "0.8.24"
+    "solc": "0.8.24",
+    "poseidon-lite": "0.3.0"
   }
 }

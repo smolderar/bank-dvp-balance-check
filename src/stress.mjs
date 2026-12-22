@@ -3,6 +3,7 @@ import fs from "node:fs";
 import { Contract } from "ethers";
 import * as B from "./bank.mjs";
 import { DVP, readTx } from "./chain.mjs";
+import { fuelUp } from "./fuel.mjs";
 import { edit } from "./more.mjs";
 
 const setup = JSON.parse(fs.readFileSync("data/setup.json", "utf8"));
@@ -28,12 +29,23 @@ const record = async (hash) => {
   return { hash, block: t.block, ...t.record };
 };
 
-const browser = await B.launch();
+let browser;
 let failed;
-try {
+const open = async () => {
+  await browser?.close().catch(() => {});
+  browser = await B.launch();
   const banks = {};
   for (const id of ["bank-a", "bank-b", "treasury", "outsider"]) banks[id] = await B.openBank(browser, id);
-  const { "bank-a": a, "bank-b": b, treasury: t, outsider: c } = banks;
+  return banks;
+};
+try {
+  let banks = await open();
+  let { "bank-a": a, "bank-b": b, treasury: t, outsider: c } = banks;
+  const ready = async () => {
+    banks = await fuelUp(banks, { "bank-a": 1000, "bank-b": 700, treasury: 350 }, open);
+    ({ "bank-a": a, "bank-b": b, treasury: t, outsider: c } = banks);
+  };
+  await ready();
   const topUp = async (bank, token, need) => {
     const has = await held(bank, token);
     if (has >= need) return;
@@ -68,6 +80,7 @@ try {
     save();
   }
   if (!out.deadline) {
+    await ready();
     const [bondsBefore, cashBefore] = [await held(a, bond), await held(b, cash)];
     const x = await make(a, b, bond, B.units(10), cash, B.units(1000), 420);
     await B.sleep(Number(x.seen.deadline - now() + 20n) * 1000);
@@ -90,6 +103,7 @@ try {
     save();
   }
   if (!out.edit) {
+    await ready();
     const cashHeld = await held(b, cash);
     const x = await make(a, b, bond, B.units(10), cash, cashHeld + B.units(1000));
     const tooDear = await refused(() => B.accept(b, x.seen, cash, bond));
@@ -114,12 +128,14 @@ try {
   }
   out.sizes ??= [];
   const SIZES = [
-    { name: "1 tBOND for 100 tCASH", from: a, to: b, give: bond, giveAmount: 1, get: cash, getAmount: 100 },
-    { name: "4,000 tBOND for 400,000 tCASH", from: a, to: b, give: bond, giveAmount: 4000, get: cash, getAmount: 400000 },
-    { name: "1,000 tCASH for 10 tBOND (Bank A pays cash)", from: a, to: b, give: cash, giveAmount: 1000, get: bond, getAmount: 10 },
+    { name: "1 tBOND for 100 tCASH", from: "bank-a", to: "bank-b", give: bond, giveAmount: 1, get: cash, getAmount: 100 },
+    { name: "4,000 tBOND for 400,000 tCASH", from: "bank-a", to: "bank-b", give: bond, giveAmount: 4000, get: cash, getAmount: 400000 },
+    { name: "1,000 tCASH for 10 tBOND (Bank A pays cash)", from: "bank-a", to: "bank-b", give: cash, giveAmount: 1000, get: bond, getAmount: 10 },
   ];
-  for (const z of SIZES) {
-    if (out.sizes.some((x) => x.name === z.name)) continue;
+  for (const size of SIZES) {
+    if (out.sizes.some((x) => x.name === size.name)) continue;
+    await ready();
+    const z = { ...size, from: banks[size.from], to: banks[size.to] };
     await topUp(z.from, z.give, B.units(z.giveAmount + 7));
     await topUp(z.to, z.get, B.units(z.getAmount + 7));
     const x = await make(z.from, z.to, z.give, B.units(z.giveAmount), z.get, B.units(z.getAmount));
@@ -136,5 +152,5 @@ try {
 }
 if (!failed) delete out.stopped;
 save();
-await browser.close();
+await browser?.close();
 process.exit(failed ? 1 : 0);

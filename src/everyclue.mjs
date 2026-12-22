@@ -6,7 +6,7 @@ import { clues } from "./guess.mjs";
 const ALL = [...PRACTICE, ...SCORED];
 
 // Small fixed generator, so the check gives the same number everywhere.
-function numbers(a) {
+export function numbers(a) {
   return () => {
     a = (a + 0x6d2b79f5) | 0;
     let t = Math.imul(a ^ (a >>> 15), 1 | a);
