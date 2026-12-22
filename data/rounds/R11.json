@@ -1,0 +1,231 @@
+{
+  "round": 11,
+  "startedAt": "2026-12-22T02:27:07Z",
+  "finishedAt": "2026-12-22T02:29:06Z",
+  "attempt": 1,
+  "balancesMatchThePlan": true,
+  "private": {
+    "txs": {
+      "offer": {
+        "hash": "0x448c2730bb6947c08c920fee21b506c42fecf68874a9d3d4b694e57c698c02a3",
+        "block": 29672954,
+        "time": 1797906503,
+        "from": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+        "gasUsed": 1805375,
+        "gasLimit": 2218990,
+        "callDataBytes": 12036,
+        "callDataNonZeroBytes": 9636,
+        "logs": 15,
+        "logBytes": 9792,
+        "notes": 5,
+        "nullifiers": 1,
+        "commitments": 1,
+        "locked": 1,
+        "tokenTransfers": 3,
+        "transferred": 253.92
+      },
+      "accept": {
+        "hash": "0xd3f205e9c7fbc0d4079a3516ca07d0451c1baaea3749bd69e82ff8ebdd618b52",
+        "block": 29672985,
+        "time": 1797906520,
+        "from": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+        "gasUsed": 2224999,
+        "gasLimit": 2775470,
+        "callDataBytes": 5060,
+        "callDataNonZeroBytes": 3574,
+        "logs": 18,
+        "logBytes": 3008,
+        "notes": 2,
+        "nullifiers": 3,
+        "commitments": 5,
+        "locked": 0,
+        "tokenTransfers": 3,
+        "transferred": 309.12
+      },
+      "split": {
+        "hash": "0xd148ea05c7d1e5774a3705621d92d6af055c5e60608200f1e562c663dd4b5aa7",
+        "block": 29672934,
+        "time": 1797906492,
+        "from": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+        "gasUsed": 2087026,
+        "gasLimit": 2561360,
+        "callDataBytes": 6788,
+        "callDataNonZeroBytes": 4746,
+        "logs": 14,
+        "logBytes": 4352,
+        "notes": 3,
+        "nullifiers": 2,
+        "commitments": 3,
+        "locked": 0,
+        "tokenTransfers": 3,
+        "transferred": 309.12
+      }
+    },
+    "addressInPublicData": false,
+    "settleSeconds": 17,
+    "offerVisibleToOutsider": false,
+    "messages": [
+      {
+        "id": "split.note1",
+        "opensFor": {
+          "bankA": true,
+          "bankB": false,
+          "outsider": false
+        }
+      },
+      {
+        "id": "split.note2",
+        "opensFor": {
+          "bankA": true,
+          "bankB": false,
+          "outsider": false
+        }
+      },
+      {
+        "id": "split.note3",
+        "opensFor": {
+          "bankA": true,
+          "bankB": false,
+          "outsider": false
+        }
+      },
+      {
+        "id": "offer.note1",
+        "opensFor": {
+          "bankA": false,
+          "bankB": true,
+          "outsider": false
+        }
+      },
+      {
+        "id": "offer.note2",
+        "opensFor": {
+          "bankA": true,
+          "bankB": false,
+          "outsider": false
+        }
+      },
+      {
+        "id": "offer.note3",
+        "opensFor": {
+          "bankA": true,
+          "bankB": false,
+          "outsider": false
+        }
+      },
+      {
+        "id": "offer.note4",
+        "opensFor": {
+          "bankA": true,
+          "bankB": false,
+          "outsider": false
+        }
+      },
+      {
+        "id": "offer.terms",
+        "opensFor": {
+          "bankA": false,
+          "bankB": true,
+          "outsider": false
+        }
+      },
+      {
+        "id": "offer.keys",
+        "opensFor": {
+          "bankA": false,
+          "bankB": true,
+          "outsider": false
+        }
+      },
+      {
+        "id": "offer.note5",
+        "opensFor": {
+          "bankA": true,
+          "bankB": false,
+          "outsider": false
+        }
+      },
+      {
+        "id": "accept.note1",
+        "opensFor": {
+          "bankA": false,
+          "bankB": true,
+          "outsider": false
+        }
+      },
+      {
+        "id": "accept.note2",
+        "opensFor": {
+          "bankA": false,
+          "bankB": true,
+          "outsider": false
+        }
+      }
+    ],
+    "bankBReads": [
+      {
+        "id": "offer.note1",
+        "token": "tBOND",
+        "amount": 10
+      },
+      {
+        "id": "offer.terms",
+        "token": "tCASH",
+        "amount": 1000
+      },
+      {
+        "id": "offer.keys",
+        "payTo": "a public spend key"
+      }
+    ],
+    "bankBSeesOffer": {
+      "from": "0xc57C6783CaBE3BC06f6ed66CA0e57D162AFf933C",
+      "give": 1000,
+      "get": 10,
+      "deadline": 1797992882
+    }
+  },
+  "public": {
+    "txs": {
+      "offer": {
+        "hash": "0xce83621839c1aed979976d15903286d474bbf10f435cb479c72c954bb556bdb8",
+        "block": 29673016,
+        "time": 1797906537,
+        "from": "0xc57C6783CaBE3BC06f6ed66CA0e57D162AFf933C",
+        "gasUsed": 207680,
+        "gasLimit": 210496,
+        "callDataBytes": 196,
+        "callDataNonZeroBytes": 81,
+        "logs": 1,
+        "logBytes": 0,
+        "notes": 0,
+        "nullifiers": 0,
+        "commitments": 0,
+        "locked": 0,
+        "tokenTransfers": 0,
+        "transferred": 0
+      },
+      "accept": {
+        "hash": "0xbff4e3df859882d542631516e9837f208dc0cdf20d1c2722c5994116eae7212b",
+        "block": 29673024,
+        "time": 1797906541,
+        "from": "0xF61d8C20CbBe926D850893F92e4FEceb5230Efc3",
+        "gasUsed": 76497,
+        "gasLimit": 81762,
+        "callDataBytes": 36,
+        "callDataNonZeroBytes": 5,
+        "logs": 3,
+        "logBytes": 64,
+        "notes": 0,
+        "nullifiers": 0,
+        "commitments": 0,
+        "locked": 0,
+        "tokenTransfers": 2,
+        "transferred": 1010
+      }
+    },
+    "settleSeconds": 4,
+    "bankABonds": 33.66,
+    "bankBCash": 4771.85
+  }
+}
