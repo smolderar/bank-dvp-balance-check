@@ -1,2 +1,2 @@
-copy-local-runs check-local
+copy-local-runs check-local notes
 attempt 1
