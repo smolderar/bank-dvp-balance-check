@@ -1,2 +1,2 @@
-reveal
+keys match:28 together check tamper
 attempt 1
