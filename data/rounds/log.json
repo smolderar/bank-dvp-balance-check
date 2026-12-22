@@ -58,5 +58,215 @@
     "round": 1,
     "what": "public trade settled",
     "tx": "0x4c4c9d5d30890e41631c877f60dd14b3323328754c0c9fa2595c3f0c45c1f0d4"
+  },
+  {
+    "at": "2026-12-21T22:58:47Z",
+    "round": 2,
+    "what": "bank-a balance set",
+    "tx": "0x28c74946a439124355202e758d3bb7eb70303adf80280ed4e8fc03398e050493"
+  },
+  {
+    "at": "2026-12-21T22:59:05Z",
+    "round": 2,
+    "what": "bank-b balance set",
+    "tx": "0xa7a3c3a14aa5d0aa9b20b925bff67508d7d3d966e8a5dc828c27194ec974ac18"
+  },
+  {
+    "at": "2026-12-21T22:59:31Z",
+    "round": 2,
+    "what": "offered",
+    "tx": "0x11255111c9140d95c10a10818acd0463de439046e6c3e14f08ea588742b41595"
+  },
+  {
+    "at": "2026-12-21T22:59:47Z",
+    "round": 2,
+    "what": "accepted",
+    "tx": "0x4c4975ba406e68f84dc0f40f6dbed18915cd89e557dd5aacb3f493e626bc0ac6"
+  },
+  {
+    "at": "2026-12-21T23:00:11Z",
+    "round": 2,
+    "what": "public trade settled",
+    "tx": "0x7700f4b2d3e78352da6b00a51eae5572a23e37bfc7ee895ad7009912c916dceb"
+  },
+  {
+    "at": "2026-12-21T23:00:22Z",
+    "round": 3,
+    "what": "bank-a balance set",
+    "tx": "0x3fbb00a8c3dd1f50600d1c56f29a549e6de84d33bfca5246a6074e164c0cafc6"
+  },
+  {
+    "at": "2026-12-21T23:00:37Z",
+    "round": 3,
+    "what": "bank-b balance set",
+    "tx": "0xc2b8f5b6f237627302a50690579ae9bee7a7b19b2ed0c600906a90f1bc58b5c4"
+  },
+  {
+    "at": "2026-12-21T23:01:01Z",
+    "round": 3,
+    "what": "offered",
+    "tx": "0xab9da03c1e5a944c13ff494536a43667112eeb7a6d7211148e358d3770150980"
+  },
+  {
+    "at": "2026-12-21T23:01:16Z",
+    "round": 3,
+    "what": "accepted",
+    "tx": "0xfd3ccd780615a467ca21c473d74bad00a9194888b92f9d6fb084aeea8ba5aeb0"
+  },
+  {
+    "at": "2026-12-21T23:01:40Z",
+    "round": 3,
+    "what": "public trade settled",
+    "tx": "0xb5f3bac01b2547a50f8bdb5dd4cfe8765a4fb33b6f3f4cc9154c83823975b515"
+  },
+  {
+    "at": "2026-12-21T23:01:52Z",
+    "round": 4,
+    "what": "bank-a balance set",
+    "tx": "0xa3171bc76d77b4ec059f4ae97e3043e4ef55a08fbcfd56934ed49f6888d2c9cd"
+  },
+  {
+    "at": "2026-12-21T23:02:07Z",
+    "round": 4,
+    "what": "bank-b balance set",
+    "tx": "0xc01d3bae83d9a7207be0140cb242803d98db785d450ba5b8bb61b3cf20a7f455"
+  },
+  {
+    "at": "2026-12-21T23:02:29Z",
+    "round": 4,
+    "what": "offered",
+    "tx": "0xf200213aed3469f92889dba939dbef09f4076a1d3d0ae3569a29a6abf4f47414"
+  },
+  {
+    "at": "2026-12-21T23:02:44Z",
+    "round": 4,
+    "what": "accepted",
+    "tx": "0xf364d5ae97f02c7a4cd3b3b995af2401a4fc6f50d255066c38fde7635df15e78"
+  },
+  {
+    "at": "2026-12-21T23:03:09Z",
+    "round": 4,
+    "what": "public trade settled",
+    "tx": "0x3d0eb17b25d8ec25581566ed7a924fb4f36980f43f31513fa64c48cb2105d200"
+  },
+  {
+    "at": "2026-12-21T23:03:23Z",
+    "round": 5,
+    "what": "outsider: sent gas money to bank-a"
+  },
+  {
+    "at": "2026-12-21T23:03:38Z",
+    "round": 5,
+    "what": "bank-a balance set",
+    "tx": "0x0d8a01ba3361cfcefec8b1525c109a3d92cd3189756044a8d77de9e1b424fcec"
+  },
+  {
+    "at": "2026-12-21T23:03:51Z",
+    "round": 5,
+    "what": "bank-b balance set",
+    "tx": "0x3cce03109b6886320f566f286cb52cbf2e6aab63313c39bf4ee860470b0b1ba9"
+  },
+  {
+    "at": "2026-12-21T23:04:15Z",
+    "round": 5,
+    "what": "offered",
+    "tx": "0x55901cae9ab6d8630cfbbc3f08b53f77c2d61d7b1714210f9612690d01f3e22b"
+  },
+  {
+    "at": "2026-12-21T23:04:30Z",
+    "round": 5,
+    "what": "accepted",
+    "tx": "0x050b3875266fd90eb43bc5cd0ce2e3dcf1ed8238686f3dac2e18cbe6dee734e6"
+  },
+  {
+    "at": "2026-12-21T23:04:55Z",
+    "round": 5,
+    "what": "public trade settled",
+    "tx": "0x8bef4c0c2eab8b8994d58a3ed61cfde8bdae58511954a804fdce5e7268ca1c04"
+  },
+  {
+    "at": "2026-12-21T23:05:05Z",
+    "round": 6,
+    "what": "bank-a balance set",
+    "tx": "0x1205fe40346e1ab17d974985cd70186460b4cffb3db3909392243293a267da26"
+  },
+  {
+    "at": "2026-12-21T23:05:19Z",
+    "round": 6,
+    "what": "bank-b balance set",
+    "tx": "0x40f3af5e25498bc23117f864ff6f92ba272a8c674960353274d84cf49c0e55cb"
+  },
+  {
+    "at": "2026-12-21T23:05:45Z",
+    "round": 6,
+    "what": "offered",
+    "tx": "0x4e31756cf75930f98e61338d7fc4e8c835f6c9d7945341ed7b3b314c5895cef9"
+  },
+  {
+    "at": "2026-12-21T23:05:59Z",
+    "round": 6,
+    "what": "accepted",
+    "tx": "0x6a5931de2f9453c28aab1d53eea2c8e727ce58487e839ee9a8b4c889e81314ba"
+  },
+  {
+    "at": "2026-12-21T23:06:24Z",
+    "round": 6,
+    "what": "public trade settled",
+    "tx": "0x7fcb7f05cda3900fa6fa0ccee04ed63c6fd1eba680a50a63b3ec128bd072c7b2"
+  },
+  {
+    "at": "2026-12-21T23:06:35Z",
+    "round": 7,
+    "what": "bank-a balance set",
+    "tx": "0xda976d4f31de7ff6501c4a8122d07aa28cca0f6dcbec524bd1657bd9b8a22d2a"
+  },
+  {
+    "at": "2026-12-21T23:06:49Z",
+    "round": 7,
+    "what": "bank-b balance set",
+    "tx": "0xfa91252e966f30bff90c0c181bbc6bdce51fdb94cea44523e54c064c06e96cd7"
+  },
+  {
+    "at": "2026-12-21T23:07:14Z",
+    "round": 7,
+    "what": "offered",
+    "tx": "0x0d9fa37926a96eb0aa040e890157781337c5969c1adf9d37bd439abc7519aacd"
+  },
+  {
+    "at": "2026-12-21T23:07:28Z",
+    "round": 7,
+    "what": "accepted",
+    "tx": "0xc5f12d212621bb2dea0e74f720e660b7abe1a882385c517cae9bea9cf8852d9f"
+  },
+  {
+    "at": "2026-12-21T23:07:55Z",
+    "round": 7,
+    "what": "public trade settled",
+    "tx": "0x5b71eadb8dd1bb158a7f0e0188d2d4dff10fadd72de9d732ef84f446c2fbea2e"
+  },
+  {
+    "at": "2026-12-21T23:08:01Z",
+    "round": 8,
+    "what": "waiting for the faucet: test RLS is low"
+  },
+  {
+    "at": "2026-12-22T01:35:26Z",
+    "round": 8,
+    "what": "bank-a: test RLS from the faucet"
+  },
+  {
+    "at": "2026-12-22T01:35:40Z",
+    "round": 8,
+    "what": "bank-b: test RLS from the faucet"
+  },
+  {
+    "at": "2026-12-22T01:35:53Z",
+    "round": 8,
+    "what": "treasury: test RLS from the faucet"
+  },
+  {
+    "at": "2026-12-22T01:36:05Z",
+    "round": "-",
+    "what": "stopped: outsider: RelayerRejectedError: The faucet gives again in 60 min."
   }
 ]
