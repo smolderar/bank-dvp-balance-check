@@ -138,7 +138,7 @@ node src/check.mjs           # also re-reads every transaction from the testnet
 node src/check-local.mjs     # the local Private Network runs
 ```
 
-The last full run on a fresh GitHub runner passed 43 of 43 checks (22 December 2026, 07:48 UTC), and 14 of 14 for the local network. `src/tamper.mjs` changes copies of the results on purpose; the checker caught all 7 changed copies.
+The last full run on a fresh GitHub runner passed 43 of 43 checks (22 December 2026, 08:16 UTC), and 14 of 14 for the local network. `src/tamper.mjs` changes copies of the results on purpose; the checker caught all 7 changed copies.
 
 | Claim | File |
 |---|---|
