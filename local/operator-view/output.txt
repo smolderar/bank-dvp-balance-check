@@ -1,0 +1,169 @@
+## Bank B deploys cash
+Deploying ProductionEnygmaToken token on B...
+Token Deployed At Address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+Stored TOKEN_TCASH_ADDRESS=0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057 in /parfin/rayls-privacy-contracts/.env
+Next step — register the token:
+npx hardhat tokens:register --pn B --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+
+## Bank A deploys bond
+Deploying token on A...
+Token Deployed At Address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+Stored TOKEN_TBOND_ADDRESS=0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057 in /parfin/rayls-privacy-contracts/.env
+Token Deployer Address:  0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Token uri:  test://bond
+Token name:  TBOND
+Next step — register the token:
+npx hardhat tokens:register --pn A --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+
+## register cash
+ i [02:31:19] ✅ Token successfully registered on TokenRegistry!
+ i [02:31:19] 📄 Transaction Hash: 0x94edaea8438f06c943cfcdddbf76369a424e003c989900e42fd57668303f4e9a
+ i [02:31:19] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+ i [02:31:19] 📛 Token Name: TestCash
+ i [02:31:19] 🔤 Token Symbol: TCASH
+ i [02:31:19] 📊 Token Standard: enygma (4)
+ i [02:31:19] ✅ Token Exists: true
+
+## register bond
+ i [02:31:26] ✅ Token successfully registered on TokenRegistry!
+ i [02:31:26] 📄 Transaction Hash: 0xe9da70f0a580f75d323428c2e1932c550fcdb5d0b967d0e3b3928b1104982df2
+ i [02:31:26] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+ i [02:31:26] 📛 Token Name: TBOND
+ i [02:31:26] 🔤 Token Symbol: N/A
+ i [02:31:26] 📊 Token Standard: erc1155-dvp (6)
+ i [02:31:26] ✅ Token Exists: true
+
+## approve on A
+Authorizing TBOND...
+The token "TBOND" (TBOND) got authorized!
+
+## approve on B
+Authorizing TCASH...
+The token "TestCash" (TCASH) got authorized!
+
+## cash to hub
+ i [02:31:46] ✅ Token submitted to the Private Hub!
+ i [02:31:46] 📄 Transaction Hash: 0xad9f22f650c0e2eca220ae790cd0739820c5959f84501d148df73e747d0f0b03
+ i [02:31:46] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+ i [02:31:46] 📛 Token Name: TestCash (TCASH)
+ i [02:31:46] 📊 hubStatus is now WAITING_APPROVAL (1)
+ i [02:31:46] 
+ i [02:31:46] 📋 Next steps (hub path):
+ i [02:31:46] 
+ i [02:31:46] 1) Once the relayer has registered the token on the Private Hub, fetch its resourceId from the hub:
+ i [02:31:46]      npx hardhat tokens:check-resource-id --symbol TCASH
+ i [02:31:46]    Add the printed TOKEN_TCASH_RESOURCE_ID=0x... line to your .env.
+ i [02:31:46] 
+ i [02:31:46] 2) The PNH operator approves the token on the Private Hub:
+ i [02:31:46]      npx hardhat tokens:approve-hub --symbol TCASH
+ i [02:31:46] 
+ i [02:31:46] Once approved, the PNH callback sets hubStatus = AUTHORIZED (2) and private cross-chain operations are enabled.
+
+## bond to hub
+ i [02:31:53] ✅ Token submitted to the Private Hub!
+ i [02:31:53] 📄 Transaction Hash: 0x607689da57e27b7dacfd2ca410f1bf1f929064851629ac834d49b42279e271f5
+ i [02:31:53] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+ i [02:31:53] 📛 Token Name: TBOND (TBOND)
+ i [02:31:53] 📊 hubStatus is now WAITING_APPROVAL (1)
+ i [02:31:53] 
+ i [02:31:53] 📋 Next steps (hub path):
+ i [02:31:53] 
+ i [02:31:53] 1) Once the relayer has registered the token on the Private Hub, fetch its resourceId from the hub:
+ i [02:31:53]      npx hardhat tokens:check-resource-id --symbol TBOND
+ i [02:31:53]    Add the printed TOKEN_TBOND_RESOURCE_ID=0x... line to your .env.
+ i [02:31:53] 
+ i [02:31:53] 2) The PNH operator approves the token on the Private Hub:
+ i [02:31:53]      npx hardhat tokens:approve-hub --symbol TBOND
+ i [02:31:53] 
+ i [02:31:53] Once approved, the PNH callback sets hubStatus = AUTHORIZED (2) and private cross-chain operations are enabled.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+The token got successfully registered with the resourceId 0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563
+Name: "TestCash" | Symbol: "TCASH" | Status: Not Approved
+👉 Add the variable below in .env to interact with this token. Always mention by symbol with flag --token TCASH
+TOKEN_TCASH_RESOURCE_ID=0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563
+Token is not approved yet. Approve it on the hub with: npx hardhat tokens:approve-hub --symbol TCASH
+
+## hub id of TBOND
+Checking token information on the Private Hub...
+The token got successfully registered with the resourceId 0xb10e2d527612073b26eecdfd717e6a320cf44b4afac2b0732d9fcbe2b7fa0cf6
+Name: "TBOND" | Symbol: "TBOND" | Status: Not Approved
+👉 Add the variable below in .env to interact with this token. Always mention by symbol with flag --token TBOND
+TOKEN_TBOND_RESOURCE_ID=0xb10e2d527612073b26eecdfd717e6a320cf44b4afac2b0732d9fcbe2b7fa0cf6
+Token is not approved yet. Approve it on the hub with: npx hardhat tokens:approve-hub --symbol TBOND
+
+## hub approves cash
+✅ The token with resourceId 0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563 got approved!
+
+## hub approves bond
+✅ The token with resourceId 0xb10e2d527612073b26eecdfd717e6a320cf44b4afac2b0732d9fcbe2b7fa0cf6 got approved!
+
+## status bond
+Fetching token statuses on PN A...
+- Token:          TBOND (TBOND)
+- Resource ID:    0xb10e2d527612073b26eecdfd717e6a320cf44b4afac2b0732d9fcbe2b7fa0cf6
+- PN address:     0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+- Public address: 0x0000000000000000000000000000000000000000
+- Privacy Node:   AUTHORIZED (2)
+- Hub:            AUTHORIZED (2)
+- Public Chain:   UNDEFINED (0)
+
+## status cash
+Fetching token statuses on PN B...
+- Token:          TestCash (TCASH)
+- Resource ID:    0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563
+- PN address:     0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+- Public address: 0x0000000000000000000000000000000000000000
+- Privacy Node:   AUTHORIZED (2)
+- Hub:            AUTHORIZED (2)
+- Public Chain:   UNDEFINED (0)
+
+## Bank A issues bonds
+Minting token on A on 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 on 1...
+🚀 ~ .setAction ~ resourceId: 0xb10e2d527612073b26eecdfd717e6a320cf44b4afac2b0732d9fcbe2b7fa0cf6
+✅ Mint on PN A completed
+
+## Bank B issues cash
+Minted 512377 (512377000000000000000000 base units) of token TCASH to address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+
+## Bank A deposits
+Depositing token 1 on A ...
+✅ Deposit on PN A completed
+
+## Bank B deposits
+Depositing 7331 (7331000000000000000000 base units) of token TCASH to Dvp
+-Transaction hash: 0xf9bc43a71db543fd6ebdeac606381869777fc08d4740df9ff6ed8ad9c2f19561
+Transaction confirmed in block 1415
+Deposit completed successfully
+
+## Bank A offers
+Swap token 1 on A ...
+Swapping ERC1155 -> Enygma id=1 with chain=12346 sharedId=0xcdd289ff1c93f23ea3717d3bf07270587535f81b31d0dd6ae53d1d7c03743f99
+✅ Swap on PN A completed
+
+## Bank B accepts
+Swapping Enygma -> ERC1155 id=1 with chain=12345 sharedId=0xcdd289ff1c93f23ea3717d3bf07270587535f81b31d0dd6ae53d1d7c03743f99
+
+## Bank A withdraws the cash
+-Withdrawing 1223 (1223000000000000000000 base units) of token TCASH from Dvp
+Transaction hash: 0xd41c7064f343daaefff6d4ff4aeadee28c807a25e812c5fd0bbab7daedd32b69
+Transaction confirmed in block 2577
+Withdraw completed successfully
+
+## balance
+Checking balance information...
+-Balance of 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 for token ID 1: 10357019211
+
+## balance
+Getting infos... 🔎
+balance: 1223.0
+
+## balance
+Checking balance information...
+-Balance of 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 for token ID 1: 894489983808
+
+## balance
+Getting infos... 🔎
+balance: 505046.0
+
