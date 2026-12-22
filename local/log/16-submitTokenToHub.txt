@@ -1,0 +1,16 @@
+-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/- i [23:52:49] ✅ Token submitted to the Private Hub!
+ i [23:52:49] 📄 Transaction Hash: 0x6951088c6458a1e53717831f15c7be08250fc13775915fd6458e0c4e048d895a
+ i [23:52:49] 🏪 Private Address: 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+ i [23:52:49] 📛 Token Name: TBOND (TBOND)
+ i [23:52:49] 📊 hubStatus is now WAITING_APPROVAL (1)
+ i [23:52:49] 
+ i [23:52:49] 📋 Next steps (hub path):
+ i [23:52:49] 
+ i [23:52:49] 1) Once the relayer has registered the token on the Private Hub, fetch its resourceId from the hub:
+ i [23:52:49]      npx hardhat tokens:check-resource-id --symbol TBOND
+ i [23:52:49]    Add the printed TOKEN_TBOND_RESOURCE_ID=0x... line to your .env.
+ i [23:52:49] 
+ i [23:52:49] 2) The PNH operator approves the token on the Private Hub:
+ i [23:52:49]      npx hardhat tokens:approve-hub --symbol TBOND
+ i [23:52:49] 
+ i [23:52:49] Once approved, the PNH callback sets hubStatus = AUTHORIZED (2) and private cross-chain operations are enabled.

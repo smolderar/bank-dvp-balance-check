@@ -1,12 +1,29 @@
-[23:24:26] rayls init --full --members 4 --public-chain local
-[23:26:11] init exit 1
-[23:26:11] docker compose up -d, try 1
-[23:31:31] exit 0
-[23:31:32] npx hardhat help
-[23:31:36] npx hardhat participants:get-all
-[23:31:40] npx hardhat tokens:enygma:deploy --pn B --name TestCash --symbol TCASH
-[23:31:47] npx hardhat dvp:erc1155:deploy --pn A --uri test://bond --name TBOND
-[23:32:15] npx hardhat tokens:approve-all-pn --pn A
-[23:32:18] npx hardhat tokens:approve-all-pn --pn B
-[23:32:51] npx hardhat tokens:approve-all-hub
-[23:33:25] npx hardhat getAllTokens
+[23:44:25] rayls init --full --members 4 --public-chain local
+[23:51:46] init exit 0
+[23:51:47] npx hardhat tokens:enygma:deploy --pn B --name TestCash --symbol TCASH
+[23:51:55] npx hardhat dvp:erc1155:deploy --pn A --uri test://bond --name TBOND
+[23:52:03] npx hardhat tokens:register --pn B --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+[23:52:10] npx hardhat tokens:register --pn A --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+[23:52:18] npx hardhat tokens:approve-all-pn --pn A
+[23:52:26] npx hardhat tokens:approve-all-pn --pn B
+[23:52:34] npx hardhat submitTokenToHub --pn B --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+[23:52:41] npx hardhat submitTokenToHub --pn A --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+[23:53:34] npx hardhat getAllTokens
+[23:53:37] npx hardhat tokens:check-resource-id --symbol TCASH
+[23:53:41] npx hardhat tokens:check-resource-id --symbol TBOND
+resource ids: cash none bond none
+[23:53:44] npx hardhat tokens:approve-hub --symbol TCASH
+[23:53:47] npx hardhat tokens:approve-hub --symbol TBOND
+[23:54:38] npx hardhat getAllTokens
+[23:54:46] npx hardhat dvp:erc1155:mint --pn A --name TBOND --to 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --id 1 --value 4847
+[23:54:54] npx hardhat tokens:enygma:mint --pn B --symbol TCASH --to 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --amount 512377
+[23:56:01] npx hardhat dvp:erc1155:deposit --pn A --name TBOND --id 1 --amount 73
+[23:56:08] npx hardhat dvp:enygma:deposit --pn B --symbol TCASH --amount 7331
+[23:57:42] npx hardhat dvp:erc1155:enygma:swap --pn A --token-id 1 --token-value 10 --token-data 0x --token-name TBOND --enygma-amount 1000000000000000000000 --enygma-resource-id  --dest-chain-id 12346 --shared-id 0x854e453fddff528e8ca4d6b5f7b6d121a5c0ed00fd6c0a122af7c485fdbabb10
+[23:58:45] npx hardhat dvp:enygma:erc1155:swap --pn B --symbol TCASH --amount 1000000000000000000000 --nft-id 1 --nft-amount-or-one 10 --nft-resource-id  --chain-id 12345 --shared-id 0x854e453fddff528e8ca4d6b5f7b6d121a5c0ed00fd6c0a122af7c485fdbabb10
+[00:00:48] npx hardhat dvp:erc1155:withdraw --pn B --name TBOND --id 1 --value 10
+[00:00:51] npx hardhat dvp:enygma:withdraw --pn A --symbol TCASH --amount 1000
+[00:02:24] npx hardhat dvp:erc1155:get-balance --pn B --name TBOND --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --id 1
+[00:02:27] npx hardhat tokens:enygma:get-balance --pn A --symbol TCASH --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+[00:02:31] npx hardhat dvp:erc1155:get-balance --pn A --name TBOND --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --id 1
+[00:02:34] npx hardhat tokens:enygma:get-balance --pn B --symbol TCASH --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266

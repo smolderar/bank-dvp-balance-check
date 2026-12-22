@@ -1,0 +1,5 @@
+Deploying ProductionEnygmaToken token on B...
+-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-Token Deployed At Address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+Stored TOKEN_TCASH_ADDRESS=0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB in /parfin/rayls-privacy-contracts/.env
+Next step — register the token:
+npx hardhat tokens:register --pn B --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB

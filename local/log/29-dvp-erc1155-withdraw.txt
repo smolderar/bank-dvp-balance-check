@@ -1,0 +1,8 @@
+Withdraw token 1 on B ...
+An unexpected error occurred:
+TypeError: invalid BytesLike value (argument="value", value="", code=INVALID_ARGUMENT, version=6.17.0)
+  code: 'INVALID_ARGUMENT',
+  argument: 'value',
+  value: '',
+  shortMessage: 'invalid BytesLike value'
+}

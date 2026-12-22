@@ -1,0 +1,3 @@
+Checking token information on the Private Hub...
+-No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.

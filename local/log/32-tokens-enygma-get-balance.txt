@@ -1,0 +1,20 @@
+Getting infos... 🔎
+An unexpected error occurred:
+Error: missing revert data (action="call", data=null, reason=null, transaction={ "data": "0x313ce567", "from": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266", "to": "0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB" }, invocation=null, revert=null, code=CALL_EXCEPTION
+  code: 'CALL_EXCEPTION',
+  action: 'call',
+  data: null,
+  reason: null,
+  transaction: {
+    to: '0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB',
+    data: '0x313ce567',
+    from: '0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266'
+  },
+  invocation: null,
+  revert: null,
+  shortMessage: 'missing revert data',
+  info: {
+    error: { code: 3, message: 'execution reverted' },
+    payload: { method: 'eth_call', params: [Array], id: 2, jsonrpc: '2.0' }
+  }
+}

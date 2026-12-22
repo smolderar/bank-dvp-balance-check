@@ -23,7 +23,7 @@ proofs-api Up 4 minutes (healthy)
 public-chain Up 4 minutes (healthy)
 public-chain-init Exited (0) 4 minutes ago
 pubrelayer-a Up 1 second
-pubrelayer-b Up Less than a second
+pubrelayer-b Up 1 second
 pubrelayer-c Up 1 second
 pubrelayer-d Up 1 second
 relayer-a Up 2 seconds

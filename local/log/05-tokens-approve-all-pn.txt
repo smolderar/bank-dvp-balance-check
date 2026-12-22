@@ -1,7 +1,0 @@
-🔨 Running forge build...
-⏱️  Compilation Timing Summary:
-   1. Forge build:           0.33s (no changes)
-   2. Artifact conversion:   skipped (cached)
-   3. TypeChain generation:  skipped (cached)
-   ────────────────────────────────────
-   Total:                    0.36s

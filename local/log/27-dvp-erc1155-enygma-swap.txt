@@ -1,0 +1,9 @@
+Swap token 1 on A ...
+Swapping ERC1155 -> Enygma id=1 with chain=12346 sharedId=0x854e453fddff528e8ca4d6b5f7b6d121a5c0ed00fd6c0a122af7c485fdbabb10
+An unexpected error occurred:
+TypeError: invalid BytesLike value (argument="value", value="", code=INVALID_ARGUMENT, version=6.17.0)
+  code: 'INVALID_ARGUMENT',
+  argument: 'value',
+  value: '',
+  shortMessage: 'invalid BytesLike value'
+}
