@@ -46,11 +46,12 @@ try {
     ({ "bank-a": a, "bank-b": b, treasury: t, outsider: c } = banks);
   };
   await ready();
+  // A swap spends one shielded note, so a top-up always arrives as one note that covers the whole amount.
   const topUp = async (bank, token, need) => {
-    const has = await held(bank, token);
-    if (has >= need) return;
-    await B.sendPrivately(t, token, bank.address, need - has + B.units(1));
-    await B.until("top-up", async () => (await held(bank, token)) >= need);
+    const single = async () => (await B.holdings(bank, both)).notes.some((n) => n.token === token.symbol && !n.locked && n.amount >= need);
+    if (await single()) return;
+    await B.again(() => B.sendPrivately(t, token, bank.address, need + B.units(1)));
+    await B.until("top-up", single);
   };
   const make = async (from, to, give, giveAmount, get, getAmount, seconds = 86400) => {
     const r = await B.offer(from, { to: to.address, give, giveAmount, get, getAmount, deadline: now() + BigInt(seconds) });
@@ -102,27 +103,39 @@ try {
     };
     save();
   }
+  // In the first try Bank B's cash sat in pieces after it had paid, so its second acceptance was refused for that reason and proved nothing. Kept as editFirstTry.
+  if (/NoNoteLargeEnough/.test(out.edit?.acceptsTheSameOfferTwice.answer ?? "")) {
+    out.editFirstTry = out.edit;
+    delete out.edit;
+  }
   if (!out.edit) {
     await ready();
-    const cashHeld = await held(b, cash);
-    const x = await make(a, b, bond, B.units(10), cash, cashHeld + B.units(1000));
+    await topUp(a, bond, B.units(20));
+    await topUp(b, cash, B.units(2500));
+    const price = (await held(b, cash)) + B.units(1000);
+    const x = await make(a, b, bond, B.units(10), cash, price);
     const tooDear = await refused(() => B.accept(b, x.seen, cash, bond));
     const statusForA = (await B.offers(a, both)).find((o) => o.mine && o.commitB === x.seen.commitB)?.status;
     const e = await edit(a, x.mine, { to: b.address, give: bond, giveAmount: B.units(10), get: cash, getAmount: B.units(900), deadline: now() + 86400n });
     const again = await B.until("the edited offer", async () => (await B.offers(b, both)).find((o) => !o.mine && o.hash === e.hash));
+    await topUp(b, cash, price); // enough in one note for every try below
+    const oldTerms = await refused(() => B.accept(b, x.seen, cash, bond));
     const bonds = await held(b, bond);
+    const cashHeld = await held(b, cash);
     const s = await B.accept(b, again, cash, bond);
     await B.until("settlement", async () => (await held(b, bond)) === bonds + B.units(10));
+    const paid = num(cashHeld - (await held(b, cash)));
+    await topUp(b, cash, B.units(1000));
     out.edit = {
-      what: "Bank B can't afford the price, Bank A lowers it, Bank B accepts, then tries to accept again",
+      what: "Bank B can't afford the price, Bank A lowers it, Bank B tries the old terms, accepts the new ones, then tries to accept again",
       offer: x.r.hash,
       bankBTriesToAccept: tooDear,
       offerStatusAtBankAAfterThat: statusForA,
       edit: await record(e.hash),
       accept: await record(s.hash),
-      paid: num(cashHeld - (await held(b, cash))),
+      paid,
       acceptsTheSameOfferTwice: await refused(() => B.accept(b, again, cash, bond)),
-      acceptsTheOldTerms: await refused(() => B.accept(b, { ...x.seen, get: x.seen.get }, cash, bond)),
+      acceptsTheOldTerms: oldTerms,
     };
     save();
   }
