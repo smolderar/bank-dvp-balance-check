@@ -1,7 +1,7 @@
 {
- "at": "2026-12-22T06:26:52Z",
- "passed": 37,
- "of": 37,
+ "at": "2026-12-22T07:48:39Z",
+ "passed": 43,
+ "of": 43,
  "results": [
   {
    "what": "the plan and scripts still match the anchored hashes",
@@ -157,6 +157,33 @@
    "what": "trying every amount: Bank B's salts never match one of Bank A's bond notes",
    "ok": true,
    "detail": "4200007 tries"
+  },
+  {
+   "what": "taken back: Bank A has everything again and Bank B can't accept any more",
+   "ok": true
+  },
+  {
+   "what": "deadline passed: Bank B can't accept, Bank A has everything again, Bank B paid nothing",
+   "ok": true
+  },
+  {
+   "what": "edited offer: too dear is refused, the new price is paid once, the old terms and a second try are refused",
+   "ok": true
+  },
+  {
+   "what": "1 tBOND for 100 tCASH: same size as every other trade",
+   "ok": true,
+   "detail": "offer 12036 bytes, accept 5060 bytes"
+  },
+  {
+   "what": "4,000 tBOND for 400,000 tCASH: same size as every other trade",
+   "ok": true,
+   "detail": "offer 12036 bytes, accept 5060 bytes"
+  },
+  {
+   "what": "1,000 tCASH for 10 tBOND (Bank A pays cash): same size as every other trade",
+   "ok": true,
+   "detail": "offer 12036 bytes, accept 5060 bytes"
   },
   {
    "what": "the anchor is on the chain, before round 1",

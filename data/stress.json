@@ -65,7 +65,114 @@
     "bankAHasEverythingBack": true,
     "bankBPaidNothing": true
   },
-  "edit": {
+  "sizes": [
+    {
+      "name": "1 tBOND for 100 tCASH",
+      "offer": {
+        "hash": "0x76930c3ca5079be0b57798844afb7011ea8ea9f6aad64552456b98301b858a4a",
+        "block": 29700670,
+        "gasUsed": 1787748,
+        "gasLimit": 2197670,
+        "callDataBytes": 12036,
+        "callDataNonZeroBytes": 9633,
+        "logs": 15,
+        "logBytes": 9792,
+        "notes": 5,
+        "nullifiers": 1,
+        "commitments": 1,
+        "locked": 1,
+        "tokenTransfers": 3,
+        "transferred": 253.92
+      },
+      "accept": {
+        "hash": "0xcde0cfa97a716a48b8a8fef56f3f6de1fa95d31d0b4d3c2683342278748f129a",
+        "block": 29700700,
+        "gasUsed": 2242963,
+        "gasLimit": 2797283,
+        "callDataBytes": 5060,
+        "callDataNonZeroBytes": 3565,
+        "logs": 18,
+        "logBytes": 3008,
+        "notes": 2,
+        "nullifiers": 3,
+        "commitments": 5,
+        "locked": 0,
+        "tokenTransfers": 3,
+        "transferred": 309.12
+      }
+    },
+    {
+      "name": "4,000 tBOND for 400,000 tCASH",
+      "offer": {
+        "hash": "0xcf768beeb763cdb7037144fc7f8394648540b1ba646ca6a8f5c64a420a33cebc",
+        "block": 29707913,
+        "gasUsed": 1798390,
+        "gasLimit": 2210541,
+        "callDataBytes": 12036,
+        "callDataNonZeroBytes": 9635,
+        "logs": 15,
+        "logBytes": 9792,
+        "notes": 5,
+        "nullifiers": 1,
+        "commitments": 1,
+        "locked": 1,
+        "tokenTransfers": 3,
+        "transferred": 253.92
+      },
+      "accept": {
+        "hash": "0x62d85d214a5971edbf455e16bfd8b7ea5818f83c4e3aa5869c860af3f2051766",
+        "block": 29707945,
+        "gasUsed": 2125373,
+        "gasLimit": 2654495,
+        "callDataBytes": 5060,
+        "callDataNonZeroBytes": 3573,
+        "logs": 18,
+        "logBytes": 3008,
+        "notes": 2,
+        "nullifiers": 3,
+        "commitments": 5,
+        "locked": 0,
+        "tokenTransfers": 3,
+        "transferred": 309.12
+      }
+    },
+    {
+      "name": "1,000 tCASH for 10 tBOND (Bank A pays cash)",
+      "offer": {
+        "hash": "0x2e3dbf9e641caac8b61023f66748381ba39f8c195a743a7e5a0a39c3308399c3",
+        "block": 29707979,
+        "gasUsed": 1798346,
+        "gasLimit": 2210488,
+        "callDataBytes": 12036,
+        "callDataNonZeroBytes": 9635,
+        "logs": 15,
+        "logBytes": 9792,
+        "notes": 5,
+        "nullifiers": 1,
+        "commitments": 1,
+        "locked": 1,
+        "tokenTransfers": 3,
+        "transferred": 253.92
+      },
+      "accept": {
+        "hash": "0x4e8c8360c8f03d615227997b9795bc41340440155054562f54372af053ac5c71",
+        "block": 29708001,
+        "gasUsed": 2152963,
+        "gasLimit": 2687997,
+        "callDataBytes": 5060,
+        "callDataNonZeroBytes": 3571,
+        "logs": 18,
+        "logBytes": 3008,
+        "notes": 2,
+        "nullifiers": 3,
+        "commitments": 5,
+        "locked": 0,
+        "tokenTransfers": 3,
+        "transferred": 309.12
+      }
+    }
+  ],
+  "editFirstTry": {
     "what": "Bank B can't afford the price, Bank A lowers it, Bank B accepts, then tries to accept again",
     "offer": "0xbb218c6f16f4e93af38fdf925a7e0d7b741e420e29c58bafc14d2d975789db9d",
     "bankBTriesToAccept": {
@@ -115,46 +222,54 @@
       "answer": "NoNoteLargeEnoughError: No single shielded note in the shared vault holds the amount: a swap spends one note."
     }
   },
-  "sizes": [
-    {
-      "name": "1 tBOND for 100 tCASH",
-      "offer": {
-        "hash": "0x76930c3ca5079be0b57798844afb7011ea8ea9f6aad64552456b98301b858a4a",
-        "block": 29700670,
-        "gasUsed": 1787748,
-        "gasLimit": 2197670,
-        "callDataBytes": 12036,
-        "callDataNonZeroBytes": 9633,
-        "logs": 15,
-        "logBytes": 9792,
-        "notes": 5,
-        "nullifiers": 1,
-        "commitments": 1,
-        "locked": 1,
-        "tokenTransfers": 3,
-        "transferred": 253.92
-      },
-      "accept": {
-        "hash": "0xcde0cfa97a716a48b8a8fef56f3f6de1fa95d31d0b4d3c2683342278748f129a",
-        "block": 29700700,
-        "gasUsed": 2242963,
-        "gasLimit": 2797283,
-        "callDataBytes": 5060,
-        "callDataNonZeroBytes": 3565,
-        "logs": 18,
-        "logBytes": 3008,
-        "notes": 2,
-        "nullifiers": 3,
-        "commitments": 5,
-        "locked": 0,
-        "tokenTransfers": 3,
-        "transferred": 309.12
-      }
+  "edit": {
+    "what": "Bank B can't afford the price, Bank A lowers it, Bank B tries the old terms, accepts the new ones, then tries to accept again",
+    "offer": "0x4ed6ce619cc7b11a598b2debccb99589e12c1d0fa52839f2797e3f7f0eb26c70",
+    "bankBTriesToAccept": {
+      "refused": true,
+      "answer": "NoNoteLargeEnoughError: No single shielded note in the shared vault holds the amount: a swap spends one note."
+    },
+    "offerStatusAtBankAAfterThat": "open",
+    "edit": {
+      "hash": "0xe99524449a537e6fd1aa4353aa5679dbe8dcee200759aad928382826ad607a86",
+      "block": 29701244,
+      "gasUsed": 1823818,
+      "gasLimit": 2286492,
+      "callDataBytes": 12100,
+      "callDataNonZeroBytes": 9698,
+      "logs": 17,
+      "logBytes": 9792,
+      "notes": 5,
+      "nullifiers": 1,
+      "commitments": 1,
+      "locked": 1,
+      "tokenTransfers": 3,
+      "transferred": 298.08
+    },
+    "accept": {
+      "hash": "0x3c11028b7e1673d55ef80717796757164ac13d55a3739a6b732296496531a6b2",
+      "block": 29701321,
+      "gasUsed": 2129631,
+      "gasLimit": 2659666,
+      "callDataBytes": 5060,
+      "callDataNonZeroBytes": 3577,
+      "logs": 18,
+      "logBytes": 3008,
+      "notes": 2,
+      "nullifiers": 3,
+      "commitments": 5,
+      "locked": 0,
+      "tokenTransfers": 3,
+      "transferred": 309.12
+    },
+    "paid": 900,
+    "acceptsTheSameOfferTwice": {
+      "refused": true,
+      "answer": "RelayRevertedError: The contract function \"relay\" reverted with the following signature:\n0x28f1b7df"
+    },
+    "acceptsTheOldTerms": {
+      "refused": true,
+      "answer": "RelayRevertedError: The contract function \"relay\" reverted with the following signature:\n0x28f1b7df"
     }
-  ],
-  "stopped": {
-    "at": "2026-12-22T06:42:29Z",
-    "why": "bank-a: Error: no note covers the offer",
-    "steps": []
   }
 }
