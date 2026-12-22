@@ -11,6 +11,10 @@ const say = (m) => {
   const symbol = symbols[BigInt(m.tokenId)] ?? (BigInt(m.tokenId) === BigInt(B.RLS) || BigInt(m.tokenId) === 0n ? "RLS (gas)" : undefined);
   return symbol ? `${Number(BigInt(m.amount) / 10n ** 14n) / 1e4} ${symbol}` : "a public key to pay to";
 };
+process.on("uncaughtException", (e) => {
+  fs.writeFileSync("data/notes.json", JSON.stringify({ stopped: String(e.stack).slice(0, 600) }, null, 1) + "\n");
+  process.exit(1);
+});
 const browser = await B.launch();
 const reader = await B.openBank(browser, "reader");
 const out = {};
