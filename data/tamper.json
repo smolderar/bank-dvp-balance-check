@@ -1,0 +1,71 @@
+{
+ "nothing changed (must pass)": {
+  "caught": false,
+  "by": []
+ },
+ "one guess flipped": {
+  "caught": true,
+  "by": [
+   "private trades, balance of Bank A: same guesses, same score 12 of 20"
+  ]
+ },
+ "one score raised": {
+  "caught": true,
+  "by": [
+   "public trades, balance of Bank B: same guesses, same score 20 of 20"
+  ]
+ },
+ "one coin flipped": {
+  "caught": true,
+  "by": [
+   "every coin and balance follows from the seed 112 coins"
+  ]
+ },
+ "another seed": {
+  "caught": true,
+  "by": [
+   "the revealed seed is the anchored one",
+   "every coin and balance follows from the seed 112 coins",
+   "private trades, balance of Bank A: same guesses, same score 7 of 20",
+   "private trades, balance of Bank B: same guesses, same score 9 of 20",
+   "public trades, balance of Bank A: same guesses, same score 12 of 20",
+   "public trades, balance of Bank B: same guesses, same score 14 of 20",
+   "planted clue: 1,000 gas, balance of Bank A guessing 7 of 20, best clue over all rounds 20 of 28, luck 0.628",
+   "planted clue: 1,000 gas, balance of Bank B guessing 8 of 20, best clue over all rounds 19 of 28, luck 0.928",
+   "planted clue: 10,000 gas, balance of Bank A guessing 7 of 20, best clue over all rounds 20 of 28, luck 0.638",
+   "planted clue: 10,000 gas, balance of Bank B guessing 8 of 20, best clue over all rounds 19 of 28, luck 0.935",
+   "planted clue: 100,000 gas, balance of Bank A guessing 18 of 20, best clue over all rounds 27 of 28, luck 0",
+   "planted clue: 100,000 gas, balance of Bank B guessing 15 of 20, best clue over all rounds 23 of 28, luck 0.032",
+   "second look, balance of Bank A: same result best clue \"accept.gasLimit\" 20 of 28, luck does as well 62.4% of the time",
+   "second look, balance of Bank B: same result best clue \"offer.gasLimit\" 19 of 28, luck does as well 92.8% of the time",
+   "all clues together, private trades, balance of Bank A: same result 16 of 28, luck does as well 29.8% of the time",
+   "all clues together, private trades, balance of Bank B: same result 13 of 28, luck does as well 65.2% of the time",
+   "all clues together, public trades, balance of Bank A: same result 11 of 28, luck does as well 78.5% of the time",
+   "all clues together, public trades, balance of Bank B: same result 20 of 28, luck does as well 5.8% of the time"
+  ]
+ },
+ "one message marked as readable by Bank C": {
+  "caught": true,
+  "by": [
+   "Bank C's key opened none"
+  ]
+ },
+ "Bank B reads another amount": {
+  "caught": true,
+  "by": [
+   "in every offer Bank B read the same three things: 10 tBOND, 1,000 tCASH, a key to pay to",
+   "planted clue: one extra byte of call data, balance of Bank A guessing 20 of 20, best clue over all rounds 28 of 28, luck 0",
+   "planted clue: 1,000 gas, balance of Bank A guessing 12 of 20, best clue over all rounds 20 of 28, luck 0.84",
+   "planted clue: 10,000 gas, balance of Bank A guessing 12 of 20, best clue over all rounds 20 of 28, luck 0.851",
+   "planted clue: 100,000 gas, balance of Bank A guessing 17 of 20, best clue over all rounds 25 of 28, luck 0.002",
+   "second look, balance of Bank A: same result best clue \"accept.callDataNonZeroBytes\" 20 of 28, luck does as well 83.8% of the time",
+   "all clues together, private trades, balance of Bank A: same result 8 of 28, luck does as well 95.5% of the time"
+  ]
+ },
+ "one word added to the plan": {
+  "caught": true,
+  "by": [
+   "the plan and scripts still match the anchored hashes 8 files"
+  ]
+ }
+}

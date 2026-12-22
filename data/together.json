@@ -1,0 +1,38 @@
+{
+ "method": "leave one round out, nearest average over all clues at once",
+ "results": {
+  "private trades, balance of Bank A": {
+   "clues": 41,
+   "right": 8,
+   "of": 28,
+   "luckDoesAsWell": 0.952
+  },
+  "private trades, balance of Bank B": {
+   "clues": 39,
+   "right": 16,
+   "of": 28,
+   "luckDoesAsWell": 0.327
+  },
+  "public trades, balance of Bank A": {
+   "clues": 27,
+   "right": 26,
+   "of": 28,
+   "luckDoesAsWell": 0
+  },
+  "public trades, balance of Bank B": {
+   "clues": 27,
+   "right": 26,
+   "of": 28,
+   "luckDoesAsWell": 0
+  }
+ },
+ "bankBAddsUp": {
+  "bondsReceived": 280,
+  "cashPaid": 28000,
+  "mostEverOffered": 10,
+  "actualBalancesOfBankA": {
+   "lowest": 41.01,
+   "highest": 5983.06
+  }
+ }
+}

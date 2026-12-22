@@ -1,0 +1,182 @@
+{
+ "at": "2026-12-22T06:26:52Z",
+ "passed": 37,
+ "of": 37,
+ "results": [
+  {
+   "what": "the plan and scripts still match the anchored hashes",
+   "ok": true,
+   "detail": "8 files"
+  },
+  {
+   "what": "the anchored hash covers that list",
+   "ok": true
+  },
+  {
+   "what": "the revealed seed is the anchored one",
+   "ok": true
+  },
+  {
+   "what": "every coin and balance follows from the seed",
+   "ok": true,
+   "detail": "112 coins"
+  },
+  {
+   "what": "Bank B's key opened only its own messages",
+   "ok": true,
+   "detail": "336 messages in 28 rounds"
+  },
+  {
+   "what": "Bank A's key opened only its own messages",
+   "ok": true
+  },
+  {
+   "what": "Bank C's key opened none",
+   "ok": true
+  },
+  {
+   "what": "in every offer Bank B read the same three things: 10 tBOND, 1,000 tCASH, a key to pay to",
+   "ok": true
+  },
+  {
+   "what": "each step of the private trade has the same size in every round",
+   "ok": true,
+   "detail": "split 6788 bytes, offer 12036 bytes, accept 5060 bytes"
+  },
+  {
+   "what": "none of the test addresses is in the public data of the private trades",
+   "ok": true
+  },
+  {
+   "what": "Bank C never saw an offer",
+   "ok": true
+  },
+  {
+   "what": "both balances moved by exactly the trade",
+   "ok": true
+  },
+  {
+   "what": "the public trades show the exact balance left",
+   "ok": true
+  },
+  {
+   "what": "private trades, balance of Bank A: same guesses, same score",
+   "ok": true,
+   "detail": "12 of 20"
+  },
+  {
+   "what": "private trades, balance of Bank B: same guesses, same score",
+   "ok": true,
+   "detail": "13 of 20"
+  },
+  {
+   "what": "public trades, balance of Bank A: same guesses, same score",
+   "ok": true,
+   "detail": "20 of 20"
+  },
+  {
+   "what": "public trades, balance of Bank B: same guesses, same score",
+   "ok": true,
+   "detail": "20 of 20"
+  },
+  {
+   "what": "planted clue: one extra byte of call data, balance of Bank A",
+   "ok": true,
+   "detail": "guessing 20 of 20, best clue over all rounds 28 of 28, luck 0"
+  },
+  {
+   "what": "planted clue: one extra byte of call data, balance of Bank B",
+   "ok": true,
+   "detail": "guessing 20 of 20, best clue over all rounds 28 of 28, luck 0"
+  },
+  {
+   "what": "planted clue: 1,000 gas, balance of Bank A",
+   "ok": true,
+   "detail": "guessing 12 of 20, best clue over all rounds 20 of 28, luck 0.84"
+  },
+  {
+   "what": "planted clue: 1,000 gas, balance of Bank B",
+   "ok": true,
+   "detail": "guessing 13 of 20, best clue over all rounds 20 of 28, luck 0.627"
+  },
+  {
+   "what": "planted clue: 10,000 gas, balance of Bank A",
+   "ok": true,
+   "detail": "guessing 12 of 20, best clue over all rounds 20 of 28, luck 0.851"
+  },
+  {
+   "what": "planted clue: 10,000 gas, balance of Bank B",
+   "ok": true,
+   "detail": "guessing 11 of 20, best clue over all rounds 20 of 28, luck 0.634"
+  },
+  {
+   "what": "planted clue: 100,000 gas, balance of Bank A",
+   "ok": true,
+   "detail": "guessing 17 of 20, best clue over all rounds 25 of 28, luck 0.002"
+  },
+  {
+   "what": "planted clue: 100,000 gas, balance of Bank B",
+   "ok": true,
+   "detail": "guessing 18 of 20, best clue over all rounds 27 of 28, luck 0"
+  },
+  {
+   "what": "second look, balance of Bank A: same result",
+   "ok": true,
+   "detail": "best clue \"accept.callDataNonZeroBytes\" 20 of 28, luck does as well 83.8% of the time"
+  },
+  {
+   "what": "second look, balance of Bank B: same result",
+   "ok": true,
+   "detail": "best clue \"offer.gasLimit\" 20 of 28, luck does as well 62.2% of the time"
+  },
+  {
+   "what": "all clues together, private trades, balance of Bank A: same result",
+   "ok": true,
+   "detail": "8 of 28, luck does as well 95.2% of the time"
+  },
+  {
+   "what": "all clues together, private trades, balance of Bank B: same result",
+   "ok": true,
+   "detail": "16 of 28, luck does as well 32.7% of the time"
+  },
+  {
+   "what": "all clues together, public trades, balance of Bank A: same result",
+   "ok": true,
+   "detail": "26 of 28, luck does as well 0% of the time"
+  },
+  {
+   "what": "all clues together, public trades, balance of Bank B: same result",
+   "ok": true,
+   "detail": "26 of 28, luck does as well 0% of the time"
+  },
+  {
+   "what": "trying every amount: the formula is right and the control finds the cash Bank B paid",
+   "ok": true
+  },
+  {
+   "what": "trying every amount: Bank B's salts never match one of Bank A's bond notes",
+   "ok": true,
+   "detail": "4200007 tries"
+  },
+  {
+   "what": "the anchor is on the chain, before round 1",
+   "ok": true,
+   "detail": "block 29649570 < 29649725"
+  },
+  {
+   "what": "every trade transaction reads the same from the chain today",
+   "ok": true,
+   "detail": "140 transactions"
+  },
+  {
+   "what": "the published keys open the same messages again",
+   "ok": true,
+   "detail": "336 messages, 3 keys each"
+  },
+  {
+   "what": "the guesses were committed before the reveal",
+   "ok": true,
+   "detail": "2026-12-22T05:57:08Z then 2026-12-22T05:58:35Z"
+  }
+ ]
+}

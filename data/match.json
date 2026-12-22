@@ -1,0 +1,81 @@
+{
+  "round": 28,
+  "at": "2026-12-22T06:10:20Z",
+  "formula": "Poseidon(owner's public spend key, salt, amount, token id)",
+  "amountsTried": "0.00 to 6,000.00 in steps of 0.01",
+  "commitmentsInTheTrade": 10,
+  "formulaRebuildsBankBsOwnNote": true,
+  "bankBTries": [
+    {
+      "salt": "salt of offer.note1",
+      "token": "tBOND",
+      "tried": 600001,
+      "found": []
+    },
+    {
+      "salt": "salt of offer.terms",
+      "token": "tBOND",
+      "tried": 600001,
+      "found": []
+    },
+    {
+      "salt": "salt of offer.keys",
+      "token": "tBOND",
+      "tried": 600001,
+      "found": []
+    },
+    {
+      "salt": "salt of accept.note1",
+      "token": "tBOND",
+      "tried": 600001,
+      "found": []
+    },
+    {
+      "salt": "salt of accept.note2",
+      "token": "tBOND",
+      "tried": 600001,
+      "found": []
+    },
+    {
+      "salt": "the salt Bank A gave for its incoming cash",
+      "token": "tBOND",
+      "tried": 600001,
+      "found": []
+    },
+    {
+      "salt": "no salt (0)",
+      "token": "tBOND",
+      "tried": 600001,
+      "found": []
+    }
+  ],
+  "control": {
+    "what": "the same search for the cash Bank B itself paid",
+    "salt": "the salt Bank A gave for its incoming cash",
+    "token": "tCASH",
+    "tried": 600001,
+    "found": [
+      {
+        "amount": 1000,
+        "where": "offer, commitA"
+      }
+    ]
+  },
+  "withBankAsOwnSalt": {
+    "message": "split.note1",
+    "balanceLeft": 35.55,
+    "found": [
+      {
+        "amount": 35.55,
+        "where": "split, Commitment"
+      }
+    ]
+  },
+  "triedInAll": 4200007,
+  "balanceFoundByBankB": false,
+  "publicTransfers": {
+    "privateTradeTransactionsRead": 84,
+    "publicTransfersOfEitherToken": 0,
+    "where": []
+  }
+}
