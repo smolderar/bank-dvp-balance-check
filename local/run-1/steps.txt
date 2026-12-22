@@ -1,0 +1,59 @@
+2026-12-22T00:27:03Z rayls init --full --members 4 --public-chain local
+2026-12-22T00:33:01Z init exit 0
+2026-12-22T00:33:01Z npx hardhat tokens:enygma:deploy --pn B --name TestCash --symbol TCASH
+2026-12-22T00:33:08Z npx hardhat dvp:erc1155:deploy --pn A --uri test://bond --name TBOND
+2026-12-22T00:33:15Z npx hardhat tokens:register --pn B --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+2026-12-22T00:33:21Z npx hardhat tokens:register --pn A --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+2026-12-22T00:33:28Z npx hardhat tokens:approve-all-pn --pn A
+2026-12-22T00:33:34Z npx hardhat tokens:approve-all-pn --pn B
+2026-12-22T00:33:41Z npx hardhat submitTokenToHub --pn B --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+2026-12-22T00:33:48Z npx hardhat submitTokenToHub --pn A --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+2026-12-22T00:33:54Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:34:11Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:34:28Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:34:45Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:35:03Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:35:20Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:35:37Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:35:54Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:36:11Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:36:28Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:36:45Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:37:02Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:37:20Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:37:37Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:37:54Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:38:11Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:38:28Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:38:46Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:39:03Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:39:20Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:39:37Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:39:54Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:40:11Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:40:28Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T00:40:46Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:41:03Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:41:20Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:41:37Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:41:54Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:42:11Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:42:28Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:42:45Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:43:03Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:43:20Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:43:37Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:43:54Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:44:11Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:44:28Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:44:46Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:45:03Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:45:20Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:45:37Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:45:54Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:46:12Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:46:29Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:46:46Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:47:03Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:47:20Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T00:47:38Z stopped: a token never reached the hub
