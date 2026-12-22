@@ -1,0 +1,29 @@
+2026-12-22T00:54:16Z rayls init --full --members 4 --public-chain local
+2026-12-22T01:00:40Z init exit 0
+2026-12-22T01:02:40Z npx hardhat tokens:enygma:deploy --pn B --name TestCash --symbol TCASH
+2026-12-22T01:02:47Z npx hardhat dvp:erc1155:deploy --pn A --uri test://bond --name TBOND
+2026-12-22T01:02:54Z npx hardhat tokens:register --pn B --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+2026-12-22T01:03:01Z npx hardhat tokens:register --pn A --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+2026-12-22T01:03:09Z npx hardhat tokens:approve-all-pn --pn A
+2026-12-22T01:03:16Z npx hardhat tokens:approve-all-pn --pn B
+2026-12-22T01:03:23Z npx hardhat submitTokenToHub --pn B --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+2026-12-22T01:03:30Z npx hardhat submitTokenToHub --pn A --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+2026-12-22T01:03:37Z npx hardhat tokens:check-resource-id --symbol TCASH
+2026-12-22T01:03:40Z npx hardhat tokens:check-resource-id --symbol TBOND
+2026-12-22T01:03:43Z npx hardhat tokens:approve-hub --symbol TCASH
+2026-12-22T01:03:50Z npx hardhat tokens:approve-hub --symbol TBOND
+2026-12-22T01:03:57Z npx hardhat tokens:statuses --pn A --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+2026-12-22T01:04:00Z npx hardhat tokens:statuses --pn B --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+2026-12-22T01:04:02Z npx hardhat dvp:erc1155:mint --pn A --name TBOND --to 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --id 1 --value 904847003019
+2026-12-22T01:04:10Z npx hardhat tokens:enygma:mint --pn B --symbol TCASH --to 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --amount 512377
+2026-12-22T01:05:46Z npx hardhat dvp:erc1155:deposit --pn A --name TBOND --id 1 --amount 71911027443
+2026-12-22T01:05:53Z npx hardhat dvp:enygma:deposit --pn B --symbol TCASH --amount 7331
+2026-12-22T01:08:00Z npx hardhat dvp:erc1155:enygma:swap --pn A --token-id 1 --token-value 10357019211 --token-data 0x --token-name TBOND --enygma-amount 1223000000000000000000 --enygma-resource-id 0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563 --dest-chain-id 12346 --shared-id 0x4b4dad7bf4ca7df3926939ef8de1eb16c0270a87921bb51d1a6e3cfc628def3f
+2026-12-22T01:09:07Z npx hardhat dvp:enygma:erc1155:swap --pn B --symbol TCASH --amount 1223000000000000000000 --nft-id 1 --nft-amount-or-one 10357019211 --nft-resource-id 0xb10e2d527612073b26eecdfd717e6a320cf44b4afac2b0732d9fcbe2b7fa0cf6 --chain-id 12345 --shared-id 0x4b4dad7bf4ca7df3926939ef8de1eb16c0270a87921bb51d1a6e3cfc628def3f
+2026-12-22T01:11:44Z npx hardhat dvp:enygma:withdraw --pn A --symbol TCASH --amount 1223
+2026-12-22T01:13:20Z npx hardhat dvp:erc1155:get-balance --pn B --name TBOND --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --id 1
+2026-12-22T01:13:23Z npx hardhat tokens:enygma:get-balance --pn A --symbol TCASH --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2026-12-22T01:13:26Z npx hardhat dvp:erc1155:get-balance --pn A --name TBOND --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --id 1
+2026-12-22T01:13:29Z npx hardhat tokens:enygma:get-balance --pn B --symbol TCASH --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+2026-12-22T01:13:31Z reading the hub
+2026-12-22T01:13:56Z hub reading saved
