@@ -1,42 +1,41 @@
 // Reads the local Private Network Hub the way any of the four banks could, and looks for the numbers of the trade.
-// MODE=decimals prints the cash token's decimals. MODE=look scans every block.
-const hre = require("hardhat");
-const { ethers, artifacts } = hre;
+const { ethers, artifacts } = require("hardhat");
 
 async function main() {
   const env = process.env;
-  if (env.MODE === "decimals") {
-    const p = new ethers.JsonRpcProvider(env.PRIVACY_NODE_B_RPC_URL);
-    const t = new ethers.Contract(env.TOKEN_TCASH_ADDRESS, ["function decimals() view returns (uint8)"], p);
-    console.log(`DECIMALS=${await t.decimals()}`);
-    return;
-  }
   const hub = new ethers.JsonRpcProvider(env.PNH_RPC_URL);
-  const byTopic = {}, bySelector = {};
+  const events = {}, calls = {};
+  console.log = () => {};
   for (const name of await artifacts.getAllFullyQualifiedNames()) {
-    const { abi, contractName } = await artifacts.readArtifact(name);
+    const { abi } = await artifacts.readArtifact(name);
     let i;
     try { i = new ethers.Interface(abi); } catch { continue; }
-    i.forEachEvent((e) => (byTopic[e.topicHash] ??= { contractName, i, name: e.name }));
-    i.forEachFunction((f) => (bySelector[f.selector] ??= { contractName, i, name: f.name }));
+    i.forEachEvent((e) => (events[e.topicHash] ??= e.name));
+    i.forEachFunction((f) => (calls[f.selector] ??= f.name));
   }
   const looked = JSON.parse(env.NUMBERS);
-  const words = Object.fromEntries(Object.entries(looked).map(([k, v]) => [k, BigInt(v).toString(16).padStart(64, "0")]));
+  // The bare number in hex, without padding, so packed data is searched too.
+  const needles = Object.entries(looked).map(([k, v]) => [k, BigInt(v).toString(16)]);
   const last = await hub.getBlockNumber();
-  const txs = [], hits = {};
-  for (let n = Number(env.FROM_BLOCK || 0); n <= last; n++) {
+  const found = Object.fromEntries(needles.map(([k]) => [k, {}]));
+  const summary = {};
+  let transactions = 0, bytes = 0, logs = 0;
+  for (let n = 0; n <= last; n++) {
     const b = await hub.getBlock(n, true);
     for (const t of b.prefetchedTransactions) {
       const r = await hub.getTransactionReceipt(t.hash);
-      const f = bySelector[t.data.slice(0, 10)];
-      const events = r.logs.map((l) => byTopic[l.topics[0]]?.name ?? l.topics[0].slice(0, 10));
-      txs.push({ block: n, tx: t.hash, from: t.from, to: t.to, call: f?.name ?? t.data.slice(0, 10), status: r.status, bytes: (t.data.length - 2) / 2, events });
-      for (const [k, w] of Object.entries(words)) {
-        if (t.data.slice(10).toLowerCase().includes(w)) (hits[k] ??= []).push(`call data of ${f?.name ?? "?"} in block ${n}`);
-        for (const l of r.logs) if ((l.data + l.topics.slice(1).join("")).toLowerCase().includes(w)) (hits[k] ??= []).push(`event ${byTopic[l.topics[0]]?.name ?? "?"} in block ${n}`);
+      const call = calls[t.data.slice(0, 10)] ?? (t.to ? t.data.slice(0, 10) : "contract creation");
+      transactions++;
+      bytes += (t.data.length - 2) / 2;
+      summary[call] = (summary[call] ?? 0) + 1;
+      const mark = (k, where) => (found[k][where] = (found[k][where] ?? 0) + 1);
+      for (const [k, x] of needles) {
+        if (t.data.toLowerCase().includes(x)) mark(k, `call ${call}`);
+        for (const l of r.logs) if ((l.data + l.topics.join("")).toLowerCase().includes(x)) mark(k, `event ${events[l.topics[0]] ?? l.topics[0]}`);
       }
+      for (const l of r.logs) { logs++; bytes += (l.data.length - 2) / 2 + 32 * l.topics.length; }
     }
   }
-  console.log(JSON.stringify({ lastBlock: last, looked, hits, txs }, null, 1));
+  process.stdout.write(JSON.stringify({ blocks: last + 1, transactions, events: logs, bytesSearched: bytes, looked, found, calls: summary }, null, 1) + "\n");
 }
 main().catch((e) => { console.error(e); process.exit(1); });

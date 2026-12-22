@@ -9,6 +9,12 @@ jobs:
   local:
     runs-on: ubuntu-24.04
     timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        run: [1, 2, 3]
+    env:
+      RUN: ${{ matrix.run }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v5
@@ -18,7 +24,7 @@ jobs:
       - name: Build the official rayls CLI
         run: |
           git clone --depth 1 https://github.com/raylsnetwork/rayls-sovereign-cli.git "$RUNNER_TEMP/cli"
-          cd "$RUNNER_TEMP/cli" && git rev-parse HEAD && go build -o "$RUNNER_TEMP/bin/rayls" . && echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+          cd "$RUNNER_TEMP/cli" && echo "CLI_COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV" && go build -o "$RUNNER_TEMP/bin/rayls" . && echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
       - name: Start the network, then trade
         continue-on-error: true
         run: bash local/start.sh && bash local/trade.sh
@@ -26,6 +32,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add local
-          git commit -m "Local network log" || exit 0
-          git pull --rebase && git push
+          git add local/run-$RUN
+          git commit -m "Local network, run $RUN" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep $((i*4)); done
