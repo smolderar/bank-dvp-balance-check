@@ -1,2 +1,2 @@
-rounds2:8-28 guess
+reveal
 attempt 1
