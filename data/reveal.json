@@ -1,0 +1,678 @@
+{
+ "seed": "5710f21464e42de6f89388154bf915e5a51e0d5b81bfb15e907ba7fbd6490eda",
+ "seedSha256": "f3ad8b780a611e59899094d9f1a3a81a255a32c47193919bc1b39d85a251ec03",
+ "guessesCommit": "48c23dbd417171479ef04b005d2fa36b97d308ac",
+ "guessesCommittedAt": "2026-12-22T05:57:08Z",
+ "chanceRange95": [
+  6,
+  14
+ ],
+ "scores": {
+  "private trades, balance of Bank A": {
+   "right": 12,
+   "of": 20,
+   "clueUsed": "seconds from split to offer"
+  },
+  "private trades, balance of Bank B": {
+   "right": 13,
+   "of": 20,
+   "clueUsed": "seconds from offer to settlement"
+  },
+  "public trades, balance of Bank A": {
+   "right": 20,
+   "of": 20,
+   "clueUsed": "balance read from the token contract"
+  },
+  "public trades, balance of Bank B": {
+   "right": 20,
+   "of": 20,
+   "clueUsed": "balance read from the token contract"
+  }
+ },
+ "secondLook": {
+  "balance of Bank A": {
+   "clues": 41,
+   "neverChange": 28,
+   "bestClue": "accept.callDataNonZeroBytes",
+   "right": 20,
+   "of": 28,
+   "luckDoesAsWell": 0.838
+  },
+  "balance of Bank B": {
+   "clues": 39,
+   "neverChange": 26,
+   "bestClue": "offer.gasLimit",
+   "right": 20,
+   "of": 28,
+   "luckDoesAsWell": 0.622
+  }
+ },
+ "planted": {
+  "one extra byte of call data, balance of Bank A": {
+   "guessing": {
+    "clueUsed": "accept.callDataBytes",
+    "right": 20,
+    "of": 20
+   },
+   "everyClue": {
+    "clues": 41,
+    "neverChange": 27,
+    "bestClue": "accept.callDataBytes",
+    "right": 28,
+    "of": 28,
+    "luckDoesAsWell": 0
+   }
+  },
+  "one extra byte of call data, balance of Bank B": {
+   "guessing": {
+    "clueUsed": "accept.callDataBytes",
+    "right": 20,
+    "of": 20
+   },
+   "everyClue": {
+    "clues": 39,
+    "neverChange": 25,
+    "bestClue": "accept.callDataBytes",
+    "right": 28,
+    "of": 28,
+    "luckDoesAsWell": 0
+   }
+  },
+  "1,000 gas, balance of Bank A": {
+   "guessing": {
+    "clueUsed": "seconds from split to offer",
+    "right": 12,
+    "of": 20
+   },
+   "everyClue": {
+    "clues": 41,
+    "neverChange": 28,
+    "bestClue": "accept.callDataNonZeroBytes",
+    "right": 20,
+    "of": 28,
+    "luckDoesAsWell": 0.84
+   }
+  },
+  "1,000 gas, balance of Bank B": {
+   "guessing": {
+    "clueUsed": "seconds from offer to settlement",
+    "right": 13,
+    "of": 20
+   },
+   "everyClue": {
+    "clues": 39,
+    "neverChange": 26,
+    "bestClue": "offer.gasLimit",
+    "right": 20,
+    "of": 28,
+    "luckDoesAsWell": 0.627
+   }
+  },
+  "10,000 gas, balance of Bank A": {
+   "guessing": {
+    "clueUsed": "seconds from split to offer",
+    "right": 12,
+    "of": 20
+   },
+   "everyClue": {
+    "clues": 41,
+    "neverChange": 28,
+    "bestClue": "accept.callDataNonZeroBytes",
+    "right": 20,
+    "of": 28,
+    "luckDoesAsWell": 0.851
+   }
+  },
+  "10,000 gas, balance of Bank B": {
+   "guessing": {
+    "clueUsed": "accept.gasLimit",
+    "right": 11,
+    "of": 20
+   },
+   "everyClue": {
+    "clues": 39,
+    "neverChange": 26,
+    "bestClue": "offer.gasLimit",
+    "right": 20,
+    "of": 28,
+    "luckDoesAsWell": 0.634
+   }
+  },
+  "100,000 gas, balance of Bank A": {
+   "guessing": {
+    "clueUsed": "accept.gasLimit",
+    "right": 17,
+    "of": 20
+   },
+   "everyClue": {
+    "clues": 41,
+    "neverChange": 28,
+    "bestClue": "accept.gasLimit",
+    "right": 25,
+    "of": 28,
+    "luckDoesAsWell": 0.002
+   }
+  },
+  "100,000 gas, balance of Bank B": {
+   "guessing": {
+    "clueUsed": "accept.gasLimit",
+    "right": 18,
+    "of": 20
+   },
+   "everyClue": {
+    "clues": 39,
+    "neverChange": 26,
+    "bestClue": "accept.gasLimit",
+    "right": 27,
+    "of": 28,
+    "luckDoesAsWell": 0
+   }
+  }
+ },
+ "coins": {
+  "1": {
+   "A": {
+    "coin": "small",
+    "balance": 44.13
+   },
+   "B": {
+    "coin": "large",
+    "balance": 481980.08
+   },
+   "A-public": {
+    "coin": "small",
+    "balance": 55.86
+   },
+   "B-public": {
+    "coin": "small",
+    "balance": 5142.15
+   }
+  },
+  "2": {
+   "A": {
+    "coin": "small",
+    "balance": 43.37
+   },
+   "B": {
+    "coin": "small",
+    "balance": 5845.59
+   },
+   "A-public": {
+    "coin": "large",
+    "balance": 5753.96
+   },
+   "B-public": {
+    "coin": "large",
+    "balance": 499664.12
+   }
+  },
+  "3": {
+   "A": {
+    "coin": "large",
+    "balance": 4073.95
+   },
+   "B": {
+    "coin": "small",
+    "balance": 4277.79
+   },
+   "A-public": {
+    "coin": "small",
+    "balance": 55.12
+   },
+   "B-public": {
+    "coin": "small",
+    "balance": 5441.61
+   }
+  },
+  "4": {
+   "A": {
+    "coin": "large",
+    "balance": 5978.05
+   },
+   "B": {
+    "coin": "large",
+    "balance": 583213.78
+   },
+   "A-public": {
+    "coin": "small",
+    "balance": 54.24
+   },
+   "B-public": {
+    "coin": "small",
+    "balance": 4158.39
+   }
+  },
+  "5": {
+   "A": {
+    "coin": "small",
+    "balance": 56.03
+   },
+   "B": {
+    "coin": "small",
+    "balance": 5733.99
+   },
+   "A-public": {
+    "coin": "large",
+    "balance": 5648.3
+   },
+   "B-public": {
+    "coin": "small",
+    "balance": 4687.13
+   }
+  },
+  "6": {
+   "A": {
+    "coin": "large",
+    "balance": 4676.39
+   },
+   "B": {
+    "coin": "small",
+    "balance": 5968.22
+   },
+   "A-public": {
+    "coin": "large",
+    "balance": 5717
+   },
+   "B-public": {
+    "coin": "large",
+    "balance": 472512.97
+   }
+  },
+  "7": {
+   "A": {
+    "coin": "small",
+    "balance": 54.17
+   },
+   "B": {
+    "coin": "large",
+    "balance": 571779.07
+   },
+   "A-public": {
+    "coin": "large",
+    "balance": 5381.06
+   },
+   "B-public": {
+    "coin": "large",
+    "balance": 435504.44
+   }
+  },
+  "8": {
+   "A": {
+    "coin": "small",
+    "balance": 55.77
+   },
+   "B": {
+    "coin": "large",
+    "balance": 592452.87
+   },
+   "A-public": {
+    "coin": "large",
+    "balance": 5835.8
+   },
+   "B-public": {
+    "coin": "small",
+    "balance": 4793.94
+   }
+  },
+  "9": {
+   "A": {
+    "coin": "small",
+    "balance": 51.81
+   },
+   "B": {
+    "coin": "large",
+    "balance": 510585.46
+   },
+   "A-public": {
+    "coin": "large",
+    "balance": 5532.38
+   },
+   "B-public": {
+    "coin": "small",
+    "balance": 5046.25
+   }
+  },
+  "10": {
+   "A": {
+    "coin": "small",
+    "balance": 49.01
+   },
+   "B": {
+    "coin": "small",
+    "balance": 5701.26
+   },
+   "A-public": {
+    "coin": "large",
+    "balance": 4884.74
+   },
+   "B-public": {
+    "coin": "small",
+    "balance": 5332.7
+   }
+  },
+  "11": {
+   "A": {
+    "coin": "large",
+    "balance": 4815.48
+   },
+   "B": {
+    "coin": "large",
+    "balance": 526471.02
+   },
+   "A-public": {
+    "coin": "small",
+    "balance": 43.66
+   },
+   "B-public": {
+    "coin": "small",
+    "balance": 5771.85
+   }
+  },
+  "12": {
+   "A": {
+    "coin": "small",
+    "balance": 48.33
+   },
+   "B": {
+    "coin": "large",
+    "balance": 556616.61
+   },
+   "A-public": {
+    "coin": "large",
+    "balance": 4962.32
+   },
+   "B-public": {
+    "coin": "small",
+    "balance": 5767.5
+   }
+  },
+  "13": {
+   "A": {
+    "coin": "large",
+    "balance": 5786.29
+   },
+   "B": {
+    "coin": "large",
+    "balance": 512121.08
+   },
+   "A-public": {
+    "coin": "large",
+    "balance": 4551.26
+   },
+   "B-public": {
+    "coin": "small",
+    "balance": 4534.91
+   }
+  },
+  "14": {
+   "A": {
+    "coin": "large",
+    "balance": 5472.01
+   },
+   "B": {
+    "coin": "small",
+    "balance": 4121.05
+   },
+   "A-public": {
+    "coin": "large",
+    "balance": 5075.95
+   },
+   "B-public": {
+    "coin": "small",
+    "balance": 4209.44
+   }
+  },
+  "15": {
+   "A": {
+    "coin": "small",
+    "balance": 46.09
+   },
+   "B": {
+    "coin": "small",
+    "balance": 5719.46
+   },
+   "A-public": {
+    "coin": "small",
+    "balance": 52.87
+   },
+   "B-public": {
+    "coin": "small",
+    "balance": 5883.49
+   }
+  },
+  "16": {
+   "A": {
+    "coin": "small",
+    "balance": 48.82
+   },
+   "B": {
+    "coin": "small",
+    "balance": 5788.9
+   },
+   "A-public": {
+    "coin": "small",
+    "balance": 55.21
+   },
+   "B-public": {
+    "coin": "large",
+    "balance": 531441.29
+   }
+  },
+  "17": {
+   "A": {
+    "coin": "small",
+    "balance": 44.37
+   },
+   "B": {
+    "coin": "large",
+    "balance": 452940.57
+   },
+   "A-public": {
+    "coin": "small",
+    "balance": 54.47
+   },
+   "B-public": {
+    "coin": "small",
+    "balance": 5020.27
+   }
+  },
+  "18": {
+   "A": {
+    "coin": "large",
+    "balance": 5983.06
+   },
+   "B": {
+    "coin": "small",
+    "balance": 4970.05
+   },
+   "A-public": {
+    "coin": "large",
+    "balance": 5221.38
+   },
+   "B-public": {
+    "coin": "small",
+    "balance": 4915.39
+   }
+  },
+  "19": {
+   "A": {
+    "coin": "large",
+    "balance": 5146.52
+   },
+   "B": {
+    "coin": "large",
+    "balance": 583212.56
+   },
+   "A-public": {
+    "coin": "small",
+    "balance": 59.42
+   },
+   "B-public": {
+    "coin": "large",
+    "balance": 580336.76
+   }
+  },
+  "20": {
+   "A": {
+    "coin": "small",
+    "balance": 51.03
+   },
+   "B": {
+    "coin": "small",
+    "balance": 4270.28
+   },
+   "A-public": {
+    "coin": "large",
+    "balance": 4216.4
+   },
+   "B-public": {
+    "coin": "large",
+    "balance": 576063.51
+   }
+  },
+  "21": {
+   "A": {
+    "coin": "large",
+    "balance": 5387.03
+   },
+   "B": {
+    "coin": "large",
+    "balance": 499257.86
+   },
+   "A-public": {
+    "coin": "small",
+    "balance": 41.49
+   },
+   "B-public": {
+    "coin": "large",
+    "balance": 534873.72
+   }
+  },
+  "22": {
+   "A": {
+    "coin": "small",
+    "balance": 47.73
+   },
+   "B": {
+    "coin": "small",
+    "balance": 5429.84
+   },
+   "A-public": {
+    "coin": "small",
+    "balance": 42.64
+   },
+   "B-public": {
+    "coin": "small",
+    "balance": 5861.8
+   }
+  },
+  "23": {
+   "A": {
+    "coin": "large",
+    "balance": 5349.9
+   },
+   "B": {
+    "coin": "small",
+    "balance": 5563.07
+   },
+   "A-public": {
+    "coin": "large",
+    "balance": 4458.72
+   },
+   "B-public": {
+    "coin": "large",
+    "balance": 415678.72
+   }
+  },
+  "24": {
+   "A": {
+    "coin": "small",
+    "balance": 41.01
+   },
+   "B": {
+    "coin": "small",
+    "balance": 4935.52
+   },
+   "A-public": {
+    "coin": "small",
+    "balance": 51.46
+   },
+   "B-public": {
+    "coin": "large",
+    "balance": 526033.6
+   }
+  },
+  "25": {
+   "A": {
+    "coin": "small",
+    "balance": 54.71
+   },
+   "B": {
+    "coin": "large",
+    "balance": 569466.42
+   },
+   "A-public": {
+    "coin": "large",
+    "balance": 4374.76
+   },
+   "B-public": {
+    "coin": "small",
+    "balance": 5657.3
+   }
+  },
+  "26": {
+   "A": {
+    "coin": "small",
+    "balance": 59.38
+   },
+   "B": {
+    "coin": "large",
+    "balance": 457093.13
+   },
+   "A-public": {
+    "coin": "small",
+    "balance": 44.29
+   },
+   "B-public": {
+    "coin": "large",
+    "balance": 580821.25
+   }
+  },
+  "27": {
+   "A": {
+    "coin": "large",
+    "balance": 4722.72
+   },
+   "B": {
+    "coin": "small",
+    "balance": 5415.57
+   },
+   "A-public": {
+    "coin": "small",
+    "balance": 43.05
+   },
+   "B-public": {
+    "coin": "large",
+    "balance": 552269.96
+   }
+  },
+  "28": {
+   "A": {
+    "coin": "small",
+    "balance": 45.55
+   },
+   "B": {
+    "coin": "small",
+    "balance": 4082.9
+   },
+   "A-public": {
+    "coin": "small",
+    "balance": 40.21
+   },
+   "B-public": {
+    "coin": "large",
+    "balance": 485069.31
+   }
+  }
+ }
+}
