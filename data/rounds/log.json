@@ -268,5 +268,67 @@
     "at": "2026-12-22T01:36:05Z",
     "round": "-",
     "what": "stopped: outsider: RelayerRejectedError: The faucet gives again in 60 min."
+  },
+  {
+    "at": "2026-12-22T01:37:26Z",
+    "round": 23,
+    "what": "bank-a balance set",
+    "tx": "0xe68441edec27b200855b541b6bccae5597bfd986538d5f771357761ac81bba3b"
+  },
+  {
+    "at": "2026-12-22T01:37:47Z",
+    "round": 23,
+    "what": "bank-b balance set",
+    "tx": "0x13c6343a18ea1643c19212772c5c845bfb60854373a207d5c066eef2af24fca7"
+  },
+  {
+    "at": "2026-12-22T01:38:18Z",
+    "round": 23,
+    "what": "offered",
+    "tx": "0x375325f2aec59967508ef36c2d3ae04cf9b74b9c74b3a5468ab6e0d5a21b643a"
+  },
+  {
+    "at": "2026-12-22T01:38:37Z",
+    "round": 23,
+    "what": "accepted",
+    "tx": "0x4e8ae93d31761b9e0f0380ba556ef8059ac6b2e87cb85378e22bfd3a906ff434"
+  },
+  {
+    "at": "2026-12-22T01:39:03Z",
+    "round": 23,
+    "what": "public trade settled",
+    "tx": "0xdacb25ed43c0d97a22764aaaecf8a35f32b3d629d177bcc3670c7ca2a4f8edaa"
+  },
+  {
+    "at": "2026-12-22T01:39:18Z",
+    "round": 24,
+    "what": "bank-a balance set",
+    "tx": "0xa2f5cba37b74c46fe9046e9e9fab047cdf4954b98b39a19910411725e2ba0f6c"
+  },
+  {
+    "at": "2026-12-22T01:39:35Z",
+    "round": 24,
+    "what": "bank-b balance set",
+    "tx": "0x04a69e6931826575796924072ddae89f3ae90f5c554b9527a393fe55e6e24195"
+  },
+  {
+    "at": "2026-12-22T01:39:41Z",
+    "round": 24,
+    "what": "attempt 1 failed: bank-a: Error: no note covers the offer"
+  },
+  {
+    "at": "2026-12-22T01:40:07Z",
+    "round": 24,
+    "what": "attempt 2 failed: bank-a: Error: no note covers the offer"
+  },
+  {
+    "at": "2026-12-22T01:40:33Z",
+    "round": 24,
+    "what": "attempt 3 failed: bank-a: Error: no note covers the offer"
+  },
+  {
+    "at": "2026-12-22T01:40:33Z",
+    "round": "-",
+    "what": "stopped: bank-a: Error: no note covers the offer"
   }
 ]
