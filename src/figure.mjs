@@ -10,7 +10,7 @@ const page = (w, h, body, title) =>
 
 // 1. Twenty scored trades, one dot each: filled when the script guessed the hidden balance right.
 {
-  const out = [text(60, 92, "Can the other bank guess what I hold?", 48, "#fff", 700), text(60, 140, "28 test trades on Rayls testnet, 21-22 Dec 2026 UTC. One dot = one of the 20 scored trades.", 26, GREY)];
+  const out = [text(60, 92, "Can the other bank guess what I hold?", 48, "#fff", 700), text(60, 140, "28 private and 28 public test trades on Rayls testnet, 21-22 Dec 2026 UTC. One dot = one of 20 scored trades.", 26, GREY)];
   let y = 178;
   for (const [kind, label] of [["public", "Ordinary public balances"], ["private", "Private DvP, Enygma Public (testnet pilot)"]]) {
     out.push(`<rect x="40" y="${y}" width="1520" height="290" rx="14" fill="${ROW}"/>`, text(70, y + 52, label, 32, "#fff", 700));
@@ -36,7 +36,7 @@ const page = (w, h, body, title) =>
   const rows = [
     ["What Bank B gets", ["offer.note1"]],
     ["What Bank B pays, and where to", ["offer.terms", "offer.keys"]],
-    ["What Bank A has left", ["split.note1"]],
+    ["Bank A's change: bonds it keeps", ["split.note1"]],
     ["Bank A's other notes: refund, payment, gas", ["split.note2", "split.note3", "offer.note2", "offer.note3", "offer.note4", "offer.note5"]],
     ["Bank B's change after paying", ["accept.note1", "accept.note2"]],
   ];
