@@ -1,0 +1,192 @@
+## Bank B deploys cash
+Deploying ProductionEnygmaToken token on B...
+Token Deployed At Address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+Stored TOKEN_TCASH_ADDRESS=0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB in /parfin/rayls-privacy-contracts/.env
+Next step — register the token:
+npx hardhat tokens:register --pn B --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+
+## Bank A deploys bond
+Deploying token on A...
+Token Deployed At Address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+Stored TOKEN_TBOND_ADDRESS=0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB in /parfin/rayls-privacy-contracts/.env
+Token Deployer Address:  0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Token uri:  test://bond
+Token name:  TBOND
+Next step — register the token:
+npx hardhat tokens:register --pn A --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+
+## register cash
+ i [00:33:03] ✅ Token successfully registered on TokenRegistry!
+ i [00:33:03] 📄 Transaction Hash: 0xda8ae43a33a1627a0333f70c372211d411590ec4f2aa5a70c1709a12e4a4f0e0
+ i [00:33:03] 🏪 Private Address: 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+ i [00:33:03] 📛 Token Name: TestCash
+ i [00:33:03] 🔤 Token Symbol: TCASH
+ i [00:33:03] 📊 Token Standard: enygma (4)
+ i [00:33:03] ✅ Token Exists: true
+
+## register bond
+ i [00:33:09] ✅ Token successfully registered on TokenRegistry!
+ i [00:33:09] 📄 Transaction Hash: 0x6c872b7bcd6c6a6e749b42e6a5699b14e1a8b1482ef33218fa4e843885bef826
+ i [00:33:09] 🏪 Private Address: 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+ i [00:33:09] 📛 Token Name: TBOND
+ i [00:33:09] 🔤 Token Symbol: N/A
+ i [00:33:09] 📊 Token Standard: erc1155-dvp (6)
+ i [00:33:09] ✅ Token Exists: true
+
+## approve on A
+Authorizing TBOND...
+The token "TBOND" (TBOND) got authorized!
+
+## approve on B
+Authorizing TCASH...
+
+## cash to hub
+ ✖ [00:38:18] ❌ Failed to submit token to the Private Hub
+ ✖ [00:38:18] Error: Token privacyNodeStatus must be AUTHORIZED (2) before submitting to the hub (current: 1). Approve it first with `npx hardhat tokens:approve-pn --pn B --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB`
+
+## bond to hub
+ i [00:38:24] ✅ Token submitted to the Private Hub!
+ i [00:38:24] 📄 Transaction Hash: 0x6951088c6458a1e53717831f15c7be08250fc13775915fd6458e0c4e048d895a
+ i [00:38:24] 🏪 Private Address: 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+ i [00:38:24] 📛 Token Name: TBOND (TBOND)
+ i [00:38:24] 📊 hubStatus is now WAITING_APPROVAL (1)
+ i [00:38:24] 
+ i [00:38:24] 📋 Next steps (hub path):
+ i [00:38:24] 
+ i [00:38:24] 1) Once the relayer has registered the token on the Private Hub, fetch its resourceId from the hub:
+ i [00:38:24]      npx hardhat tokens:check-resource-id --symbol TBOND
+ i [00:38:24]    Add the printed TOKEN_TBOND_RESOURCE_ID=0x... line to your .env.
+ i [00:38:24] 
+ i [00:38:24] 2) The PNH operator approves the token on the Private Hub:
+ i [00:38:24]      npx hardhat tokens:approve-hub --symbol TBOND
+ i [00:38:24] 
+ i [00:38:24] Once approved, the PNH callback sets hubStatus = AUTHORIZED (2) and private cross-chain operations are enabled.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+-No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TCASH
+Checking token information on the Private Hub...
+No token with symbol "TCASH" is registered on the Private Hub yet.
+👉 Make sure `submitTokenToHub` was called and the relayer is running, then retry.
+
+## hub id of TBOND
+Checking token information on the Private Hub...
+The token got successfully registered with the resourceId 0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563
+Name: "TBOND" | Symbol: "TBOND" | Status: Not Approved
+👉 Add the variable below in .env to interact with this token. Always mention by symbol with flag --token TBOND
+TOKEN_TBOND_RESOURCE_ID=0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563
+Token is not approved yet. Approve it on the hub with: npx hardhat tokens:approve-hub --symbol TBOND
+
