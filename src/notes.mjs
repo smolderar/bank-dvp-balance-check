@@ -11,10 +11,6 @@ const say = (m) => {
   const symbol = symbols[BigInt(m.tokenId)] ?? (BigInt(m.tokenId) === BigInt(B.RLS) || BigInt(m.tokenId) === 0n ? "RLS (gas)" : undefined);
   return symbol ? `${Number(BigInt(m.amount) / 10n ** 14n) / 1e4} ${symbol}` : "a public key to pay to";
 };
-process.on("uncaughtException", (e) => {
-  fs.writeFileSync("data/notes.json", JSON.stringify({ stopped: String(e.stack).slice(0, 600) }, null, 1) + "\n");
-  process.exit(1);
-});
 const browser = await B.launch();
 const reader = await B.openBank(browser, "reader");
 const out = {};
@@ -28,9 +24,10 @@ for (let i = 1; i <= 28; i++) {
       reader,
       async (_, a) => {
         const bytes = (h) => Uint8Array.from(h.slice(2).match(/../g) || [], (x) => parseInt(x, 16));
+        const number = (u) => BigInt("0x" + [...u].map((b) => b.toString(16).padStart(2, "0")).join("")).toString();
         return a.list.map((m) => {
           const r = window.enygmaCrypto.decryptNote(bytes(a.key), bytes(m.capsule), bytes(m.encNote));
-          return "error" in r ? null : { tokenId: String(r.tokenId), amount: String(r.amount) };
+          return "error" in r ? null : { tokenId: number(r.tokenId), amount: number(r.amount) };
         });
       },
       { key: keys[who].viewKey, list },
