@@ -1,0 +1,3 @@
+Minting token on A on 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 on 1...
+-🚀 ~ .setAction ~ resourceId: 0xb10e2d527612073b26eecdfd717e6a320cf44b4afac2b0732d9fcbe2b7fa0cf6
+\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/✅ Mint on PN A completed

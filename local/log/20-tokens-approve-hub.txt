@@ -1,2 +1,0 @@
-An unexpected error occurred:
-Error: No resource ID configured for symbol "TCASH". Add TOKEN_TCASH_RESOURCE_ID=0x... to .env before approving this token.

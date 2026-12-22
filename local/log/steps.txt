@@ -1,29 +1,33 @@
-[23:44:25] rayls init --full --members 4 --public-chain local
-[23:51:46] init exit 0
-[23:51:47] npx hardhat tokens:enygma:deploy --pn B --name TestCash --symbol TCASH
-[23:51:55] npx hardhat dvp:erc1155:deploy --pn A --uri test://bond --name TBOND
-[23:52:03] npx hardhat tokens:register --pn B --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
-[23:52:10] npx hardhat tokens:register --pn A --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
-[23:52:18] npx hardhat tokens:approve-all-pn --pn A
-[23:52:26] npx hardhat tokens:approve-all-pn --pn B
-[23:52:34] npx hardhat submitTokenToHub --pn B --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
-[23:52:41] npx hardhat submitTokenToHub --pn A --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
-[23:53:34] npx hardhat getAllTokens
-[23:53:37] npx hardhat tokens:check-resource-id --symbol TCASH
-[23:53:41] npx hardhat tokens:check-resource-id --symbol TBOND
-resource ids: cash none bond none
-[23:53:44] npx hardhat tokens:approve-hub --symbol TCASH
-[23:53:47] npx hardhat tokens:approve-hub --symbol TBOND
-[23:54:38] npx hardhat getAllTokens
-[23:54:46] npx hardhat dvp:erc1155:mint --pn A --name TBOND --to 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --id 1 --value 4847
-[23:54:54] npx hardhat tokens:enygma:mint --pn B --symbol TCASH --to 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --amount 512377
-[23:56:01] npx hardhat dvp:erc1155:deposit --pn A --name TBOND --id 1 --amount 73
-[23:56:08] npx hardhat dvp:enygma:deposit --pn B --symbol TCASH --amount 7331
-[23:57:42] npx hardhat dvp:erc1155:enygma:swap --pn A --token-id 1 --token-value 10 --token-data 0x --token-name TBOND --enygma-amount 1000000000000000000000 --enygma-resource-id  --dest-chain-id 12346 --shared-id 0x854e453fddff528e8ca4d6b5f7b6d121a5c0ed00fd6c0a122af7c485fdbabb10
-[23:58:45] npx hardhat dvp:enygma:erc1155:swap --pn B --symbol TCASH --amount 1000000000000000000000 --nft-id 1 --nft-amount-or-one 10 --nft-resource-id  --chain-id 12345 --shared-id 0x854e453fddff528e8ca4d6b5f7b6d121a5c0ed00fd6c0a122af7c485fdbabb10
-[00:00:48] npx hardhat dvp:erc1155:withdraw --pn B --name TBOND --id 1 --value 10
-[00:00:51] npx hardhat dvp:enygma:withdraw --pn A --symbol TCASH --amount 1000
-[00:02:24] npx hardhat dvp:erc1155:get-balance --pn B --name TBOND --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --id 1
-[00:02:27] npx hardhat tokens:enygma:get-balance --pn A --symbol TCASH --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
-[00:02:31] npx hardhat dvp:erc1155:get-balance --pn A --name TBOND --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --id 1
-[00:02:34] npx hardhat tokens:enygma:get-balance --pn B --symbol TCASH --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+[00:04:05] rayls init --full --members 4 --public-chain local
+[00:10:32] init exit 0
+[00:10:32] npx hardhat tokens:enygma:deploy --pn B --name TestCash --symbol TCASH
+[00:10:40] npx hardhat dvp:erc1155:deploy --pn A --uri test://bond --name TBOND
+[00:10:48] npx hardhat tokens:register --pn B --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+[00:10:55] npx hardhat tokens:register --pn A --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+[00:11:03] npx hardhat tokens:approve-all-pn --pn A
+[00:11:12] npx hardhat tokens:approve-all-pn --pn B
+[00:11:19] npx hardhat submitTokenToHub --pn B --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+[00:11:27] npx hardhat submitTokenToHub --pn A --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+[00:11:35] npx hardhat tokens:check-resource-id --symbol TCASH
+[00:11:56] npx hardhat tokens:check-resource-id --symbol TCASH
+[00:12:15] npx hardhat tokens:check-resource-id --symbol TCASH
+[00:12:33] npx hardhat tokens:check-resource-id --symbol TCASH
+[00:12:54] npx hardhat tokens:check-resource-id --symbol TCASH
+[00:12:58] npx hardhat tokens:check-resource-id --symbol TBOND
+[00:13:00] resource ids: cash 0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563 bond 0xb10e2d527612073b26eecdfd717e6a320cf44b4afac2b0732d9fcbe2b7fa0cf6
+[00:13:00] npx hardhat tokens:approve-hub --symbol TCASH
+[00:13:07] npx hardhat tokens:approve-hub --symbol TBOND
+[00:15:14] npx hardhat tokens:statuses --pn A --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+[00:15:18] npx hardhat tokens:statuses --pn B --token-address 0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+[00:15:21] npx hardhat dvp:erc1155:mint --pn A --name TBOND --to 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --id 1 --value 4847
+[00:15:28] npx hardhat tokens:enygma:mint --pn B --symbol TCASH --to 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --amount 512377
+[00:16:35] npx hardhat dvp:erc1155:deposit --pn A --name TBOND --id 1 --amount 73
+[00:16:42] npx hardhat dvp:enygma:deposit --pn B --symbol TCASH --amount 7331
+[00:18:49] npx hardhat dvp:erc1155:enygma:swap --pn A --token-id 1 --token-value 10 --token-data 0x --token-name TBOND --enygma-amount 1000000000000000000000 --enygma-resource-id 0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563 --dest-chain-id 12346 --shared-id 0xe3858a337e1d23115665f7c8fb700e19234b30ca53470a800d171d2e64507793
+[00:19:57] npx hardhat dvp:enygma:erc1155:swap --pn B --symbol TCASH --amount 1000000000000000000000 --nft-id 1 --nft-amount-or-one 10 --nft-resource-id 0xb10e2d527612073b26eecdfd717e6a320cf44b4afac2b0732d9fcbe2b7fa0cf6 --chain-id 12345 --shared-id 0xe3858a337e1d23115665f7c8fb700e19234b30ca53470a800d171d2e64507793
+[00:22:04] npx hardhat dvp:erc1155:withdraw --pn B --name TBOND --id 1 --value 10
+[00:22:07] npx hardhat dvp:enygma:withdraw --pn A --symbol TCASH --amount 1000
+[00:23:44] npx hardhat dvp:erc1155:get-balance --pn B --name TBOND --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --id 1
+[00:23:46] npx hardhat tokens:enygma:get-balance --pn A --symbol TCASH --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+[00:23:49] npx hardhat dvp:erc1155:get-balance --pn A --name TBOND --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --id 1
+[00:23:52] npx hardhat tokens:enygma:get-balance --pn B --symbol TCASH --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266

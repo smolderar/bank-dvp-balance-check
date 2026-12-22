@@ -1,0 +1,4 @@
+-Withdrawing 1000 (1000000000000000000000 base units) of token TCASH from Dvp
+Transaction hash: 0x3e948171298bbb4a7b2ee94c8bc37cf62ffd25b928e1b6479398d5efe3bcefda
+\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/Transaction confirmed in block 1694
+Withdraw completed successfully

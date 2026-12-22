@@ -1,0 +1,2 @@
+-Swapping Enygma -> ERC1155 id=1 with chain=12345 sharedId=0xe3858a337e1d23115665f7c8fb700e19234b30ca53470a800d171d2e64507793
+\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/

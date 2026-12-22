@@ -1,0 +1,4 @@
+-Depositing 7331 (7331000000000000000000 base units) of token TCASH to Dvp
+\Transaction hash: 0xba248c3589af007e1cb24e4a86dc4c8b2353a75be2489371c9514713a3c5454c
+|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-Transaction confirmed in block 1128
+Deposit completed successfully

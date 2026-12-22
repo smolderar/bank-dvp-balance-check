@@ -1,2 +1,0 @@
--Depositing 7331 (7331000000000000000000 base units) of token TCASH to Dvp
-Error during deposit: execution reverted (unknown custom error) (action="estimateGas", data="0x970ad4f7", reason=null, transaction={ "data": "0xb778f93300000000000000000000000000000000000000000000018d6a0ffab284ac0000", "from": "0xf39Fd6e51aad88F6F4ce6aB8827279

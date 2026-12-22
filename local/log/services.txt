@@ -1,8 +1,8 @@
-audit-explorer Up 2 seconds
+audit-explorer Up 1 second
 certs-init Exited (0) 4 minutes ago
 contracts Up 4 minutes (healthy)
 governance-api Restarting (0) Less than a second ago
-governance-flagger Restarting (0) Less than a second ago
+governance-flagger Up Less than a second
 governance-listener Restarting (0) Less than a second ago
 kos-a Up 3 seconds
 kos-b Up 3 seconds
@@ -22,11 +22,11 @@ private-network-hub Up 4 minutes (healthy)
 proofs-api Up 4 minutes (healthy)
 public-chain Up 4 minutes (healthy)
 public-chain-init Exited (0) 4 minutes ago
-pubrelayer-a Up 1 second
-pubrelayer-b Up 1 second
-pubrelayer-c Up 1 second
+pubrelayer-a Up Less than a second
+pubrelayer-b Up Less than a second
+pubrelayer-c Up Less than a second
 pubrelayer-d Up 1 second
-relayer-a Up 2 seconds
+relayer-a Up 1 second
 relayer-b Up 2 seconds
 relayer-c Up 2 seconds
 relayer-d Up 2 seconds

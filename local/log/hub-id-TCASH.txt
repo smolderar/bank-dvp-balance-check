@@ -1,0 +1,6 @@
+Checking token information on the Private Hub...
+-The token got successfully registered with the resourceId 0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563
+Name: "TestCash" | Symbol: "TCASH" | Status: Not Approved
+👉 Add the variable below in .env to interact with this token. Always mention by symbol with flag --token TCASH
+TOKEN_TCASH_RESOURCE_ID=0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563
+Token is not approved yet. Approve it on the hub with: npx hardhat tokens:approve-hub --symbol TCASH

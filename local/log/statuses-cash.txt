@@ -1,0 +1,8 @@
+Fetching token statuses on PN B...
+- Token:          TestCash (TCASH)
+- Resource ID:    0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563
+- PN address:     0x8bCe54ff8aB45CB075b044AE117b8fD91F9351aB
+- Public address: 0x0000000000000000000000000000000000000000
+- Privacy Node:   AUTHORIZED (2)
+- Hub:            AUTHORIZED (2)
+- Public Chain:   UNDEFINED (0)

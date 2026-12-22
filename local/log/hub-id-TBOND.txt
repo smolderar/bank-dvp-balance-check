@@ -1,0 +1,6 @@
+Checking token information on the Private Hub...
+-The token got successfully registered with the resourceId 0xb10e2d527612073b26eecdfd717e6a320cf44b4afac2b0732d9fcbe2b7fa0cf6
+Name: "TBOND" | Symbol: "TBOND" | Status: Not Approved
+👉 Add the variable below in .env to interact with this token. Always mention by symbol with flag --token TBOND
+TOKEN_TBOND_RESOURCE_ID=0xb10e2d527612073b26eecdfd717e6a320cf44b4afac2b0732d9fcbe2b7fa0cf6
+Token is not approved yet. Approve it on the hub with: npx hardhat tokens:approve-hub --symbol TBOND
