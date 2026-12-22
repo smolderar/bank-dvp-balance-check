@@ -1,6 +1,7 @@
 # Shared helpers for the local Private Network test.
 HERE="$GITHUB_WORKSPACE/local"; OUT="$HERE/run-$RUN"; cd "$HOME/stack"
 ME=0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 # the well-known local development account the stack uses
+sleep() { command sleep $(( $1 >= 60 ? $1 * ${SLOWER:-1} : $1 )); } # SLOWER=2 doubles the long waits
 clean() { sed 's/\x1b\[[0-9;?]*[A-Za-z]//g' | tr '\r' '\n' | sed -E 's/^([-\\|\/]{2,})//' | grep -v '^[[:space:]]*$' | grep -viE 'private.?key|secret|^    at |skipped \(cached\)|Compilation Timing|Forge build|forge build|────|  Total:' | cut -c1-260; }
 inside() { docker compose exec -T "$@"; }
 step() { echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) $*" >> "$OUT/steps.txt"; }
