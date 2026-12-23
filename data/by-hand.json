@@ -1,0 +1,20 @@
+{
+ "what": "Test tokens for one trade by hand in the app, shown in the video",
+ "madeAt": "2026-12-23T22:38:04Z",
+ "accounts": [
+  {
+   "name": "@smolderar",
+   "role": "seller",
+   "received": "45.5500 tBOND",
+   "tx": "0xf20c4c159869914e58ef5b01ac1d5041d9cb72c5f6ab32c158742866b322e194",
+   "faucet": "2,500 test RLS"
+  },
+  {
+   "name": "@smolderar2",
+   "role": "buyer",
+   "received": "6000.0000 tCASH",
+   "tx": "0x674c7f578c6879d24e11e0fb0f5e42a8def3cdc6f80e2ffb781b49c3c12f3b36",
+   "faucet": "2,500 test RLS"
+  }
+ ]
+}
