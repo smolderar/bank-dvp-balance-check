@@ -57,8 +57,8 @@ picture("1-cover", 900, "After a private trade the other bank can open the trade
     if (i % 2 === 0) out.push(box(40, y, 1000, 116));
     out.push(text(70, y + 50, name, 36, WHITE, 700), text(70, y + 94, status, 30, GREY), text(660, y + (who.length > 1 ? 50 : 70), who, 34, open ? YELLOW : WHITE, open ? 700 : 400));
   });
-  out.push(text(60, 1515, ["Canton: in a version 1 settlement the receiver sees all", "consequences. Version 2 (June 2026) lets a token limit that.", "ERC-7984 and CMTAT: enough of the decrypting nodes", "together could open a balance too."], 30, GREY));
-  picture("2-designs", 1680, "Who else can open what the seller has left, in eight designs and with an ordinary public token", out);
+  out.push(text(60, 1515, ["Canton: in a version 1 settlement the receiver sees all", "consequences. Version 2, approved in June 2026, lets a", "token limit that.", "ERC-7984 and CMTAT: enough of the decrypting nodes", "together could open a balance too."], 30, GREY));
+  picture("2-designs", 1720, "Who else can open what the seller has left, in eight designs and with an ordinary public token", out);
 }
 
 // 3. One private trade in three transactions.
@@ -189,7 +189,7 @@ picture("1-cover", 900, "After a private trade the other bank can open the trade
 }
 
 fs.mkdirSync("data/pictures", { recursive: true });
-const browser = await chromium.launch({ executablePath: process.env.CHROME });
+const browser = await chromium.launch({ executablePath: process.env.CHROME, args: ["--font-render-hinting=none"] });
 const page = await browser.newPage({ deviceScaleFactor: 2 });
 for (const { name, w, h, svg } of pictures) {
   fs.writeFileSync(`data/pictures/${name}.svg`, svg);

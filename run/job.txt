@@ -1,2 +1,2 @@
-figure encrypted:2
-attempt 1
+figure
+attempt 2
