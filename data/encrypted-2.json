@@ -1,0 +1,2052 @@
+{
+ "run": 2,
+ "madeAt": "2026-12-23T22:04:20.385Z",
+ "block": 26695935,
+ "blockTime": "2026-12-23T22:03:11.000Z",
+ "rpc": "https://rpc.mevblocker.io",
+ "accessList": "0xcA2E8f1F656CD25C01F05d0b243Ab1ecd4a8ffb6",
+ "tokens": {
+  "cUSDT": {
+   "address": "0xAe0207C757Aa2B4019Ad96edD0092ddc63EF0c50",
+   "blocksRead": [
+    26655936,
+    26695935
+   ],
+   "transfers": 100,
+   "senders": 26,
+   "receivers": 30,
+   "receiversThatAreContracts": 8,
+   "yes": {
+    "receiverMayDecryptAmount": 100,
+    "receiverMayDecryptSendersBalance": 0,
+    "senderMayDecryptOwnBalance": 100,
+    "strangerMayDecryptAmount": 0,
+    "strangerMayDecryptBalance": 0,
+    "everyoneMayDecryptBalance": 0
+   },
+   "rows": [
+    {
+     "tx": "0xfe7f35e0de051bd8654568e241bbe82bb749c9fbd7ec46482aa1234ec066db43",
+     "block": 26693548,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x75ff535515b498555ac4b0f3c519221a9d4e2c5030b8dca7dd1e149b719a3789",
+     "block": 26692042,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x75ff535515b498555ac4b0f3c519221a9d4e2c5030b8dca7dd1e149b719a3789",
+     "block": 26692042,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x75ff535515b498555ac4b0f3c519221a9d4e2c5030b8dca7dd1e149b719a3789",
+     "block": 26692042,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x75ff535515b498555ac4b0f3c519221a9d4e2c5030b8dca7dd1e149b719a3789",
+     "block": 26692042,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x75ff535515b498555ac4b0f3c519221a9d4e2c5030b8dca7dd1e149b719a3789",
+     "block": 26692042,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x75ff535515b498555ac4b0f3c519221a9d4e2c5030b8dca7dd1e149b719a3789",
+     "block": 26692042,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x4b07cd5f05f7e269f1444045780d8cc07ea5ae8a7f8372db661b0b94bc25b636",
+     "block": 26690372,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x4b07cd5f05f7e269f1444045780d8cc07ea5ae8a7f8372db661b0b94bc25b636",
+     "block": 26690372,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x4b07cd5f05f7e269f1444045780d8cc07ea5ae8a7f8372db661b0b94bc25b636",
+     "block": 26690372,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xbd38195c692ebbf79b7be208a427aa84fbaf22ea49598b6c3a45cd9b54e79e49",
+     "block": 26687207,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xbd38195c692ebbf79b7be208a427aa84fbaf22ea49598b6c3a45cd9b54e79e49",
+     "block": 26687207,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xbd38195c692ebbf79b7be208a427aa84fbaf22ea49598b6c3a45cd9b54e79e49",
+     "block": 26687207,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xbd38195c692ebbf79b7be208a427aa84fbaf22ea49598b6c3a45cd9b54e79e49",
+     "block": 26687207,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xbd38195c692ebbf79b7be208a427aa84fbaf22ea49598b6c3a45cd9b54e79e49",
+     "block": 26687207,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x1fa95bf983a4e834d5c68dc27a4828ec50c7c1017727884b5e9c414ddae05cad",
+     "block": 26685654,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x1096d6fbc59b224807b30545fd587af4c1382c0e7631832a48d29924a2dd5402",
+     "block": 26685627,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x2748f4ea4210a517ee4c1eef90bda0bcc6c4e43df4dc6ee30a44df642c8388d9",
+     "block": 26685245,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x2748f4ea4210a517ee4c1eef90bda0bcc6c4e43df4dc6ee30a44df642c8388d9",
+     "block": 26685245,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x2748f4ea4210a517ee4c1eef90bda0bcc6c4e43df4dc6ee30a44df642c8388d9",
+     "block": 26685245,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x2748f4ea4210a517ee4c1eef90bda0bcc6c4e43df4dc6ee30a44df642c8388d9",
+     "block": 26685245,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x2748f4ea4210a517ee4c1eef90bda0bcc6c4e43df4dc6ee30a44df642c8388d9",
+     "block": 26685245,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x2748f4ea4210a517ee4c1eef90bda0bcc6c4e43df4dc6ee30a44df642c8388d9",
+     "block": 26685245,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xbc9ffe7f8553fad7532aeee5da6f4c4768b5d80c5dfb5980263b590abe4ad361",
+     "block": 26683191,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xbc9ffe7f8553fad7532aeee5da6f4c4768b5d80c5dfb5980263b590abe4ad361",
+     "block": 26683191,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xbc9ffe7f8553fad7532aeee5da6f4c4768b5d80c5dfb5980263b590abe4ad361",
+     "block": 26683191,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x9261cee4c8f5ae1d8a07b49f31bb3841960448af26fe9ce22202fc6213d257c5",
+     "block": 26683183,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x2754f656246c818c537de05d35bdbca3e2c34da066479c36df1b9011337ef0bd",
+     "block": 26680576,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x2754f656246c818c537de05d35bdbca3e2c34da066479c36df1b9011337ef0bd",
+     "block": 26680576,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x2754f656246c818c537de05d35bdbca3e2c34da066479c36df1b9011337ef0bd",
+     "block": 26680576,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x2754f656246c818c537de05d35bdbca3e2c34da066479c36df1b9011337ef0bd",
+     "block": 26680576,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x2754f656246c818c537de05d35bdbca3e2c34da066479c36df1b9011337ef0bd",
+     "block": 26680576,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x2754f656246c818c537de05d35bdbca3e2c34da066479c36df1b9011337ef0bd",
+     "block": 26680576,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xd6e33a889acda6931c6b6169ec81f232fedb953d07818a411f2e437a210d136a",
+     "block": 26678837,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xa3d83890d965b7a53ff27e9294f7d2fa433bebcdb83e0adbe8461e0dcaf0e8e5",
+     "block": 26678669,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x0b9cc9363ad75906c36c90f93ea9206e5d6d6324b68d6f06404ecd0d8faecce5",
+     "block": 26678427,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x0b9cc9363ad75906c36c90f93ea9206e5d6d6324b68d6f06404ecd0d8faecce5",
+     "block": 26678427,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x0b9cc9363ad75906c36c90f93ea9206e5d6d6324b68d6f06404ecd0d8faecce5",
+     "block": 26678427,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x0b9cc9363ad75906c36c90f93ea9206e5d6d6324b68d6f06404ecd0d8faecce5",
+     "block": 26678427,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x0b9cc9363ad75906c36c90f93ea9206e5d6d6324b68d6f06404ecd0d8faecce5",
+     "block": 26678427,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x0b9cc9363ad75906c36c90f93ea9206e5d6d6324b68d6f06404ecd0d8faecce5",
+     "block": 26678427,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x6f62c2270bf845159e2c93d028848e5ef577aa1dc45953017c5408a682038a73",
+     "block": 26676140,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x6f62c2270bf845159e2c93d028848e5ef577aa1dc45953017c5408a682038a73",
+     "block": 26676140,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x6f62c2270bf845159e2c93d028848e5ef577aa1dc45953017c5408a682038a73",
+     "block": 26676140,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x6f62c2270bf845159e2c93d028848e5ef577aa1dc45953017c5408a682038a73",
+     "block": 26676140,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x6f62c2270bf845159e2c93d028848e5ef577aa1dc45953017c5408a682038a73",
+     "block": 26676140,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x6f62c2270bf845159e2c93d028848e5ef577aa1dc45953017c5408a682038a73",
+     "block": 26676140,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x41b181ccf41d0e333c16af26f49a908336cca29292bd628e41418f74679a846b",
+     "block": 26673927,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x41b181ccf41d0e333c16af26f49a908336cca29292bd628e41418f74679a846b",
+     "block": 26673927,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x41b181ccf41d0e333c16af26f49a908336cca29292bd628e41418f74679a846b",
+     "block": 26673927,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x41b181ccf41d0e333c16af26f49a908336cca29292bd628e41418f74679a846b",
+     "block": 26673927,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x41b181ccf41d0e333c16af26f49a908336cca29292bd628e41418f74679a846b",
+     "block": 26673927,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x41b181ccf41d0e333c16af26f49a908336cca29292bd628e41418f74679a846b",
+     "block": 26673927,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x1701484d303d9180730f17349fe3c07ca2c846a8191dcdb377211ed28f89e299",
+     "block": 26669250,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x1701484d303d9180730f17349fe3c07ca2c846a8191dcdb377211ed28f89e299",
+     "block": 26669250,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x1701484d303d9180730f17349fe3c07ca2c846a8191dcdb377211ed28f89e299",
+     "block": 26669250,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x1701484d303d9180730f17349fe3c07ca2c846a8191dcdb377211ed28f89e299",
+     "block": 26669250,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x1701484d303d9180730f17349fe3c07ca2c846a8191dcdb377211ed28f89e299",
+     "block": 26669250,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x1701484d303d9180730f17349fe3c07ca2c846a8191dcdb377211ed28f89e299",
+     "block": 26669250,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x499645476e938da3bbaf893cb4babdea6e6d949ccd56d0be9736d4e380aabb0b",
+     "block": 26666201,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x499645476e938da3bbaf893cb4babdea6e6d949ccd56d0be9736d4e380aabb0b",
+     "block": 26666201,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x499645476e938da3bbaf893cb4babdea6e6d949ccd56d0be9736d4e380aabb0b",
+     "block": 26666201,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x499645476e938da3bbaf893cb4babdea6e6d949ccd56d0be9736d4e380aabb0b",
+     "block": 26666201,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x499645476e938da3bbaf893cb4babdea6e6d949ccd56d0be9736d4e380aabb0b",
+     "block": 26666201,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x499645476e938da3bbaf893cb4babdea6e6d949ccd56d0be9736d4e380aabb0b",
+     "block": 26666201,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x68faa80a822302f590894e984d7fd8e60b68740d30dcd480bcf010592f9c32bd",
+     "block": 26665825,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x68faa80a822302f590894e984d7fd8e60b68740d30dcd480bcf010592f9c32bd",
+     "block": 26665825,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x68faa80a822302f590894e984d7fd8e60b68740d30dcd480bcf010592f9c32bd",
+     "block": 26665825,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x68faa80a822302f590894e984d7fd8e60b68740d30dcd480bcf010592f9c32bd",
+     "block": 26665825,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x68faa80a822302f590894e984d7fd8e60b68740d30dcd480bcf010592f9c32bd",
+     "block": 26665825,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x68faa80a822302f590894e984d7fd8e60b68740d30dcd480bcf010592f9c32bd",
+     "block": 26665825,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x17d962918459d8494245b9c36386610b78bb238b5dbe837dd07805fbd330333d",
+     "block": 26664942,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x17d962918459d8494245b9c36386610b78bb238b5dbe837dd07805fbd330333d",
+     "block": 26664942,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x17d962918459d8494245b9c36386610b78bb238b5dbe837dd07805fbd330333d",
+     "block": 26664942,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x17d962918459d8494245b9c36386610b78bb238b5dbe837dd07805fbd330333d",
+     "block": 26664942,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x17d962918459d8494245b9c36386610b78bb238b5dbe837dd07805fbd330333d",
+     "block": 26664942,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x17d962918459d8494245b9c36386610b78bb238b5dbe837dd07805fbd330333d",
+     "block": 26664942,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x516047c14cb097c3ebcf217c20ef8352f6c84c0e23917c401a5390de260443b8",
+     "block": 26662480,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x516047c14cb097c3ebcf217c20ef8352f6c84c0e23917c401a5390de260443b8",
+     "block": 26662480,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x516047c14cb097c3ebcf217c20ef8352f6c84c0e23917c401a5390de260443b8",
+     "block": 26662480,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x516047c14cb097c3ebcf217c20ef8352f6c84c0e23917c401a5390de260443b8",
+     "block": 26662480,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x516047c14cb097c3ebcf217c20ef8352f6c84c0e23917c401a5390de260443b8",
+     "block": 26662480,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xba177bd973bc20246ffb036ff2348cb63638287abc9eab4c9ec81ec6b8336341",
+     "block": 26662310,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x214206b0501687a26d418a72d470cdf1184969dbb0bc72735dde4b50887ec499",
+     "block": 26661338,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xce989c875e38d2360af69122b093aa2e935c5979f8b79ce4bcc063b23b148f3d",
+     "block": 26659930,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xce989c875e38d2360af69122b093aa2e935c5979f8b79ce4bcc063b23b148f3d",
+     "block": 26659930,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xce989c875e38d2360af69122b093aa2e935c5979f8b79ce4bcc063b23b148f3d",
+     "block": 26659930,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xce989c875e38d2360af69122b093aa2e935c5979f8b79ce4bcc063b23b148f3d",
+     "block": 26659930,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xce989c875e38d2360af69122b093aa2e935c5979f8b79ce4bcc063b23b148f3d",
+     "block": 26659930,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xce989c875e38d2360af69122b093aa2e935c5979f8b79ce4bcc063b23b148f3d",
+     "block": 26659930,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x5b42ea2990c023affe2f45c24441b02ccd93ad06a97d3d164b1f4755b133426c",
+     "block": 26659059,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x5b42ea2990c023affe2f45c24441b02ccd93ad06a97d3d164b1f4755b133426c",
+     "block": 26659059,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x5b42ea2990c023affe2f45c24441b02ccd93ad06a97d3d164b1f4755b133426c",
+     "block": 26659059,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x5b42ea2990c023affe2f45c24441b02ccd93ad06a97d3d164b1f4755b133426c",
+     "block": 26659059,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x5b42ea2990c023affe2f45c24441b02ccd93ad06a97d3d164b1f4755b133426c",
+     "block": 26659059,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x5b42ea2990c023affe2f45c24441b02ccd93ad06a97d3d164b1f4755b133426c",
+     "block": 26659059,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x0fa88963e0e94591804f9a17b1930f45306a80855b98012d5f967de13fb620ba",
+     "block": 26659003,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x0fa88963e0e94591804f9a17b1930f45306a80855b98012d5f967de13fb620ba",
+     "block": 26659003,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x0fa88963e0e94591804f9a17b1930f45306a80855b98012d5f967de13fb620ba",
+     "block": 26659003,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x0fa88963e0e94591804f9a17b1930f45306a80855b98012d5f967de13fb620ba",
+     "block": 26659003,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    }
+   ]
+  },
+  "cUSDC": {
+   "address": "0xe978F22157048E5DB8E5d07971376e86671672B2",
+   "blocksRead": [
+    26680936,
+    26695935
+   ],
+   "transfers": 100,
+   "senders": 39,
+   "receivers": 43,
+   "receiversThatAreContracts": 21,
+   "yes": {
+    "receiverMayDecryptAmount": 100,
+    "receiverMayDecryptSendersBalance": 0,
+    "senderMayDecryptOwnBalance": 100,
+    "strangerMayDecryptAmount": 0,
+    "strangerMayDecryptBalance": 0,
+    "everyoneMayDecryptBalance": 0
+   },
+   "rows": [
+    {
+     "tx": "0x8bfdbf3c154220aba32b89bb996721c55f1be22cc3ecb9a6740d49be50605557",
+     "block": 26694685,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x9c6628216042952989f2567001031c0f83b21b7a9a3e1f4ae10116f811f67edc",
+     "block": 26694584,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x9c6628216042952989f2567001031c0f83b21b7a9a3e1f4ae10116f811f67edc",
+     "block": 26694584,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xfe8f26308b3d311ce84f18b19530720efbf035db3167e4355d15b05dc1174629",
+     "block": 26694542,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xfe8f26308b3d311ce84f18b19530720efbf035db3167e4355d15b05dc1174629",
+     "block": 26694542,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x5b5a5ab3881976c78cd6e800d1e9db3ecd51d69a89dbded3c64e94b1ead611a4",
+     "block": 26694327,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x5b5a5ab3881976c78cd6e800d1e9db3ecd51d69a89dbded3c64e94b1ead611a4",
+     "block": 26694327,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xc75864a76a3ce2a2413e29314c6a61c3aa08ef9548afaf6ba5411852ddf51e9d",
+     "block": 26693915,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xc75864a76a3ce2a2413e29314c6a61c3aa08ef9548afaf6ba5411852ddf51e9d",
+     "block": 26693915,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xe2a3d92e9024bf3e8fe5adfb736787824c09a5c73e9aadd30e55d4f090851876",
+     "block": 26693856,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xe2a3d92e9024bf3e8fe5adfb736787824c09a5c73e9aadd30e55d4f090851876",
+     "block": 26693856,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x581fea5a78e5dc25e2bfb6bc71d26aea58ae2a73c55353695568978fa2545809",
+     "block": 26693514,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x581fea5a78e5dc25e2bfb6bc71d26aea58ae2a73c55353695568978fa2545809",
+     "block": 26693514,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xf014c0466945fc89b2b5480f769cd239103e8f19ec7bf39bd37a821e49eeba1a",
+     "block": 26693412,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xf014c0466945fc89b2b5480f769cd239103e8f19ec7bf39bd37a821e49eeba1a",
+     "block": 26693412,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xb0661d717bcf966b568aa9ff9916b8c1a3ff30405d4f24ae5be5d072b59dd5e5",
+     "block": 26692067,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xb0661d717bcf966b568aa9ff9916b8c1a3ff30405d4f24ae5be5d072b59dd5e5",
+     "block": 26692067,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xb49aa2a283eb4ffcef23304e6e09e30db0612e4c75a35152914aed258c619241",
+     "block": 26692056,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xb49aa2a283eb4ffcef23304e6e09e30db0612e4c75a35152914aed258c619241",
+     "block": 26692056,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xfc4584044c24f83f627667c035223ad3ad79e9d10db0fdc7836cbe568699f391",
+     "block": 26692048,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xfc4584044c24f83f627667c035223ad3ad79e9d10db0fdc7836cbe568699f391",
+     "block": 26692048,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xfc4584044c24f83f627667c035223ad3ad79e9d10db0fdc7836cbe568699f391",
+     "block": 26692048,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x6a68b5c1d06cb5931f908f3777f93a59c4c32494f200f6650adc4607df155895",
+     "block": 26692042,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xb9662d0abc0def0db69bba99a100373f32c16ddeb7dcd3181b85c12a276f70c3",
+     "block": 26692035,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xeee3acc1e00b8c2f867654bbc69d2cb86379272ac264a5c006054898954472c8",
+     "block": 26692014,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xd6c9c78ff0c44a7db89bdc6e075e4838f1f39189fcf4ec5956935814ad288606",
+     "block": 26691644,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xd6c9c78ff0c44a7db89bdc6e075e4838f1f39189fcf4ec5956935814ad288606",
+     "block": 26691644,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xd6c9c78ff0c44a7db89bdc6e075e4838f1f39189fcf4ec5956935814ad288606",
+     "block": 26691644,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x454f79594e0072659426ba500c72b08a5619d65aefe1a1cb5509dc45ed6f1d0a",
+     "block": 26691637,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x7ef9615a09d7e7c9ebb7e4e597537bb17853cfe3650133501f1497b666c84c63",
+     "block": 26691633,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x7ef9615a09d7e7c9ebb7e4e597537bb17853cfe3650133501f1497b666c84c63",
+     "block": 26691633,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x7ef9615a09d7e7c9ebb7e4e597537bb17853cfe3650133501f1497b666c84c63",
+     "block": 26691633,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x732a04c9e8f9ec11731cae4f9010159d663c752caa2dba2dc60efc41f6bd5006",
+     "block": 26691627,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x6b3615185086735f02b82f0547179b47dcc9ee1b3a9cdb7ab21b3d01e2d9b202",
+     "block": 26691617,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x4b4edd179f882eca8d6068ce346680ab0c6f15a4e6a45fe787ad0ce6148f13b4",
+     "block": 26689792,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x4b4edd179f882eca8d6068ce346680ab0c6f15a4e6a45fe787ad0ce6148f13b4",
+     "block": 26689792,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x4b4edd179f882eca8d6068ce346680ab0c6f15a4e6a45fe787ad0ce6148f13b4",
+     "block": 26689792,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xdd916f64f3776034e30fdb59ba04ab9894cc00b37b266f6b6077b725bc0b4f20",
+     "block": 26689780,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x24cc766d829243ff6ecbd55855c5243507092c27105fe30dbcb02393a5115803",
+     "block": 26689030,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x24cc766d829243ff6ecbd55855c5243507092c27105fe30dbcb02393a5115803",
+     "block": 26689030,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x1e20f9a4bd7e4294cf0ed733fb18a993acedb4d77304e0fba25d84d61d2106ce",
+     "block": 26688011,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x1e20f9a4bd7e4294cf0ed733fb18a993acedb4d77304e0fba25d84d61d2106ce",
+     "block": 26688011,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x690e03a85dfc52ce7bf40c850a909adc4d46113cd1526902e9b31ba3a719bfa5",
+     "block": 26687104,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x690e03a85dfc52ce7bf40c850a909adc4d46113cd1526902e9b31ba3a719bfa5",
+     "block": 26687104,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x690e03a85dfc52ce7bf40c850a909adc4d46113cd1526902e9b31ba3a719bfa5",
+     "block": 26687104,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x93e6f59a403250a7d9c7edc7350eece532ccf18d56b9b7954854186f91494a67",
+     "block": 26687097,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xb31b56391fea6042b25d904062bae5195f4d4ca7cd8b844b6b5ede5da5bd32e3",
+     "block": 26686554,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xb31b56391fea6042b25d904062bae5195f4d4ca7cd8b844b6b5ede5da5bd32e3",
+     "block": 26686554,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xba31c74da23b87b0689de094d26ff100f0d10a250bee2ecd3882fd68bca1d556",
+     "block": 26686216,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xba31c74da23b87b0689de094d26ff100f0d10a250bee2ecd3882fd68bca1d556",
+     "block": 26686216,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xba31c74da23b87b0689de094d26ff100f0d10a250bee2ecd3882fd68bca1d556",
+     "block": 26686216,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xba31c74da23b87b0689de094d26ff100f0d10a250bee2ecd3882fd68bca1d556",
+     "block": 26686216,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xba31c74da23b87b0689de094d26ff100f0d10a250bee2ecd3882fd68bca1d556",
+     "block": 26686216,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xba31c74da23b87b0689de094d26ff100f0d10a250bee2ecd3882fd68bca1d556",
+     "block": 26686216,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xba31c74da23b87b0689de094d26ff100f0d10a250bee2ecd3882fd68bca1d556",
+     "block": 26686216,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xcaa22609c786f534e665ed0c7211a93c73f890a3a8abb35cc81e5db525457efa",
+     "block": 26685961,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xb6802bb59f15626dbb44ac6783e64c9aff3260f9ee894bf9bbe4b87da85b5ea5",
+     "block": 26685647,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x76f150c69da8f6850f72c4c160b53b1a509b0576ae85601c89c1dc6c70e77208",
+     "block": 26685445,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x76f150c69da8f6850f72c4c160b53b1a509b0576ae85601c89c1dc6c70e77208",
+     "block": 26685445,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x76f150c69da8f6850f72c4c160b53b1a509b0576ae85601c89c1dc6c70e77208",
+     "block": 26685445,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x01de51bd0deb95a96c360a8ba8d07560d2a02d096626aa0ef68278612fbe4dd2",
+     "block": 26685439,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x6b086ac5ee848c8080a278b1d8a70150a65c3ba5a497bddc2cb14b5fef19040e",
+     "block": 26685380,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x6b086ac5ee848c8080a278b1d8a70150a65c3ba5a497bddc2cb14b5fef19040e",
+     "block": 26685380,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x6b086ac5ee848c8080a278b1d8a70150a65c3ba5a497bddc2cb14b5fef19040e",
+     "block": 26685380,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x6cff128203d46d45a987991531d0f4aa2288c64ff7e704adbeb7c90709c57a57",
+     "block": 26685374,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x21cd089d523a5b939ccc06691c40bfa29d097ff6433f571a0ffa794919d27029",
+     "block": 26685254,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x21cd089d523a5b939ccc06691c40bfa29d097ff6433f571a0ffa794919d27029",
+     "block": 26685254,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x51ceda3ce4f1518430d2d7db0250749edf41c1ae9dfc45fd69086d6f39459d41",
+     "block": 26685006,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x51ceda3ce4f1518430d2d7db0250749edf41c1ae9dfc45fd69086d6f39459d41",
+     "block": 26685006,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x51ceda3ce4f1518430d2d7db0250749edf41c1ae9dfc45fd69086d6f39459d41",
+     "block": 26685006,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x51ceda3ce4f1518430d2d7db0250749edf41c1ae9dfc45fd69086d6f39459d41",
+     "block": 26685006,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x51ceda3ce4f1518430d2d7db0250749edf41c1ae9dfc45fd69086d6f39459d41",
+     "block": 26685006,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x51ceda3ce4f1518430d2d7db0250749edf41c1ae9dfc45fd69086d6f39459d41",
+     "block": 26685006,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x51ceda3ce4f1518430d2d7db0250749edf41c1ae9dfc45fd69086d6f39459d41",
+     "block": 26685006,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x6e24a509c1525dfc16c8a598e12d35e200d75cf21533f7da88c58f69d165ec79",
+     "block": 26684784,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xaa052bd4d6c2bfd2949bc2b832792a177771aa426f9e574c46781a3903b97747",
+     "block": 26684761,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xaa052bd4d6c2bfd2949bc2b832792a177771aa426f9e574c46781a3903b97747",
+     "block": 26684761,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0xaa052bd4d6c2bfd2949bc2b832792a177771aa426f9e574c46781a3903b97747",
+     "block": 26684761,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x6db059ec775d8eabcf5ca007377c5bee116f7e02636bec453666073510afda22",
+     "block": 26684755,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x7e164a07e5b47e39241e0ca2c328e1156a4cbc5ae229f2112deb02a9d9166afc",
+     "block": 26682660,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x7e164a07e5b47e39241e0ca2c328e1156a4cbc5ae229f2112deb02a9d9166afc",
+     "block": 26682660,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x7e164a07e5b47e39241e0ca2c328e1156a4cbc5ae229f2112deb02a9d9166afc",
+     "block": 26682660,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x8af07464b532233dc934c846e01c157a1f5251aafbfff39503f6db57a2caa8b8",
+     "block": 26682652,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x693bbfd32ff843a9399839faa990f3c33c4cd7a83d5f57e328f9f48d3266cbcd",
+     "block": 26681642,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x693bbfd32ff843a9399839faa990f3c33c4cd7a83d5f57e328f9f48d3266cbcd",
+     "block": 26681642,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x693bbfd32ff843a9399839faa990f3c33c4cd7a83d5f57e328f9f48d3266cbcd",
+     "block": 26681642,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x46b7c0e55d9695021242fcb8209763ff2d4091fcf0832ee2c3785cfbf94b9c32",
+     "block": 26681634,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x75159b57f5a9dad6db6f11b24daedbd1fdcab57cc3024246c51c3a3be8316f0e",
+     "block": 26681304,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x75159b57f5a9dad6db6f11b24daedbd1fdcab57cc3024246c51c3a3be8316f0e",
+     "block": 26681304,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x75159b57f5a9dad6db6f11b24daedbd1fdcab57cc3024246c51c3a3be8316f0e",
+     "block": 26681304,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x75159b57f5a9dad6db6f11b24daedbd1fdcab57cc3024246c51c3a3be8316f0e",
+     "block": 26681304,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x75159b57f5a9dad6db6f11b24daedbd1fdcab57cc3024246c51c3a3be8316f0e",
+     "block": 26681304,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x75159b57f5a9dad6db6f11b24daedbd1fdcab57cc3024246c51c3a3be8316f0e",
+     "block": 26681304,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x75159b57f5a9dad6db6f11b24daedbd1fdcab57cc3024246c51c3a3be8316f0e",
+     "block": 26681304,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x4ef3f278e9cdddbe1b7d1ffaa89c79b0f705e8eaed6b8e1d4ab9789f378038b2",
+     "block": 26681300,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x4ef3f278e9cdddbe1b7d1ffaa89c79b0f705e8eaed6b8e1d4ab9789f378038b2",
+     "block": 26681300,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x4ef3f278e9cdddbe1b7d1ffaa89c79b0f705e8eaed6b8e1d4ab9789f378038b2",
+     "block": 26681300,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x4ef3f278e9cdddbe1b7d1ffaa89c79b0f705e8eaed6b8e1d4ab9789f378038b2",
+     "block": 26681300,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x4ef3f278e9cdddbe1b7d1ffaa89c79b0f705e8eaed6b8e1d4ab9789f378038b2",
+     "block": 26681300,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    },
+    {
+     "tx": "0x4ef3f278e9cdddbe1b7d1ffaa89c79b0f705e8eaed6b8e1d4ab9789f378038b2",
+     "block": 26681300,
+     "receiverMayDecryptAmount": true,
+     "receiverMayDecryptSendersBalance": false,
+     "senderMayDecryptOwnBalance": true,
+     "strangerMayDecryptAmount": false,
+     "strangerMayDecryptBalance": false,
+     "everyoneMayDecryptBalance": false
+    }
+   ]
+  }
+ }
+}
