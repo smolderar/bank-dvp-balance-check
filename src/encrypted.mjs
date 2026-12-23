@@ -6,15 +6,15 @@ import fs from "node:fs";
 import { Contract, Interface, JsonRpcProvider, ZeroAddress, getAddress, id } from "ethers";
 
 const run = process.argv[2] ?? "1";
-const RPC = process.env.ETH_RPC ?? (run === "2" ? "https://eth.llamarpc.com" : "https://ethereum-rpc.publicnode.com");
+const PUBLIC = ["https://ethereum-rpc.publicnode.com", "https://eth.llamarpc.com", "https://eth.drpc.org", "https://rpc.mevblocker.io", "https://1rpc.io/eth", "https://eth.merkle.io"];
+const RPCS = process.env.ETH_RPC ? [process.env.ETH_RPC] : run === "2" ? [...PUBLIC].reverse() : PUBLIC;
 const TOKENS = { cUSDT: "0xAe0207C757Aa2B4019Ad96edD0092ddc63EF0c50", cUSDC: "0xe978F22157048E5DB8E5d07971376e86671672B2" }; // docs.zama.org/protocol/addresses/mainnet/apps
 const ACCESS_LIST = "0xcA2E8f1F656CD25C01F05d0b243Ab1ecd4a8ffb6"; // @fhevm/solidity 0.13.4, config/ZamaConfig.sol
-const [WANTED, BACK, STEP] = [100, 200_000, 10_000];
+const [WANTED, BACK, STEP] = [100, 200_000, 5_000];
 
-const provider = new JsonRpcProvider(RPC, 1, { staticNetwork: true, batchMaxCount: 20 });
 const token = new Interface(["function confidentialBalanceOf(address) view returns (bytes32)", "function symbol() view returns (string)"]);
 const list = new Interface(["function persistAllowed(bytes32 handle, address account) view returns (bool)", "function isAllowedForDecryption(bytes32 handle) view returns (bool)"]);
-const multicall = new Contract("0xcA11bde05977b3631167028862bE2a173976CA11", ["function aggregate3((address target, bool allowFailure, bytes callData)[] calls) view returns ((bool success, bytes returnData)[])"], provider);
+const MULTICALL = ["function aggregate3((address target, bool allowFailure, bytes callData)[] calls) view returns ((bool success, bytes returnData)[])"];
 // ERC-7984 has had two versions of this event; the second one adds a memo.
 const TRANSFER = [id("ConfidentialTransfer(address,address,bytes32)"), id("ConfidentialTransfer(address,address,bytes32,bytes32)")];
 const address = (topic) => getAddress(`0x${topic.slice(26)}`);
@@ -28,20 +28,37 @@ const again = async (what, tries = 5) => {
       await new Promise((r) => setTimeout(r, 2000 * i));
     }
 };
-const ask = async (calls, block) => {
+const ask = async (calls, block, tries) => {
   const out = [];
   for (let i = 0; i < calls.length; i += 200) {
     const part = calls.slice(i, i + 200).map(([target, abi, name, args]) => ({ target, allowFailure: false, callData: abi.encodeFunctionData(name, args) }));
-    const got = await again(() => multicall.aggregate3(part, { blockTag: block }));
+    const got = await again(() => multicall.aggregate3(part, { blockTag: block }), tries);
     got.forEach((g, j) => out.push(calls[i + j][1].decodeFunctionResult(calls[i + j][2], g.returnData)[0]));
   }
   return out;
 };
 
-process.on("uncaughtException", (e) => {
-  fs.writeFileSync(`data/encrypted-${run}.json`, JSON.stringify({ run: Number(run), stoppedAt: new Date().toISOString(), error: String(e.shortMessage ?? e.message ?? e).slice(0, 300) }, null, 1) + "\n");
+// Free endpoints limit what they answer, so take the first one that can read both logs and contracts.
+let provider, multicall, RPC;
+const refused = {};
+for (const url of RPCS) {
+  provider = new JsonRpcProvider(url, 1, { staticNetwork: true, batchMaxCount: 1 });
+  multicall = new Contract("0xcA11bde05977b3631167028862bE2a173976CA11", MULTICALL, provider);
+  try {
+    const head = await provider.getBlockNumber();
+    for (const back of [0, 60_000]) await provider.getLogs({ address: TOKENS.cUSDT, topics: [TRANSFER], fromBlock: head - back - STEP, toBlock: head - back - 5 });
+    await ask([[TOKENS.cUSDT, token, "symbol", []]], head - 5, 1);
+    RPC = url;
+    break;
+  } catch (e) {
+    refused[new URL(url).host] = String(e.shortMessage ?? e.message ?? e).slice(0, 200);
+  }
+}
+const save = (x) => fs.writeFileSync(`data/encrypted-${run}.json`, JSON.stringify(x, null, 1) + "\n");
+if (!RPC) {
+  save({ run: Number(run), stoppedAt: new Date().toISOString(), refused });
   process.exit(1);
-});
+}
 
 const block = (await again(() => provider.getBlockNumber())) - 5;
 const { timestamp } = await again(() => provider.getBlock(block));
@@ -88,4 +105,4 @@ for (const [name, address_] of Object.entries(TOKENS)) {
   };
   console.log(name, JSON.stringify({ ...result.tokens[name], rows: undefined }, null, 1));
 }
-fs.writeFileSync(`data/encrypted-${run}.json`, JSON.stringify(result, null, 1) + "\n");
+save(result);
