@@ -1,7 +1,7 @@
 // The same question on two live encrypted tokens: after a transfer, who may decrypt what? See PLAN-ADDENDUM-5.md.
 // Read-only: it reads event logs and an access list on Ethereum, nothing is signed or sent.
 //   node src/encrypted.mjs 1    first reading, writes data/encrypted-1.json
-//   node src/encrypted.mjs 2    second reading, later and through another RPC provider
+//   node src/encrypted.mjs 2    second reading, half an hour later
 import fs from "node:fs";
 import { Contract, Interface, JsonRpcProvider, ZeroAddress, getAddress, id } from "ethers";
 
