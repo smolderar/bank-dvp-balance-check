@@ -7,11 +7,11 @@ export const seedHash = () => sha256(secret());
 const draw = (net, round, bank) => createHmac("sha256", secret()).update(`${net}/${round}/${bank}`).digest();
 export const coin = (net, round, bank) => (draw(net, round, bank)[0] & 1 ? "large" : "small");
 const RANGE = { A: { small: [40, 60], large: [4000, 6000] }, B: { small: [4000, 6000], large: [400000, 600000] } };
-export function target(net, round, bank) { // in cents, so the arithmetic stays exact
+export function target(net, round, bank) { // in millionths, so every balance is a number that can't turn up by accident
   const [low, high] = RANGE[bank][coin(net, round, bank)];
-  return low * 100 + (draw(net, round, bank).readUInt32BE(4) % ((high - low) * 100)) + 1;
+  return low * 1e6 + (draw(net, round, bank).readUIntBE(4, 6) % ((high - low) * 1e6)) + 1;
 }
-export const dec = (cents) => `${Math.floor(cents / 100)}.${String(cents % 100).padStart(2, "0")}`;
+export const dec = (n) => `${Math.floor(n / 1e6)}.${String(n % 1e6).padStart(6, "0")}`;
 export const PRACTICE = Array.from({ length: 20 }, (_, i) => i + 1); // more practice than on Rayls, so the reader gets a better chance
 export const SCORED = Array.from({ length: 20 }, (_, i) => i + 21);
-export const BONDS = 1000, CASH = 100000; // every trade: 10 bonds for 1,000 in cash
+export const BONDS = 10e6, CASH = 1000e6; // every trade: 10 bonds for 1,000 in cash

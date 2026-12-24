@@ -1,10 +1,9 @@
 cd "$(dirname "$0")/../.."
-VERBOSE= DATA=/tmp/lab timeout 1500 node networks/paladin/run.mjs 1,2,3,4
-mkdir -p lab/data && cp -r /tmp/lab/paladin lab/data/
-kubectl get pods -n paladin -o jsonpath='{range .items[*]}{.metadata.name}{": "}{range .spec.containers[*]}{.name}{" "}{end}{"\n"}{end}'
-for n in 1 2 3; do
-  p=$(kubectl get pods -n paladin -o name | grep "node$n" | grep paladin- | head -1)
-  kubectl exec -n paladin "$p" -c postgres -- sh -c 'PGPASSWORD="$POSTGRES_PASSWORD" psql -U "${POSTGRES_USER:-postgres}" -h 127.0.0.1 -l -t | cut -c1-60; PGPASSWORD="$POSTGRES_PASSWORD" pg_dumpall -U "${POSTGRES_USER:-postgres}" -h 127.0.0.1 --data-only' > /tmp/node$n.sql 2> /tmp/node$n.err
-  echo "node$n $p: $(wc -c < /tmp/node$n.sql) bytes"; head -c 300 /tmp/node$n.err; grep -c . /tmp/node$n.sql; grep '^COPY' /tmp/node$n.sql | cut -c1-120
-done
-gzip -9 -c /tmp/node3.sql > lab/data/node3.sql.gz; ls -la lab/data
+rm -rf /tmp/lab
+time DATA=/tmp/lab timeout 1900 node networks/paladin/run.mjs
+bash networks/paladin/dump.sh /tmp/lab/paladin
+node networks/guess.mjs /tmp/lab /tmp/lab/guesses.json
+node networks/search.mjs /tmp/lab /tmp/lab/search.json
+node networks/nodes.mjs /tmp/lab /tmp/lab/nodes.json
+du -sh /tmp/lab/paladin; ls -la /tmp/lab/paladin | tail -5
+rm -rf lab/data; mkdir -p lab/data && cp /tmp/lab/*.json lab/data/ && cp /tmp/lab/paladin/R0* /tmp/lab/paladin/node-bankB.sql.gz lab/data/
