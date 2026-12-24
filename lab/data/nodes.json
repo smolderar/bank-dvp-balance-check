@@ -1,1 +1,31 @@
-{}
+{
+ "paladin": {
+  "bankA": {
+   "bytes": 2468981,
+   "different numbers": 21493,
+   "Bank A's bonds before": 40,
+   "Bank A's bonds left": 40,
+   "Bank B's cash before": 0,
+   "Bank B's cash left": 0,
+   "decoys (amounts never used, of 80)": 0
+  },
+  "bankB": {
+   "bytes": 2050037,
+   "different numbers": 20903,
+   "Bank A's bonds before": 0,
+   "Bank A's bonds left": 0,
+   "Bank B's cash before": 40,
+   "Bank B's cash left": 40,
+   "decoys (amounts never used, of 80)": 0
+  },
+  "issuer": {
+   "bytes": 5340202,
+   "different numbers": 42124,
+   "Bank A's bonds before": 40,
+   "Bank A's bonds left": 40,
+   "Bank B's cash before": 40,
+   "Bank B's cash left": 38,
+   "decoys (amounts never used, of 80)": 0
+  }
+ }
+}

@@ -1,1 +1,150 @@
-{}
+{
+ "paladin": {
+  "issuer": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "state noto type=NotoCoin.amount"
+    ]
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "bonds traded": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "state noto type=NotoCoin.amount",
+     "state noto type=NotoLockedCoin.amount"
+    ]
+   },
+   "cash paid": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   }
+  },
+  "bankA": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "state noto type=NotoCoin.amount"
+    ]
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "bonds traded": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "state noto type=NotoCoin.amount",
+     "state noto type=NotoLockedCoin.amount"
+    ]
+   },
+   "cash paid": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "state zeto type=ZetoCoin.amount"
+    ]
+   }
+  },
+  "bankB": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "state zeto type=ZetoCoin.amount"
+    ]
+   },
+   "bonds traded": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "state noto type=NotoCoin.amount"
+    ]
+   },
+   "cash paid": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "state zeto type=ZetoCoin.amount"
+    ]
+   }
+  },
+  "outside": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "bonds traded": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "cash paid": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   }
+  }
+ }
+}

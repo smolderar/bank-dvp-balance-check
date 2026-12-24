@@ -53,3 +53,25 @@ paladin tokens: bonds 0x7a8ca48a792c1e20a511e05130e7fb14d28109ee, cash 0xd055faf
 paladin round 37 settled in 13 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
 paladin round 38 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
 paladin round 39 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 40 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+
+real	14m28.955s
+user	0m15.698s
+sys	0m1.370s
+issuer: 5340202 bytes
+bankA: 2468981 bytes
+bankB: 2050037 bytes
+paladin issuer    Bank A's bonds before: 0 | Bank A's bonds left: 40 | Bank B's cash before: 0 | Bank B's cash left: 0 | bonds traded: 40 | cash paid: 0
+paladin bankA     Bank A's bonds before: 0 | Bank A's bonds left: 40 | Bank B's cash before: 0 | Bank B's cash left: 0 | bonds traded: 40 | cash paid: 40
+paladin bankB     Bank A's bonds before: 0 | Bank A's bonds left: 0 | Bank B's cash before: 0 | Bank B's cash left: 40 | bonds traded: 40 | cash paid: 40
+paladin outside   Bank A's bonds before: 0 | Bank A's bonds left: 0 | Bank B's cash before: 0 | Bank B's cash left: 0 | bonds traded: 0 | cash paid: 0
+paladin    bankA     {"bytes":2468981,"different numbers":21493,"Bank A's bonds before":40,"Bank A's bonds left":40,"Bank B's cash before":0,"Bank B's cash left":0,"decoys (amounts never used, of 80)":0}
+paladin    bankB     {"bytes":2050037,"different numbers":20903,"Bank A's bonds before":0,"Bank A's bonds left":0,"Bank B's cash before":40,"Bank B's cash left":40,"decoys (amounts never used, of 80)":0}
+paladin    issuer    {"bytes":5340202,"different numbers":42124,"Bank A's bonds before":40,"Bank A's bonds left":40,"Bank B's cash before":40,"Bank B's cash left":38,"decoys (amounts never used, of 80)":0}
+2.7M	/tmp/lab/paladin
+-rw-r--r-- 1 runner runner    6087 Dec 24 16:30 R39.json.gz
+-rw-r--r-- 1 runner runner    6100 Dec 24 16:31 R40.json.gz
+-rw-r--r-- 1 runner runner  602498 Dec 24 16:31 node-bankA.sql.gz
+-rw-r--r-- 1 runner runner  567288 Dec 24 16:31 node-bankB.sql.gz
+-rw-r--r-- 1 runner runner 1224579 Dec 24 16:31 node-issuer.sql.gz
+exit 0
