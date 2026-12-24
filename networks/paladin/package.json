@@ -1,0 +1,6 @@
+{
+  "name": "paladin-check",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@lfdecentralizedtrust/paladin-sdk": "1.0.1-rc.2", "ethers": "6.13.4" }
+}
