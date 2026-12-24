@@ -11,3 +11,8 @@ JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted 
 paladin | takes the bonds back 1 | balances as expected | the other bank's node has no balance | the sale is run after Bank A took its bonds back: refused (PD012216: Transaction reverted LockNotActive("0xe97e9c17336ec6bb4dbe0da1c43c8a55594bc9f4830bbc5b0d78f8f41d6294)
 paladin | Bank B is short of cash 1, try 1 stopped: cash entry: no receipt
 paladin | Bank B is short of cash 1, try 2 stopped: cash entry: no receipt
+paladin | Bank B is short of cash 1, try 3 stopped: cash entry: no receipt
+paladin | Bank B is short of cash 1, try 4 stopped: cash entry: no receipt
+paladin | Bank B is short of cash 1, try 5 stopped: cash entry: no receipt
+paladin | Bank B is short of cash 1, try 6 stopped: cash entry: no receipt
+ERROR cash entry: no receipt
