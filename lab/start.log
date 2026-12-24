@@ -1,0 +1,142 @@
+Creating cluster "paladin" ...
+ • Ensuring node image (kindest/node:v1.35.0) 🖼  ...
+ ✓ Ensuring node image (kindest/node:v1.35.0) 🖼
+ • Preparing nodes 📦 📦   ...
+ ✓ Preparing nodes 📦 📦 
+ • Writing configuration 📜  ...
+ ✓ Writing configuration 📜
+ • Starting control-plane 🕹️  ...
+ ✓ Starting control-plane 🕹️
+ • Installing CNI 🔌  ...
+ ✓ Installing CNI 🔌
+ • Installing StorageClass 💾  ...
+ ✓ Installing StorageClass 💾
+ • Joining worker nodes 🚜  ...
+ ✓ Joining worker nodes 🚜
+Set kubectl context to "kind-paladin"
+You can now use your cluster with:
+
+kubectl cluster-info --context kind-paladin
+
+Have a question, bug, or feature request? Let us know! https://kind.sigs.k8s.io/#community 🙂
+node/paladin-control-plane condition met
+node/paladin-worker condition met
+"paladin" has been added to your repositories
+"jetstack" has been added to your repositories
+Release "paladin-crds" does not exist. Installing it now.
+NAME: paladin-crds
+LAST DEPLOYED: Thu Dec 24 15:17:47 2026
+NAMESPACE: default
+STATUS: deployed
+REVISION: 1
+TEST SUITE: None
+NAME: cert-manager
+LAST DEPLOYED: Thu Dec 24 15:17:47 2026
+NAMESPACE: cert-manager
+STATUS: deployed
+REVISION: 1
+TEST SUITE: None
+NOTES:
+cert-manager v1.16.1 has been deployed successfully!
+
+In order to begin issuing certificates, you will need to set up a ClusterIssuer
+or Issuer resource (for example, by creating a 'letsencrypt-staging' issuer).
+
+More information on the different types of issuers and how to configure them
+can be found in our documentation:
+
+https://cert-manager.io/docs/configuration/
+
+For information on how to configure cert-manager to automatically provision
+Certificates for Ingress resources, take a look at the `ingress-shim`
+documentation:
+
+https://cert-manager.io/docs/usage/ingress/
+pod/cert-manager-797c9cdb86-ztlqc condition met
+pod/cert-manager-cainjector-558fd876c9-7zn42 condition met
+pod/cert-manager-webhook-56d7979558-cmrxw condition met
+Release "paladin" does not exist. Installing it now.
+NAME: paladin
+LAST DEPLOYED: Thu Dec 24 15:18:08 2026
+NAMESPACE: paladin
+STATUS: deployed
+REVISION: 1
+TEST SUITE: None
+NOTES:
+Welcome to Paladin! 🎉
+
+List Deployed Smart Contracts 📋
+kubectl -n paladin get scd
+
+List available Registries ⚜️
+kubectl -n paladin get reg
+
+Access the Paladin UI
+The Paladin UI is available on the following URLs:
+- Node 1: http://localhost:31548/ui
+- Node 2: http://localhost:31648/ui
+- Node 3: http://localhost:31748/ui
+
+For additional information or troubleshooting, please refer to the official documentation or reach out to our support team.
+
+Welcome aboard, and unlock the power of programmable privacy with Paladin! 🚀
+NAME                                    READY   STATUS        RESTARTS   AGE
+pod/besu-node1-0                        1/1     Running       0          74s
+pod/paladin-node1-0                     2/2     Terminating   0          74s
+pod/paladin-node2-0                     2/2     Terminating   0          74s
+pod/paladin-node3-0                     2/2     Terminating   0          73s
+pod/paladin-operator-78f5c56468-fm64g   1/1     Running       0          79s
+
+NAME                                                                                        STATUS    DEPS   TRANSACTIONID                          CONTRACT                                     TXHASH                                                               FAILURE
+smartcontractdeployment.core.paladin.io/noto                                                Success   0/0    daebfe30-25a7-4db6-b482-1928d80ecde2   0xb79a6ad48e368b97a10a805ca14d59029c338321   0x272af43a681c05baf1acfbc1240717ca0bc1fce2a2d9833a5eb25aeaee718721   
+smartcontractdeployment.core.paladin.io/noto-factory                                        Success   0/0    1068dc44-7e55-45e9-9872-7427e3f74c17   0x8d2eeb3b250d98f22786744aeca57602441371bb   0x799d7d312443b0624cdb46e650b9b8c6deac56fedeb4243257364aba2ab328f7   
+smartcontractdeployment.core.paladin.io/noto-factory-proxy                                  Success   2/2    c635688c-eb13-4d7c-983a-5b30b4c8a1c1   0x43a141989098645b82e7ade8d3815289cbb1ef88   0x9552536040c9721b88b21b019b0ec88bf72b1024028ccea560129bcc87ce0a2a   
+smartcontractdeployment.core.paladin.io/pente-factory                                       Success   0/0    ebf987cf-1c2b-413c-8778-d9491a207244   0x8eadab31a2671c9950fef8c792cf2c33b8352c5e   0x47fc5c69a555d1542a159d5ca7e066c59f7a6bdb3cd45da1689cd2e3ba4e6a2d   
+smartcontractdeployment.core.paladin.io/pente-factory-proxy                                 Success   1/1    a1090e22-b3fa-4494-bc95-5a9863cf90cd   0x8a7dae8608d93da488d544f74f9d6ea7d3ec54d6   0xb9a3cf517eef5d238b0d7aa8706142b3131e480ba779d8921cc8d0529f69f9a9   
+smartcontractdeployment.core.paladin.io/registry                                            Success   0/0    21dfc20c-6932-488a-95dc-a1a4017ccbea   0xaee2e8bd424e2ad04c8f23fbd3fad51bf3d06d49   0xbcd790e9d2370ce67a9cd2ec81e73a491591b705c57ebcb68cd87e0eec165a0c   
+smartcontractdeployment.core.paladin.io/zeto-factory                                        Success   0/0    48f17599-9cd1-4976-a8b9-648592a88a13   0xfce28f763f3bad7b39ceecbd73d57b06a21f9811   0x085f540fb88b9735e22354331fc67536da09b0681fcfd984e4fed8f5ab0509c3   
+smartcontractdeployment.core.paladin.io/zeto-factory-proxy                                  Success   1/1    3c2d1fa6-1d64-415c-a583-57abcdc9a58b   0x596d5e79751d8ecce885f4c8a2b5b1b506e1a122   0x2280c9116ff8d5ab21e995a9c2e9686dd7871b83b7cf877406ef1b6ee0e9fb02   
+smartcontractdeployment.core.paladin.io/zeto-g16-anon                                       Success   0/0    bf7e34ab-e38a-40b0-a29c-1b47256f0b3a   0xcce5c4d4fd24b86278317ac58bb2a41d5c4f64df   0xc04216a79221379dc7b594f392b549fafd960626429b980812ef1182474be756   
+smartcontractdeployment.core.paladin.io/zeto-g16-anon-batch                                 Success   0/0    2532e937-f653-472e-b95d-3044954209c0   0x732114546501ddd64e89ad39f3d3e3cbc051d21a   0xddb19bdb9194b41a9c73f5d4c7c554cf7764f23b47a25f826da4274830bf06ba   
+smartcontractdeployment.core.paladin.io/zeto-g16-anon-enc                                   Success   0/0    6452ff1c-3b0d-451b-9d07-ff4b6f29c1aa   0x2cabbb19bf7f9bb66e5717f9e0d289c34a9d6591   0x3be0ccb53ccee53c7c0bc5d2f499e6cf5fab5320259cd1b98ec0a9328ae1b5a9   
+smartcontractdeployment.core.paladin.io/zeto-g16-anon-enc-batch                             Success   0/0    d3e88389-1250-448b-85a6-19244000300d   0x1ee64017654ed66ecc0da5eb83160aea9c0d2d49   0x803869e510f2ef6e31b9016fc319260f000c148d5f3c39382e6aece28dab1137   
+smartcontractdeployment.core.paladin.io/zeto-g16-anon-nullifier-kyc-transfer                Success   0/0    108f9f1f-ea22-474c-b56e-e931c7873045   0xcdf3fc3758c62adb204e3403863fa6d019ba03f1   0xd295b348c3aa78de93262890ae3e13a5708720a94096fa6377b485dbaa811049   
+smartcontractdeployment.core.paladin.io/zeto-g16-anon-nullifier-kyc-transfer-batch          Success   0/0    028ca570-401a-49e0-9f75-4b5cbfc6bd36   0x03aaf8ef4dfab65bb9bb4987cfd9951ea7f98ec5   0xae1ce3687b78c1495f9b7a5f32cdb425b1a7cccc29595e8268c12a8b7d60c28b   
+smartcontractdeployment.core.paladin.io/zeto-g16-anon-nullifier-kyc-transfer-locked         Success   0/0    e4d6c8f9-5a61-42e7-9bd8-fe23da848753   0x863649c8772c91622459fdfed27561323e132edb   0xc875f5175305b6c1d0b32d95f1bce415b9331d2125e0d4fccea713777993ed1f   
+smartcontractdeployment.core.paladin.io/zeto-g16-anon-nullifier-kyc-transfer-locked-batch   Success   0/0    2c9c1fb4-0566-47b2-b4e1-81e14b4915e4   0xedd31c76671316197ff4cb0150b76e00db2e5b87   0x35e8266d5ea0946dfddc9fcbf70a474aaa45fd83826a096e822d7798b4a6ac47   
+smartcontractdeployment.core.paladin.io/zeto-g16-anon-nullifier-transfer                    Success   0/0    c42a57bc-0174-428b-b720-c67d7a53f739   0xdf49fa4795fa01da8c7a4b2da9cc0d3835e5cf26   0x3e6554e190de700aa07acda9bf240ec5b7fba76c0d2a050d4716979017646f10   
+smartcontractdeployment.core.paladin.io/zeto-g16-anon-nullifier-transfer-batch              Success   0/0    9659b1da-d571-46a7-b55d-47030688b55e   0xb223569a827f4f4835ea3e9dad86ba6c138cffaf   0x0a278852f34865e4d5fbcc6aef91b1ba7a457cc7a76644ee76e2b565e7723460   
+smartcontractdeployment.core.paladin.io/zeto-g16-deposit                                    Success   0/0    e91efc5a-a4b0-4f81-9a97-11b779b51d29   0xb170372bc7d1fa76d536a5484ec2aac566b18152   0xf61562f540c43ea153a055015d0ee9794569a23bdfd33b71b69a5db01789d35b   
+smartcontractdeployment.core.paladin.io/zeto-g16-nf-anon                                    Success   0/0    6cfba6c0-8ea8-4205-879e-8a333cf051da   0x99f99ac11e69006009f9c01d5664d1988ead8386   0xa50e1df09fa1ab92bc0262982da4393a6ca773743d37e86c436f80674236b3c2   
+smartcontractdeployment.core.paladin.io/zeto-g16-withdraw                                   Success   0/0    f3a686e8-36cf-4181-aa3a-895e9f2db851   0x5cd070c6350e23437940f866a9b26e366c8a28d2   0xe5b398c610036c1f13be0605323419e111390d90acd0b351c54345e6ab23739c   
+smartcontractdeployment.core.paladin.io/zeto-g16-withdraw-batch                             Success   0/0    97254324-fbd1-42d4-8a28-15f2eabb8acb   0x2231182e7fa0c0508b45eb5854a623d12c2841ef   0x232d5448834c9fbcf21c7a8f7f10dc27f31755eb8d0e70805c367a995b956c87   
+smartcontractdeployment.core.paladin.io/zeto-g16-withdraw-nullifier                         Success   0/0    b4729809-4dc9-4a7d-a531-30d9883fb2f0   0x5dc077615ca8e71039d17bace1f76670a0b8801c   0xae16bd1d88e33bbecd8d9127daed87f14e9a4cccba9b10fadb25517086241e1a   
+smartcontractdeployment.core.paladin.io/zeto-g16-withdraw-nullifier-batch                   Success   0/0    47c8013c-b15d-445e-bb8b-7ddc4a013bd0   0xde73594b283a5e52ea51136db0bd4d56ccb38e25   0x153c1ac71bfbeaa98a59b106a3f2943febbad8702e6da9c90f9085ab6c44d1fd   
+smartcontractdeployment.core.paladin.io/zeto-impl-anon                                      Success   0/0    ce10bfff-3ef3-4574-85bd-494f115ffdb2   0xc68fd67b3874255cab114692e247136d27a3495c   0x4a05c5f6364dece47d89c056028c2b9b1e1e9feb4b93cf6cbfa32ebebef1eac4   
+smartcontractdeployment.core.paladin.io/zeto-impl-anon-enc                                  Success   0/0    db473b03-5c8f-432e-8da0-1315da12e104   0x6af1b7bcb661a57c04268cf153ecebf493d3de9f   0xf162e2f2f8fdeb1ac66f7f2bc044de8b307d8aea932971b5805e1ac97fb1ce29   
+smartcontractdeployment.core.paladin.io/zeto-impl-anon-nullifier                            Success   3/3    16d6c9c2-4f23-4373-a7e8-ac8aae9f1ac7   0x6980e5161d97de1db38870564367904c2d12f5cf   0xd2d59aefc3358deef45c2b39cd09d7b372770180a08287cf43bad340d4858c86   
+smartcontractdeployment.core.paladin.io/zeto-impl-anon-nullifier-kyc                        Success   3/3    7f19df0b-c21f-40ce-bffe-768a4778f288   0xfe230afa99f9fdc1ca17c90be95b96bcfe4bcf1a   0x0147db2854a6dd17c61b375de95fd85073b82867f706f5905f88e7896b47acfc   
+smartcontractdeployment.core.paladin.io/zeto-impl-nf-anon                                   Success   0/0    68303371-e0f3-47ad-abc1-1617721b086a   0x433e8109fc3d5b5e052490d7c1f7e71e74048963   0x493f7a37a65a6ba91def196395e643ce6f8550e3204aa935b4f8401a5834374a   
+smartcontractdeployment.core.paladin.io/zeto-poseidon-unit2l                                Success   0/0    99ccb403-8745-4855-8a08-83d3113b0784   0x3c44777c262cd672867cc66d0ed8a3355b80d37a   0x64fa3859c4fe38ff752bce212d8f6b425088ee0d062579f694af1c8fae77cb5e   
+smartcontractdeployment.core.paladin.io/zeto-poseidon-unit3l                                Success   0/0    402fe322-255d-476c-ac97-ecde0ef2ccbf   0x6d04dc7cbaa97d358969fd7018ba47394c0c8f0a   0xb1d837c61582e2a00f4280560421ae1a624c4e6fec55961c5c45a8849fa44d58   
+smartcontractdeployment.core.paladin.io/zeto-smt-lib                                        Success   0/0    2cc6e366-530b-4100-915a-26d2463c9cd7   0xe67d4848a217ee46167baa838c9e21116a166938   0x6e4334eb0e14d3aae3c9cc0a770130757ec4ddbdbb867ad163285d47a2cf7019   
+
+NAME                                        PUBLISHED
+paladinregistration.core.paladin.io/node1   1
+paladinregistration.core.paladin.io/node2   1
+paladinregistration.core.paladin.io/node3   1
+AribtraryWidgets.json
+Atom.json
+AtomFactory.json
+AtomicLockSettler.json
+AtomicLockSettlerFactory.json
+BondSubscription.json
+BondTracker.json
+BondTrackerPublic.json
+ERC20Lockable.json
+ERC20Simple.json
+docker.io/lfdecentralizedtrust/paladin-operator:v1.0.1-rc.2
+docker.io/lfdecentralizedtrust/paladin:v1.0.1-rc.2
+hyperledger/besu:25.8.0
+postgres:17.6
+exit 0
