@@ -4,7 +4,7 @@
 // Every number is compared, written as text, as 0x..., as a 32-byte word, and inside encoded blobs.
 import fs from "node:fs";
 import { gunzipSync } from "node:zlib";
-import { BONDS, CASH, PRACTICE, SCORED, dec, target } from "./coins.mjs";
+import { BONDS, CASH, PRACTICE, SCORED, target } from "./coins.mjs";
 
 const ROOT = process.argv[2] ?? "data/networks";
 const ALL = [...PRACTICE, ...SCORED];
@@ -27,7 +27,7 @@ for (const net of fs.readdirSync(ROOT).filter((d) => fs.existsSync(`${ROOT}/${d}
       bytes: raw.length, "different numbers": numbers.size,
       "Bank A's bonds before": count((i) => target(net, i, "A")), "Bank A's bonds left": count((i) => target(net, i, "A") - BONDS),
       "Bank B's cash before": count((i) => target(net, i, "B")), "Bank B's cash left": count((i) => target(net, i, "B") - CASH),
-      "decoys (balances from another seed)": count((i) => target(`${net}/decoy`, i, "A") - BONDS) + count((i) => target(`${net}/decoy`, i, "B") - CASH),
+      "decoys (amounts never used, of 80)": count((i) => target(`${net}/decoy`, i, "A") - BONDS) + count((i) => target(`${net}/decoy`, i, "B") - CASH),
     };
   }
 }

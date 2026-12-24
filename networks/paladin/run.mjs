@@ -39,14 +39,20 @@ for (const n of Object.keys(URLS)) for (let i = 0; ; i++) {
 const [issuer] = c.issuer.getVerifiers("issuer@node1");
 const [A] = c.bankA.getVerifiers("banka@node2");
 const [B] = c.bankB.getVerifiers("bankb@node3");
-const ok = async (what, future, ms = 120000) => { const r = await future.waitForReceipt(ms); if (!r || r.success === false) throw new Error(`${what}: ${JSON.stringify(r)}`); step(what); return r; };
+const ok = async (what, future, ms = 45000) => { const r = await future.waitForReceipt(ms); if (!r || r.success === false) throw new Error(`${what}: ${JSON.stringify(r)}`); step(what); return r; };
 
 const send = async (client, tx) => { const id = await client.ptx.sendTransaction({ type: TransactionType.PUBLIC, ...tx }); const r = await client.pollForReceipt(id, 120000); if (!r || r.success === false) throw new Error(`${tx.function}: ${JSON.stringify(r)}`); return r; };
 const factory = (await send(c.issuer, { abi: factoryJson.abi, bytecode: factoryJson.bytecode, function: "", from: issuer.lookup, data: {} })).contractAddress;
-const cash = await new ZetoFactory(c.issuer, "zeto").newZeto(issuer, { tokenName: "Zeto_Anon" }).waitForDeploy(120000);
-const bonds = await new NotoFactory(c.issuer, "noto").newNoto(issuer, { name: "TBOND", symbol: "TBOND", notary: issuer, notaryMode: "basic" }).waitForDeploy(120000);
-if (!cash || !bonds) throw new Error("the tokens were not deployed");
-console.log(JSON.stringify({ factory, bonds: bonds.address, cash: cash.address }));
+let cash, bonds, schemas = {};
+async function newTokens() {
+  cash = await new ZetoFactory(c.issuer, "zeto").newZeto(issuer, { tokenName: "Zeto_Anon" }).waitForDeploy(120000);
+  bonds = await new NotoFactory(c.issuer, "noto").newNoto(issuer, { name: "TBOND", symbol: "TBOND", notary: issuer, notaryMode: "basic" }).waitForDeploy(120000);
+  if (!cash || !bonds) throw new Error("the tokens were not deployed");
+  for (const n of Object.keys(URLS)) { schemas[n] = []; for (const [dom, t] of [["noto", bonds], ["zeto", cash]]) for (const s of await raw(n, "pstate_listSchemas", dom)) schemas[n].push({ dom, address: t.address, id: s.id, name: s.signature }); }
+  await wait(2000);
+  console.log(`${NET} tokens: bonds ${bonds.address}, cash ${cash.address}, swap factory ${factory}`);
+}
+await newTokens();
 
 const bal = { A: async () => Number((await bonds.using(c.bankA).balanceOf(A, { account: A.lookup })).totalBalance), B: async () => Number((await cash.using(c.bankB).balanceOf(B, { account: B.lookup })).totalBalance) };
 const until = async (what, f, want) => { let v; for (let i = 0; i < 240; i++) { v = await f(); if (v === want) return; await wait(500); } throw new Error(`${what}: ${v} instead of ${want}`); };
@@ -88,8 +94,6 @@ async function trade() {
 }
 
 // Everything a node holds about the two tokens: every private state it was given, with its contents.
-const schemas = {};
-for (const n of Object.keys(URLS)) { schemas[n] = []; for (const [dom, t] of [["noto", bonds], ["zeto", cash]]) for (const s of await raw(n, "pstate_listSchemas", dom)) schemas[n].push({ dom, address: t.address, id: s.id, name: s.signature }); }
 async function states(node) {
   const out = [];
   for (const s of schemas[node]) for (const x of await raw(node, "pstate_queryContractStates", s.dom, s.address, s.id, { limit: 10000, sort: [".created"] }, "all")) out.push({ token: s.dom, schema: s.name, id: x.id, created: x.created, data: x.data });
@@ -97,7 +101,15 @@ async function states(node) {
 }
 const seen = Object.fromEntries(Object.keys(URLS).map((n) => [n, new Set()]));
 
-for (const i of ROUNDS) {
+// A step sometimes never gets its receipt. Then the round is played again from the start with new tokens, and the log says so.
+for (const i of ROUNDS) for (let attempt = 1; ; attempt++) {
+  try { await play(i); break; } catch (e) {
+    console.log(`${NET} round ${i}, try ${attempt} stopped: ${e.message.slice(0, 200)}`);
+    if (attempt === 5) throw e;
+    await newTokens();
+  }
+}
+async function play(i) {
   const t0 = Date.now();
   await setBalances(i);
   await wait(1500);

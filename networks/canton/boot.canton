@@ -1,0 +1,7 @@
+import com.digitalasset.canton.version.ProtocolVersion
+nodes.local.start()
+bootstrap.synchronizer("settlement", sequencers = Seq(sequencer1), mediators = Seq(mediator1), synchronizerOwners = Seq(sequencer1), synchronizerThreshold = PositiveInt.one, staticSynchronizerParameters = StaticSynchronizerParameters.defaultsWithoutKMS(ProtocolVersion.latest))
+val nodesOfAll = Seq(bankA, bankB, bankC, venue, registry)
+nodesOfAll.foreach(_.synchronizers.connect_local(sequencer1, "settlement"))
+sys.env("DARS").split(",").foreach(d => nodesOfAll.foreach(_.dars.upload(d)))
+println("NETWORK READY, protocol version " + ProtocolVersion.latest)
