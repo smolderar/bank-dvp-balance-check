@@ -2,3 +2,7 @@ paladin tokens: bonds 0x0d4feace24ad9a6b004e6c3493bf99a64e531746, cash 0x344f2c0
 paladin round 1 settled in 13 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
 paladin round 2 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
 paladin round 3 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+Failed while waiting for receipt: 125b0b9c-c8b5-4137-a55b-06e6d3f4f4c9
+paladin round 4, try 1 stopped: cash locked: undefined
+paladin tokens: bonds 0xa87c4f91325e12699feafc9c81ebf307cd2ca23c, cash 0xc24e5ee00fc131505dcc40901d30b41253706d16, swap factory 0x44075717b97c043cf6cf9eabf138881a359d7d29
+paladin round 4 settled in 13 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
