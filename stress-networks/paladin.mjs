@@ -1,4 +1,4 @@
-// Tries to make a local Paladin network give away a bank's balance: ten situations, three times each.
+// Tries to make a local Paladin network give away a bank's balance: eleven situations, three times each.
 //   node stress-networks/paladin.mjs [situations] [repeats]
 // Node 1 issues both tokens and is the notary of the bonds (Noto). Node 2 is Bank A, node 3 is Bank B. The cash is a Zeto token.
 import fs from "node:fs";
@@ -28,8 +28,8 @@ const A = { name: "Bank A", c: c.bankA, v: c.bankA.getVerifiers("banka@node2")[0
 
 // A step sometimes never gets a receipt. That is not a refusal: the situation is then played again from the start.
 const silent = (what) => Object.assign(new Error(`${what}: no receipt`), { silent: true });
-const ok = async (what, future, ms = 45000) => { const r = await future.waitForReceipt(ms); if (!r) throw silent(what); if (r.success === false) throw new Error(r.failureMessage ?? JSON.stringify(r)); return r; };
-const send = async (client, tx) => { const id = await client.ptx.sendTransaction({ type: TransactionType.PUBLIC, ...tx }); const r = await client.pollForReceipt(id, 60000); if (!r) throw silent(tx.function); if (r.success === false) throw new Error(r.failureMessage ?? JSON.stringify(r)); return r; };
+const ok = async (what, future, ms = 45000) => { const r = await future.waitForReceipt(ms); if (!r) throw silent(what); if (!r.success) throw new Error(r.failureMessage ?? JSON.stringify(r)); return r; };
+const send = async (client, tx) => { const id = await client.ptx.sendTransaction({ type: TransactionType.PUBLIC, ...tx }); const r = await client.pollForReceipt(id, 60000); if (!r) throw silent(tx.function); if (!r.success) throw new Error(r.failureMessage ?? JSON.stringify(r)); return r; };
 const no = async (f) => { let quiet; const r = await refused(async () => { try { await f(); } catch (e) { if (e.silent) quiet = e; throw e; } }); if (quiet) throw quiet; return r; };
 const factory = (await send(c.issuer, { abi: factoryJson.abi, bytecode: factoryJson.bytecode, function: "", from: issuer.lookup, data: {} })).contractAddress;
 

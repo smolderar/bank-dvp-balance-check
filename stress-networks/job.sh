@@ -1,14 +1,14 @@
 # Runs the situations on a fresh machine and commits what came out, also when something stops.
-#   bash stress-networks/job.sh trial|scored        a trial isn't locked on the testnet and goes to its own folder
+#   bash stress-networks/job.sh trial|scored        a trial isn't locked on the testnet, goes to its own folder and can play some situations only
 set +e
-MODE=$1; [ "$MODE" = trial ] && export DATA=data/stress-trial && N=1 || N=3
+MODE=$1; ONLY=$(sed -n 2p run/stress-networks.txt); [ "$MODE" = trial ] && export DATA=data/stress-trial && N=1 || N=3
 rm -rf "$DATA"; mkdir -p "$DATA"; LOG=$DATA/log.txt
 git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 save() { git add "$DATA" && git commit -q -m "$1"; for i in 1 2 3 4 5; do git pull -q --rebase origin "$BRANCH" && git push -q origin "HEAD:$BRANCH" && return; sleep 5; done; }
 if [ "$MODE" = scored ]; then node stress-networks/anchor.mjs | tee -a "$LOG"; [ -s "$DATA/anchor.json" ] || exit 1; save "Stress tests on other networks: plan and scripts locked"; fi
 unset TESTNET_SENDER_KEY
 for k in 1 2 3 4; do bash networks/paladin/start.sh > /tmp/paladin.log 2>&1 && break; tail -5 /tmp/paladin.log >> "$LOG"; kind delete cluster --name paladin; sleep 30; done # a download can fail
-node stress-networks/paladin.mjs "" $N 2>&1 | tee -a "$LOG" &
+node stress-networks/paladin.mjs "$ONLY" $N 2>&1 | tee -a "$LOG" &
 P=$!; while kill -0 $P 2>/dev/null; do sleep 5; [ $((SECONDS % 180)) -lt 5 ] && save "Stress tests: log so far"; done
 bash networks/paladin/dump.sh "$DATA/paladin"
 save "Stress tests on other networks: Paladin"
