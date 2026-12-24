@@ -1,6 +1,8 @@
 name: other networks
 on:
+  workflow_dispatch:
   push:
+    branches: ["networks*"]
     paths: ["run/networks.txt"]
 permissions:
   contents: write

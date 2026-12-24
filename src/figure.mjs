@@ -23,6 +23,10 @@ const picture = (name, h, title, body, w = W) =>
     svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${title}" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif"><title>${title}</title><defs><pattern id="sealed" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#23232b"/><rect width="5" height="14" fill="#3a3a45"/></pattern></defs><rect width="${w}" height="${h}" fill="${BG}"/>${body.join("")}</svg>\n`,
   });
 
+// The Canton and Paladin runs: how often each reader was right, over all runs together.
+const RUNS = fs.readdirSync("data").filter((d) => /^networks/.test(d) && fs.existsSync(`data/${d}/results.json`)).map((d) => read(`data/${d}/results.json`).networks);
+const right = (net, key) => { const r = RUNS.map((x) => x[net].readers[key]); return [r.reduce((s, x) => s + x.right, 0), r.reduce((s, x) => s + x.of, 0)]; };
+
 const last = rounds[27];
 const say = (id) => notes["round 28"][id];
 const amount = (id) => Number(say(id).split(": ")[1].split(" ")[0]);
@@ -41,24 +45,24 @@ picture("1-cover", 900, "After a private trade the other bank can open the trade
 // 2. Who can open what the seller has left? Sources for every row are in SOURCES.md.
 {
   const rows = [
-    ["Canton", "live · spec", ["its validator,", "the token's registry"]],
-    ["Paladin, Noto tokens", "in the Agorá prototype · code", ["the notary"]],
+    ["Canton", "live · spec, tested locally", ["its validator,", "the token's issuer"]],
+    ["Paladin, Noto tokens", "Agorá prototype · tested locally", ["the notary"]],
     ["ZKsync Prividium", "live · Quant", ["the chain's operator"]],
     ["ERC-7984 tokens (Zama)", "live · code, checked on-chain", ["an observer, if the", "seller names one"]],
     ["CMTAT Confidential (Taurus)", "test networks · docs", ["observers the", "issuer registers"]],
-    ["Paladin, Zeto tokens", "open source · code", ["nobody, in the", "code I read"]],
+    ["Paladin, Zeto tokens", "open source · tested locally", ["nobody, in", "my test"]],
     ["Rayls Private Network", "in production · docs", ["the network", "operator"]],
     ["Rayls Enygma Public", "testnet pilot · docs", ["the designated", "auditor"]],
     ["Ordinary public token", "live · tested", ["everyone"], true],
   ];
-  const out = [heading(["Who else can open what", "the seller has left?"], ["Eight designs and an ordinary token, 23 December 2026.", "After the dot: how I know."])];
+  const out = [heading(["Who else can open what", "the seller has left?"], ["Eight designs and an ordinary token, 24 December 2026.", "After the dot: how I know."])];
   rows.forEach(([name, status, who, open], i) => {
     const y = 340 + i * 124;
     if (i % 2 === 0) out.push(box(40, y, 1000, 116));
     out.push(text(70, y + 50, name, 36, WHITE, 700), text(70, y + 94, status, 30, GREY), text(660, y + (who.length > 1 ? 50 : 70), who, 34, open ? YELLOW : WHITE, open ? 700 : 400));
   });
-  out.push(text(60, 1515, ["Canton: in a version 1 settlement the receiver sees all", "consequences. Version 2, approved in June 2026, lets a", "token limit that.", "ERC-7984 and CMTAT: enough of the decrypting nodes", "together could open a balance too."], 30, GREY));
-  picture("2-designs", 1720, "Who else can open what the seller has left, in eight designs and with an ordinary public token", out);
+  out.push(text(60, 1515, ["ERC-7984 and CMTAT: enough of the decrypting nodes", "together could open a balance too."], 30, GREY));
+  picture("2-designs", 1600, "Who else can open what the seller has left, in eight designs and with an ordinary public token", out);
 }
 
 // 3. One private trade in three transactions.
@@ -186,6 +190,29 @@ picture("1-cover", 900, "After a private trade the other bank can open the trade
     out.push(left === "part" ? text(910, y + 68, ["only what", "crosses the Hub"], 28, YELLOW, 600, "middle") : dot(910, y + 76, left, 22));
   });
   picture("9-who-reads-what", 1390, "On Rayls the other bank reads the terms but not what the seller has left; the designated auditor or the network operator can read the trade", out);
+}
+
+// 10. The same trade on other networks: who could tell what a bank had left?
+if (RUNS.length) {
+  const of = (p) => `${p[0]} of ${p[1]}`;
+  const rows = [
+    ["Ordinary public token", "my trades, Rayls testnet", [20, 20], ["everyone"]],
+    ["Canton, version 1", "token standard, local network", right("canton-v1", "bankB about Bank A"), ["the token's issuer", of(right("canton-v1", "registry about Bank A"))]],
+    ["Canton, version 2", "token standard, local network", right("canton-v2", "bankB about Bank A"), ["the token's issuer", of(right("canton-v2", "registry about Bank A"))]],
+    ["Paladin, Noto bonds", "local network", right("paladin", "bankB about Bank A"), ["the notary", of(right("paladin", "issuer about Bank A"))]],
+    ["Paladin, Zeto cash", "local network", right("paladin", "bankA about Bank B"), ["nobody,", "in my test"]],
+    ["Rayls Enygma Public", "testnet pilot", [12, 20], ["the designated", "auditor (docs)"]],
+  ];
+  const out = [heading(["Same trade, other network:", "who knows what is left?"], ["A script guessed a hidden balance from everything", "a node was given. A coin flip gets half of them right."])];
+  out.push(text(600, 350, ["The other bank", "guessed right"], 28, WHITE, 700, "middle"), text(870, 350, ["Who else", "can read it"], 28, WHITE, 700, "middle"));
+  rows.forEach(([name, where, other, who], r) => {
+    const y = 412 + r * 126;
+    if (r % 2 === 0) out.push(box(40, y, 1000, 118));
+    out.push(text(70, y + 52, name, 34, WHITE, 700), text(70, y + 94, where, 27, GREY), text(600, y + 74, of(other), 42, r ? WHITE : YELLOW, 700, "middle"));
+    out.push(text(870, y + (who.length > 1 ? 50 : 70), who, 32, r === 4 ? GREY : YELLOW, 700, "middle"));
+  });
+  out.push(text(60, 1216, ["The seller's bonds; for Zeto the buyer's cash. Canton and", "Paladin: official test tokens, 24 December 2026 (UTC)."], 30, GREY));
+  picture("10-other-networks", 1290, "The other bank guessed a hidden balance no better than luck on Canton, Paladin and Rayls; the token's issuer on Canton and the notary of Paladin's Noto bonds knew it every time", out);
 }
 
 fs.mkdirSync("data/pictures", { recursive: true });
