@@ -1,0 +1,164 @@
+[
+ {
+  "situation": "normal",
+  "repeat": 1,
+  "at": "2026-12-24T20:55:31.501Z",
+  "before": {
+   "a": 46148092,
+   "b": 4220069157
+  },
+  "after": {
+   "a": 36148092,
+   "b": 3220069157
+  },
+  "expected": {
+   "a": 36148092,
+   "b": 3220069157
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {
+   "the swap is run before Bank B has handed over its cash": {
+    "refused": true,
+    "answer": "PD012221: No error ABI available to decode 0x9fec262f0186a877fc4ddf72d0aadd982312678779cb01ac3475d57d1aa9527e6ebee94d00000000000000000000000083dbdec3c0324881192e788f0fcc2fa549689faa00000000000000000000000030e6b5d73ccee7fcb833fd2e4b8f5bbb6cd"
+   },
+   "the same swap is run a second time": {
+    "refused": true,
+    "answer": "PD012216: Transaction reverted AtomNotPending() {\"code\":-32603,\"message\":\"PD012216: Transaction reverted AtomNotPending()\"}"
+   }
+  },
+  "tokens": {
+   "bonds": "0x05a0d642d2948a2e8f807f6995a6c5312c6132bf",
+   "cash": "0xb90c65c28f702aa2b8bff0a24fc63ff2b1f8e74c"
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "issuer": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 10,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "normal-1.json.gz"
+ },
+ {
+  "situation": "straight payment",
+  "repeat": 1,
+  "at": "2026-12-24T20:55:46.857Z",
+  "before": {
+   "a": 54755126,
+   "b": 5918831556
+  },
+  "after": {
+   "a": 44755126,
+   "b": 4918831556
+  },
+  "expected": {
+   "a": 44755126,
+   "b": 4918831556
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {},
+  "tokens": {
+   "bonds": "0x56f26ddc78d29216115352b20ee2d679009fe3a5",
+   "cash": "0x44803c2bd623b6e52c48312020474fd0d603f2f8"
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "issuer": {
+    "records": 4,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankA": {
+    "records": 6,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 6,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "straight-payment-1.json.gz"
+ },
+ {
+  "situation": "sells everything",
+  "repeat": 1,
+  "at": "2026-12-24T20:55:58.501Z",
+  "before": {
+   "a": 10000000,
+   "b": 5895613188
+  },
+  "after": {
+   "a": 0,
+   "b": 4895613188
+  },
+  "expected": {
+   "a": 0,
+   "b": 4895613188
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {},
+  "tokens": {
+   "bonds": "0x9ff7e5f18bdf6938ef7fe88c10ea2f66993c8ed7",
+   "cash": "0x42efbf7cca713cce21cd66447c92b9bb1a093feb"
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "issuer": {
+    "records": 15,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankA": {
+    "records": 17,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 10,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "sells-everything-1.json.gz"
+ }
+]
