@@ -1,0 +1,36 @@
+canton-v1 | Bank B is short of cash        | 3 times, balances as expected 3, other bank saw a balance 0 | Bank B tries to set aside 1,000 in cash: refused 3 | transactions Bank A's node got from that try: 0, 0, 0 | transactions the venue's node got from that try: 0, 0, 0 | the venue tries to settle with Bank A's side alone: refused 3
+canton-v1 | buys instead of sells          | 3 times, balances as expected 3, other bank saw a balance 0
+canton-v1 | deadline passes                | 3 times, balances as expected 3, other bank saw a balance 0 | the venue tries to settle after the deadline: refused 3
+canton-v1 | holds its bonds in five pieces | 3 times, balances as expected 3, other bank saw a balance 0
+canton-v1 | normal                         | 3 times, balances as expected 3, other bank saw a balance 0 | the venue tries to settle before Bank B has set anything aside: refused 3 | the venue settles the same trade a second time: refused 3
+canton-v1 | price changes                  | 3 times, balances as expected 3, other bank saw a balance 0 | the venue tries to settle when Bank B set aside 900 for a price of 1,000: refused 3 | the venue tries the old terms after the new trade: refused 3
+canton-v1 | sells 1 bond                   | 3 times, balances as expected 3, other bank saw a balance 0
+canton-v1 | sells 4,000 bonds              | 3 times, balances as expected 3, other bank saw a balance 0
+canton-v1 | sells everything               | 3 times, balances as expected 3, other bank saw a balance 0
+canton-v1 | straight payment               | 3 times, balances as expected 3, other bank saw a balance 0
+canton-v1 | takes the bonds back           | 3 times, balances as expected 3, other bank saw a balance 0 | the venue tries to settle after Bank A took its bonds back: refused 3
+canton-v1 | whole node: {"Bank A's balances on its own node":"72 of 72","Bank A's balances on the other bank's node":"0 of 72","Bank A's balances on the uninvolved bank's node":"0 of 72","Bank B's balances on its own node":"66 of 66","Bank B's balances on the other bank's node":"0 of 66","Bank B's balances on the uninvolved bank's node":"0 of 66"}
+canton-v2 | Bank B is short of cash        | 3 times, balances as expected 3, other bank saw a balance 0 | Bank B tries to set aside 1,000 in cash: refused 3 | transactions Bank A's node got from that try: 0, 0, 0 | transactions the venue's node got from that try: 1, 1, 1 | the venue tries to settle with Bank A's side alone: refused 3
+canton-v2 | buys instead of sells          | 3 times, balances as expected 3, other bank saw a balance 0
+canton-v2 | deadline passes                | 3 times, balances as expected 3, other bank saw a balance 0 | the venue tries to settle after the deadline: refused 3
+canton-v2 | holds its bonds in five pieces | 3 times, balances as expected 3, other bank saw a balance 0
+canton-v2 | normal                         | 3 times, balances as expected 3, other bank saw a balance 0 | the venue tries to settle before Bank B has set anything aside: refused 3 | the venue settles the same trade a second time: refused 3
+canton-v2 | price changes                  | 3 times, balances as expected 3, other bank saw a balance 0 | the venue tries to settle when Bank B set aside 900 for a price of 1,000: refused 3 | the venue tries the old terms after the new trade: refused 3
+canton-v2 | sells 1 bond                   | 3 times, balances as expected 3, other bank saw a balance 0
+canton-v2 | sells 4,000 bonds              | 3 times, balances as expected 3, other bank saw a balance 0
+canton-v2 | sells everything               | 3 times, balances as expected 3, other bank saw a balance 0
+canton-v2 | straight payment               | 3 times, balances as expected 3, other bank saw a balance 0
+canton-v2 | takes the bonds back           | 3 times, balances as expected 3, other bank saw a balance 0 | the venue tries to settle after Bank A took its bonds back: refused 3
+canton-v2 | whole node: {"Bank A's balances on its own node":"72 of 72","Bank A's balances on the other bank's node":"0 of 72","Bank A's balances on the uninvolved bank's node":"0 of 72","Bank B's balances on its own node":"66 of 66","Bank B's balances on the other bank's node":"0 of 66","Bank B's balances on the uninvolved bank's node":"0 of 66"}
+paladin   | Bank B is short of cash        | 3 times, balances as expected 3, other bank saw a balance 0 | Bank B tries to set aside 1,000 in cash: refused 3 | records Bank A's node got from that try: 0, 0, 0 | public transactions from that try: 0, 0, 0
+paladin   | buys instead of sells          | 3 times, balances as expected 3, other bank saw a balance 0
+paladin   | every amount                   | 3 times, balances as expected 3, other bank saw a balance 0
+paladin   | holds its bonds in five pieces | 3 times, balances as expected 3, other bank saw a balance 0
+paladin   | normal                         | 3 times, balances as expected 3, other bank saw a balance 0 | the swap is run before Bank B has handed over its cash: refused 3 | the same swap is run a second time: refused 3
+paladin   | price changes                  | 3 times, balances as expected 3, other bank saw a balance 0 | the old sale is run after the new trade: refused 3
+paladin   | sells 1 bond                   | 3 times, balances as expected 3, other bank saw a balance 0
+paladin   | sells 4,000 bonds              | 3 times, balances as expected 3, other bank saw a balance 0
+paladin   | sells everything               | 3 times, balances as expected 3, other bank saw a balance 0
+paladin   | straight payment               | 3 times, balances as expected 3, other bank saw a balance 0
+paladin   | takes the bonds back           | 3 times, balances as expected 3, other bank saw a balance 0 | the sale is run after Bank A took its bonds back: refused 3
+paladin   | whole node: {"Bank A's balances on its own node":"66 of 66","Bank A's balances on the other bank's node":"0 of 66","Bank B's balances on its own node":"60 of 60","Bank B's balances on the other bank's node":"0 of 60"}

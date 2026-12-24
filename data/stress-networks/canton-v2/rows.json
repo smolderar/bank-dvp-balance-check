@@ -1,0 +1,2189 @@
+[
+ {
+  "situation": "normal",
+  "repeat": 1,
+  "at": "2026-12-24T22:20:27.838Z",
+  "before": {
+   "a": 49602271,
+   "b": 5827043314
+  },
+  "after": {
+   "a": 39602271,
+   "b": 4827043314
+  },
+  "expected": {
+   "a": 39602271,
+   "b": 4827043314
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {
+   "the venue tries to settle before Bank B has set anything aside": {
+    "refused": true,
+    "answer": "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"},TransferLegSide {transferLegId = \"bonds\", side = ReceiverSide, otherside = Account {ow"
+   },
+   "the venue settles the same trade a second time": {
+    "refused": true,
+    "answer": "Contract could not be found with id (id)"
+   }
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 34,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "normal-1.json.gz"
+ },
+ {
+  "situation": "normal",
+  "repeat": 2,
+  "at": "2026-12-24T22:20:57.591Z",
+  "before": {
+   "a": 42860823,
+   "b": 4480154827
+  },
+  "after": {
+   "a": 32860823,
+   "b": 3480154827
+  },
+  "expected": {
+   "a": 32860823,
+   "b": 3480154827
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {
+   "the venue tries to settle before Bank B has set anything aside": {
+    "refused": true,
+    "answer": "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"},TransferLegSide {transferLegId = \"bonds\", side = ReceiverSide, otherside = Account {ow"
+   },
+   "the venue settles the same trade a second time": {
+    "refused": true,
+    "answer": "Contract could not be found with id (id)"
+   }
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 34,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "normal-2.json.gz"
+ },
+ {
+  "situation": "normal",
+  "repeat": 3,
+  "at": "2026-12-24T22:21:26.711Z",
+  "before": {
+   "a": 48212057,
+   "b": 4026218989
+  },
+  "after": {
+   "a": 38212057,
+   "b": 3026218989
+  },
+  "expected": {
+   "a": 38212057,
+   "b": 3026218989
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {
+   "the venue tries to settle before Bank B has set anything aside": {
+    "refused": true,
+    "answer": "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"},TransferLegSide {transferLegId = \"bonds\", side = ReceiverSide, otherside = Account {ow"
+   },
+   "the venue settles the same trade a second time": {
+    "refused": true,
+    "answer": "Contract could not be found with id (id)"
+   }
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 34,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "normal-3.json.gz"
+ },
+ {
+  "situation": "straight payment",
+  "repeat": 1,
+  "at": "2026-12-24T22:21:56.148Z",
+  "before": {
+   "a": 59313991,
+   "b": 4725929265
+  },
+  "after": {
+   "a": 49313991,
+   "b": 3725929265
+  },
+  "expected": {
+   "a": 49313991,
+   "b": 3725929265
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 19,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 19,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 24,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "straight-payment-1.json.gz"
+ },
+ {
+  "situation": "straight payment",
+  "repeat": 2,
+  "at": "2026-12-24T22:22:10.876Z",
+  "before": {
+   "a": 53442959,
+   "b": 5054255569
+  },
+  "after": {
+   "a": 43442959,
+   "b": 4054255569
+  },
+  "expected": {
+   "a": 43442959,
+   "b": 4054255569
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 19,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 19,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 24,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "straight-payment-2.json.gz"
+ },
+ {
+  "situation": "straight payment",
+  "repeat": 3,
+  "at": "2026-12-24T22:22:26.238Z",
+  "before": {
+   "a": 43293486,
+   "b": 4474821354
+  },
+  "after": {
+   "a": 33293486,
+   "b": 3474821354
+  },
+  "expected": {
+   "a": 33293486,
+   "b": 3474821354
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 19,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 19,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 24,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "straight-payment-3.json.gz"
+ },
+ {
+  "situation": "sells everything",
+  "repeat": 1,
+  "at": "2026-12-24T22:22:41.318Z",
+  "before": {
+   "a": 10000000,
+   "b": 4137753635
+  },
+  "after": {
+   "a": 0,
+   "b": 3137753635
+  },
+  "expected": {
+   "a": 0,
+   "b": 3137753635
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 17,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 33,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "sells-everything-1.json.gz"
+ },
+ {
+  "situation": "sells everything",
+  "repeat": 2,
+  "at": "2026-12-24T22:22:57.960Z",
+  "before": {
+   "a": 10000000,
+   "b": 5427522194
+  },
+  "after": {
+   "a": 0,
+   "b": 4427522194
+  },
+  "expected": {
+   "a": 0,
+   "b": 4427522194
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 17,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 33,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "sells-everything-2.json.gz"
+ },
+ {
+  "situation": "sells everything",
+  "repeat": 3,
+  "at": "2026-12-24T22:23:14.306Z",
+  "before": {
+   "a": 10000000,
+   "b": 5338565504
+  },
+  "after": {
+   "a": 0,
+   "b": 4338565504
+  },
+  "expected": {
+   "a": 0,
+   "b": 4338565504
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 17,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 33,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "sells-everything-3.json.gz"
+ },
+ {
+  "situation": "holds its bonds in five pieces",
+  "repeat": 1,
+  "at": "2026-12-24T22:23:38.949Z",
+  "before": {
+   "a": 54937652,
+   "b": 4100420395
+  },
+  "pieces": [
+   10964848,
+   10904091,
+   10963346,
+   10976392,
+   11128975
+  ],
+  "after": {
+   "a": 44937652,
+   "b": 3100420395
+  },
+  "expected": {
+   "a": 44937652,
+   "b": 3100420395
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 22,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 38,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "holds-its-bonds-in-five-pieces-1.json.gz"
+ },
+ {
+  "situation": "holds its bonds in five pieces",
+  "repeat": 2,
+  "at": "2026-12-24T22:24:05.220Z",
+  "before": {
+   "a": 44218589,
+   "b": 5116049008
+  },
+  "pieces": [
+   8776399,
+   8761602,
+   8777064,
+   8829230,
+   9074294
+  ],
+  "after": {
+   "a": 34218589,
+   "b": 4116049008
+  },
+  "expected": {
+   "a": 34218589,
+   "b": 4116049008
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 22,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 38,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "holds-its-bonds-in-five-pieces-2.json.gz"
+ },
+ {
+  "situation": "holds its bonds in five pieces",
+  "repeat": 3,
+  "at": "2026-12-24T22:24:31.455Z",
+  "before": {
+   "a": 44074406,
+   "b": 4389774645
+  },
+  "pieces": [
+   8802514,
+   8801938,
+   8803685,
+   8788739,
+   8877530
+  ],
+  "after": {
+   "a": 34074406,
+   "b": 3389774645
+  },
+  "expected": {
+   "a": 34074406,
+   "b": 3389774645
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 22,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 38,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "holds-its-bonds-in-five-pieces-3.json.gz"
+ },
+ {
+  "situation": "sells 1 bond",
+  "repeat": 1,
+  "at": "2026-12-24T22:24:50.016Z",
+  "before": {
+   "a": 43322159,
+   "b": 4019214301
+  },
+  "after": {
+   "a": 42322159,
+   "b": 3919214301
+  },
+  "expected": {
+   "a": 42322159,
+   "b": 3919214301
+  },
+  "moves": [
+   1000000,
+   100000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 34,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "sells-1-bond-1.json.gz"
+ },
+ {
+  "situation": "sells 1 bond",
+  "repeat": 2,
+  "at": "2026-12-24T22:25:08.895Z",
+  "before": {
+   "a": 50398016,
+   "b": 4007693743
+  },
+  "after": {
+   "a": 49398016,
+   "b": 3907693743
+  },
+  "expected": {
+   "a": 49398016,
+   "b": 3907693743
+  },
+  "moves": [
+   1000000,
+   100000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 34,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "sells-1-bond-2.json.gz"
+ },
+ {
+  "situation": "sells 1 bond",
+  "repeat": 3,
+  "at": "2026-12-24T22:25:27.457Z",
+  "before": {
+   "a": 49649854,
+   "b": 4831771986
+  },
+  "after": {
+   "a": 48649854,
+   "b": 4731771986
+  },
+  "expected": {
+   "a": 48649854,
+   "b": 4731771986
+  },
+  "moves": [
+   1000000,
+   100000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 34,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "sells-1-bond-3.json.gz"
+ },
+ {
+  "situation": "sells 4,000 bonds",
+  "repeat": 1,
+  "at": "2026-12-24T22:25:46.365Z",
+  "before": {
+   "a": 5177818349,
+   "b": 465555125736
+  },
+  "after": {
+   "a": 1177818349,
+   "b": 65555125736
+  },
+  "expected": {
+   "a": 1177818349,
+   "b": 65555125736
+  },
+  "moves": [
+   4000000000,
+   400000000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 34,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "sells-4-000-bonds-1.json.gz"
+ },
+ {
+  "situation": "sells 4,000 bonds",
+  "repeat": 2,
+  "at": "2026-12-24T22:26:05.244Z",
+  "before": {
+   "a": 4958485116,
+   "b": 478699927985
+  },
+  "after": {
+   "a": 958485116,
+   "b": 78699927985
+  },
+  "expected": {
+   "a": 958485116,
+   "b": 78699927985
+  },
+  "moves": [
+   4000000000,
+   400000000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 34,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "sells-4-000-bonds-2.json.gz"
+ },
+ {
+  "situation": "sells 4,000 bonds",
+  "repeat": 3,
+  "at": "2026-12-24T22:26:24.146Z",
+  "before": {
+   "a": 4481590601,
+   "b": 558866518244
+  },
+  "after": {
+   "a": 481590601,
+   "b": 158866518244
+  },
+  "expected": {
+   "a": 481590601,
+   "b": 158866518244
+  },
+  "moves": [
+   4000000000,
+   400000000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 34,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "sells-4-000-bonds-3.json.gz"
+ },
+ {
+  "situation": "buys instead of sells",
+  "repeat": 1,
+  "at": "2026-12-24T22:26:43.047Z",
+  "before": {
+   "a": 4825957813,
+   "b": 54931097
+  },
+  "after": {
+   "a": 3825957813,
+   "b": 44931097
+  },
+  "expected": {
+   "a": 3825957813,
+   "b": 44931097
+  },
+  "moves": [
+   1000000000,
+   10000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 34,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "buys-instead-of-sells-1.json.gz"
+ },
+ {
+  "situation": "buys instead of sells",
+  "repeat": 2,
+  "at": "2026-12-24T22:27:01.925Z",
+  "before": {
+   "a": 5514431992,
+   "b": 42029521
+  },
+  "after": {
+   "a": 4514431992,
+   "b": 32029521
+  },
+  "expected": {
+   "a": 4514431992,
+   "b": 32029521
+  },
+  "moves": [
+   1000000000,
+   10000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 34,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "buys-instead-of-sells-2.json.gz"
+ },
+ {
+  "situation": "buys instead of sells",
+  "repeat": 3,
+  "at": "2026-12-24T22:27:20.488Z",
+  "before": {
+   "a": 4887269326,
+   "b": 53151309
+  },
+  "after": {
+   "a": 3887269326,
+   "b": 43151309
+  },
+  "expected": {
+   "a": 3887269326,
+   "b": 43151309
+  },
+  "moves": [
+   1000000000,
+   10000000
+  ],
+  "notes": {},
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 31,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 34,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "buys-instead-of-sells-3.json.gz"
+ },
+ {
+  "situation": "takes the bonds back",
+  "repeat": 1,
+  "at": "2026-12-24T22:27:39.396Z",
+  "before": {
+   "a": 52415272,
+   "b": 4201187361
+  },
+  "after": {
+   "a": 52415272,
+   "b": 4201187361
+  },
+  "expected": {
+   "a": 52415272,
+   "b": 4201187361
+  },
+  "moves": [
+   0,
+   0
+  ],
+  "notes": {
+   "the venue tries to settle after Bank A took its bonds back": {
+    "refused": true,
+    "answer": "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankA-sv2-my24kgo2', provider = None, id = \"\"},TransferLegSide {transferLegId = \"bonds\", side = SenderSide, otherside = Account {owne"
+   }
+  },
+  "settled": false,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 24,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 30,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   }
+  },
+  "otherBankSaw": false,
+  "file": "takes-the-bonds-back-1.json.gz"
+ },
+ {
+  "situation": "takes the bonds back",
+  "repeat": 2,
+  "at": "2026-12-24T22:27:56.995Z",
+  "before": {
+   "a": 47006221,
+   "b": 4531230951
+  },
+  "after": {
+   "a": 47006221,
+   "b": 4531230951
+  },
+  "expected": {
+   "a": 47006221,
+   "b": 4531230951
+  },
+  "moves": [
+   0,
+   0
+  ],
+  "notes": {
+   "the venue tries to settle after Bank A took its bonds back": {
+    "refused": true,
+    "answer": "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankA-sv2-my24kgo2', provider = None, id = \"\"},TransferLegSide {transferLegId = \"bonds\", side = SenderSide, otherside = Account {owne"
+   }
+  },
+  "settled": false,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 24,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 30,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   }
+  },
+  "otherBankSaw": false,
+  "file": "takes-the-bonds-back-2.json.gz"
+ },
+ {
+  "situation": "takes the bonds back",
+  "repeat": 3,
+  "at": "2026-12-24T22:28:13.975Z",
+  "before": {
+   "a": 55910279,
+   "b": 5890345706
+  },
+  "after": {
+   "a": 55910279,
+   "b": 5890345706
+  },
+  "expected": {
+   "a": 55910279,
+   "b": 5890345706
+  },
+  "moves": [
+   0,
+   0
+  ],
+  "notes": {
+   "the venue tries to settle after Bank A took its bonds back": {
+    "refused": true,
+    "answer": "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankA-sv2-my24kgo2', provider = None, id = \"\"},TransferLegSide {transferLegId = \"bonds\", side = SenderSide, otherside = Account {owne"
+   }
+  },
+  "settled": false,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 24,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 30,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   }
+  },
+  "otherBankSaw": false,
+  "file": "takes-the-bonds-back-3.json.gz"
+ },
+ {
+  "situation": "deadline passes",
+  "repeat": 1,
+  "at": "2026-12-24T22:28:31.576Z",
+  "before": {
+   "a": 58098611,
+   "b": 4325502907
+  },
+  "after": {
+   "a": 58098611,
+   "b": 4325502907
+  },
+  "expected": {
+   "a": 58098611,
+   "b": 4325502907
+  },
+  "moves": [
+   0,
+   0
+  ],
+  "notes": {
+   "the venue tries to settle after the deadline": {
+    "refused": true,
+    "answer": "Ledger time is at or past deadline 'settlementDeadline' at 2026-12-24T22:28:47.576Z"
+   }
+  },
+  "settled": false,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 24,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 30,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   }
+  },
+  "otherBankSaw": false,
+  "file": "deadline-passes-1.json.gz"
+ },
+ {
+  "situation": "deadline passes",
+  "repeat": 2,
+  "at": "2026-12-24T22:29:06.781Z",
+  "before": {
+   "a": 47666576,
+   "b": 4498216159
+  },
+  "after": {
+   "a": 47666576,
+   "b": 4498216159
+  },
+  "expected": {
+   "a": 47666576,
+   "b": 4498216159
+  },
+  "moves": [
+   0,
+   0
+  ],
+  "notes": {
+   "the venue tries to settle after the deadline": {
+    "refused": true,
+    "answer": "Ledger time is at or past deadline 'settlementDeadline' at 2026-12-24T22:29:22.781Z"
+   }
+  },
+  "settled": false,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 24,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 30,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   }
+  },
+  "otherBankSaw": false,
+  "file": "deadline-passes-2.json.gz"
+ },
+ {
+  "situation": "deadline passes",
+  "repeat": 3,
+  "at": "2026-12-24T22:29:41.675Z",
+  "before": {
+   "a": 43224518,
+   "b": 4144397996
+  },
+  "after": {
+   "a": 43224518,
+   "b": 4144397996
+  },
+  "expected": {
+   "a": 43224518,
+   "b": 4144397996
+  },
+  "moves": [
+   0,
+   0
+  ],
+  "notes": {
+   "the venue tries to settle after the deadline": {
+    "refused": true,
+    "answer": "Ledger time is at or past deadline 'settlementDeadline' at 2026-12-24T22:29:57.675Z"
+   }
+  },
+  "settled": false,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 24,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 30,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   }
+  },
+  "otherBankSaw": false,
+  "file": "deadline-passes-3.json.gz"
+ },
+ {
+  "situation": "Bank B is short of cash",
+  "repeat": 1,
+  "at": "2026-12-24T22:30:16.586Z",
+  "before": {
+   "a": 49143965,
+   "b": 497303213
+  },
+  "after": {
+   "a": 49143965,
+   "b": 497303213
+  },
+  "expected": {
+   "a": 49143965,
+   "b": 497303213
+  },
+  "moves": [
+   0,
+   0
+  ],
+  "notes": {
+   "Bank B tries to set aside 1,000 in cash": {
+    "refused": true,
+    "answer": "Not enough funds for allocation of Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"} Instrument: InstrumentId {admin = 'CashIssuer-sv2-my24kl58', id = \"TCASH\"} Missing amount: 502.696787 Input amount from locked tokens a"
+   },
+   "transactions Bank A's node got from that try": 0,
+   "transactions the venue's node got from that try": 1,
+   "the venue tries to settle with Bank A's side alone": {
+    "refused": true,
+    "answer": "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"},TransferLegSide {transferLegId = \"cash\", side = SenderSide, otherside = Account {owner"
+   }
+  },
+  "settled": false,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 5,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 19,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   }
+  },
+  "otherBankSaw": false,
+  "file": "Bank-B-is-short-of-cash-1.json.gz"
+ },
+ {
+  "situation": "Bank B is short of cash",
+  "repeat": 2,
+  "at": "2026-12-24T22:30:34.825Z",
+  "before": {
+   "a": 48998287,
+   "b": 326525356
+  },
+  "after": {
+   "a": 48998287,
+   "b": 326525356
+  },
+  "expected": {
+   "a": 48998287,
+   "b": 326525356
+  },
+  "moves": [
+   0,
+   0
+  ],
+  "notes": {
+   "Bank B tries to set aside 1,000 in cash": {
+    "refused": true,
+    "answer": "Not enough funds for allocation of Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"} Instrument: InstrumentId {admin = 'CashIssuer-sv2-my24kl58', id = \"TCASH\"} Missing amount: 673.474644 Input amount from locked tokens a"
+   },
+   "transactions Bank A's node got from that try": 0,
+   "transactions the venue's node got from that try": 1,
+   "the venue tries to settle with Bank A's side alone": {
+    "refused": true,
+    "answer": "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"},TransferLegSide {transferLegId = \"cash\", side = SenderSide, otherside = Account {owner"
+   }
+  },
+  "settled": false,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 5,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 19,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   }
+  },
+  "otherBankSaw": false,
+  "file": "Bank-B-is-short-of-cash-2.json.gz"
+ },
+ {
+  "situation": "Bank B is short of cash",
+  "repeat": 3,
+  "at": "2026-12-24T22:30:53.066Z",
+  "before": {
+   "a": 47338497,
+   "b": 347793622
+  },
+  "after": {
+   "a": 47338497,
+   "b": 347793622
+  },
+  "expected": {
+   "a": 47338497,
+   "b": 347793622
+  },
+  "moves": [
+   0,
+   0
+  ],
+  "notes": {
+   "Bank B tries to set aside 1,000 in cash": {
+    "refused": true,
+    "answer": "Not enough funds for allocation of Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"} Instrument: InstrumentId {admin = 'CashIssuer-sv2-my24kl58', id = \"TCASH\"} Missing amount: 652.206378 Input amount from locked tokens a"
+   },
+   "transactions Bank A's node got from that try": 0,
+   "transactions the venue's node got from that try": 1,
+   "the venue tries to settle with Bank A's side alone": {
+    "refused": true,
+    "answer": "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"},TransferLegSide {transferLegId = \"cash\", side = SenderSide, otherside = Account {owner"
+   }
+  },
+  "settled": false,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 5,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 19,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   }
+  },
+  "otherBankSaw": false,
+  "file": "Bank-B-is-short-of-cash-3.json.gz"
+ },
+ {
+  "situation": "price changes",
+  "repeat": 1,
+  "at": "2026-12-24T22:31:10.684Z",
+  "before": {
+   "a": 42574888,
+   "b": 4918855083
+  },
+  "after": {
+   "a": 32574888,
+   "b": 4018855083
+  },
+  "expected": {
+   "a": 32574888,
+   "b": 4018855083
+  },
+  "moves": [
+   10000000,
+   900000000
+  ],
+  "notes": {
+   "the venue tries to settle when Bank B set aside 900 for a price of 1,000": {
+    "refused": true,
+    "answer": "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"},TransferLegSide {transferLegId = \"cash\", side = SenderSide, otherside = Account {owner"
+   },
+   "the venue tries the old terms after the new trade": {
+    "refused": true,
+    "answer": "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankA-sv2-my24kgo2', provider = None, id = \"\"},TransferLegSide {transferLegId = \"bonds\", side = SenderSide, otherside = Account {owne"
+   }
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 35,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 35,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 55,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 66,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "price-changes-1.json.gz"
+ },
+ {
+  "situation": "price changes",
+  "repeat": 2,
+  "at": "2026-12-24T22:31:39.227Z",
+  "before": {
+   "a": 57934586,
+   "b": 5021936841
+  },
+  "after": {
+   "a": 47934586,
+   "b": 4121936841
+  },
+  "expected": {
+   "a": 47934586,
+   "b": 4121936841
+  },
+  "moves": [
+   10000000,
+   900000000
+  ],
+  "notes": {
+   "the venue tries to settle when Bank B set aside 900 for a price of 1,000": {
+    "refused": true,
+    "answer": "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"},TransferLegSide {transferLegId = \"cash\", side = SenderSide, otherside = Account {owner"
+   },
+   "the venue tries the old terms after the new trade": {
+    "refused": true,
+    "answer": "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankA-sv2-my24kgo2', provider = None, id = \"\"},TransferLegSide {transferLegId = \"bonds\", side = SenderSide, otherside = Account {owne"
+   }
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 35,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 35,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 55,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 66,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "price-changes-2.json.gz"
+ },
+ {
+  "situation": "price changes",
+  "repeat": 3,
+  "at": "2026-12-24T22:32:06.435Z",
+  "before": {
+   "a": 52660145,
+   "b": 5061361448
+  },
+  "after": {
+   "a": 42660145,
+   "b": 4161361448
+  },
+  "expected": {
+   "a": 42660145,
+   "b": 4161361448
+  },
+  "moves": [
+   10000000,
+   900000000
+  ],
+  "notes": {
+   "the venue tries to settle when Bank B set aside 900 for a price of 1,000": {
+    "refused": true,
+    "answer": "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"},TransferLegSide {transferLegId = \"cash\", side = SenderSide, otherside = Account {owner"
+   },
+   "the venue tries the old terms after the new trade": {
+    "refused": true,
+    "answer": "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankA-sv2-my24kgo2', provider = None, id = \"\"},TransferLegSide {transferLegId = \"bonds\", side = SenderSide, otherside = Account {owne"
+   }
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "bankA": {
+    "records": 35,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 35,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankC": {
+    "records": 0,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "venue": {
+    "records": 55,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "registry": {
+    "records": 66,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "price-changes-3.json.gz"
+ }
+]

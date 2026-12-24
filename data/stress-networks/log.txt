@@ -1,0 +1,121 @@
+plan and scripts locked: 0xb7553fe2e2fce91b04a1a1e9929d2edff122cc15e0838501b0a39aeb82d12057 2026-12-24T21:18:21Z
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012221: No error ABI available to decode 0x9fec262f00d087b762170c0557258b3c5f39d3d71a9aca05bd1fc37e0ba3f4ea233a908700000000000000000000000077196280cc49d18d07272eefd77cef77a6e3311b000000000000000000000000461f50be3741612f76ad57afdb1061be3ac548eb
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted AtomNotPending()
+paladin | normal 1 | balances as expected | the other bank's node has no balance | the swap is run before Bank B has handed over its cash: refused (PD012221: No error ABI available to decode 0x9fec262f00d087b762170c0557258b3c5f39d3d71a9aca05bd1fc37e0ba3f4ea2); the same swap is run a second time: refused (PD012216: Transaction reverted AtomNotPending() {"code":-32603,"message":"PD012216: Transaction reverted AtomN)
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012221: No error ABI available to decode 0x9fec262f226147e89d9943bdccc4f1c8a8613f908277c76b0ec7c6407a82b5ed54aa196700000000000000000000000077196280cc49d18d07272eefd77cef77a6e3311b0000000000000000000000001da9f7d298ee416a00204bf14dfcf3bddbc8fc26
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted AtomNotPending()
+paladin | normal 2 | balances as expected | the other bank's node has no balance | the swap is run before Bank B has handed over its cash: refused (PD012221: No error ABI available to decode 0x9fec262f226147e89d9943bdccc4f1c8a8613f908277c76b0ec7c6407a82b5ed5); the same swap is run a second time: refused (PD012216: Transaction reverted AtomNotPending() {"code":-32603,"message":"PD012216: Transaction reverted AtomN)
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012221: No error ABI available to decode 0x9fec262f26f0442a30c53f6c9d5d93e738546474d9dd089b881155c353e15e52212e17b100000000000000000000000077196280cc49d18d07272eefd77cef77a6e3311b0000000000000000000000006a30353cfdd2eafec042645499a7ff6eba355870
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted AtomNotPending()
+paladin | normal 3 | balances as expected | the other bank's node has no balance | the swap is run before Bank B has handed over its cash: refused (PD012221: No error ABI available to decode 0x9fec262f26f0442a30c53f6c9d5d93e738546474d9dd089b881155c353e15e522); the same swap is run a second time: refused (PD012216: Transaction reverted AtomNotPending() {"code":-32603,"message":"PD012216: Transaction reverted AtomN)
+paladin | straight payment 1 | balances as expected | the other bank's node has no balance | 
+paladin | straight payment 2 | balances as expected | the other bank's node has no balance | 
+paladin | straight payment 3 | balances as expected | the other bank's node has no balance | 
+paladin | sells everything 1 | balances as expected | the other bank's node has no balance | 
+paladin | sells everything 2 | balances as expected | the other bank's node has no balance | 
+paladin | sells everything 3 | balances as expected | the other bank's node has no balance | 
+paladin | holds its bonds in five pieces 1 | balances as expected | the other bank's node has no balance | 
+paladin | holds its bonds in five pieces 2 | balances as expected | the other bank's node has no balance | 
+paladin | holds its bonds in five pieces 3 | balances as expected | the other bank's node has no balance | 
+paladin | sells 1 bond 1 | balances as expected | the other bank's node has no balance | 
+paladin | sells 1 bond 2 | balances as expected | the other bank's node has no balance | 
+paladin | sells 1 bond 3 | balances as expected | the other bank's node has no balance | 
+paladin | sells 4,000 bonds 1 | balances as expected | the other bank's node has no balance | 
+paladin | sells 4,000 bonds 2 | balances as expected | the other bank's node has no balance | 
+paladin | sells 4,000 bonds 3 | balances as expected | the other bank's node has no balance | 
+paladin | buys instead of sells 1 | balances as expected | the other bank's node has no balance | 
+paladin | buys instead of sells 2 | balances as expected | the other bank's node has no balance | 
+paladin | buys instead of sells 3 | balances as expected | the other bank's node has no balance | 
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted LockNotActive("0x0af10916fbd2923a8c7916e63c58777a18297f0bcd60cdf5a28c3cf7bca21498")
+paladin | takes the bonds back 1 | balances as expected | the other bank's node has no balance | the sale is run after Bank A took its bonds back: refused (PD012216: Transaction reverted LockNotActive("0x0af10916fbd2923a8c7916e63c58777a18297f0bcd60cdf5a28c3cf7bca214)
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted LockNotActive("0x23cd623cd2f42f1ff600c0ec4ac3c3212d50bd832f040cdbfa46f4a12f626474")
+paladin | takes the bonds back 2 | balances as expected | the other bank's node has no balance | the sale is run after Bank A took its bonds back: refused (PD012216: Transaction reverted LockNotActive("0x23cd623cd2f42f1ff600c0ec4ac3c3212d50bd832f040cdbfa46f4a12f6264)
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted LockNotActive("0xf8fb4b4e9aa759221a2c236ac85d6e8848ae9e0801530290cb5485b0024797e3")
+paladin | takes the bonds back 3 | balances as expected | the other bank's node has no balance | the sale is run after Bank A took its bonds back: refused (PD012216: Transaction reverted LockNotActive("0xf8fb4b4e9aa759221a2c236ac85d6e8848ae9e0801530290cb5485b0024797)
+paladin | Bank B is short of cash 1 | balances as expected | the other bank's node has no balance | Bank B tries to set aside 1,000 in cash: refused (PD012616: Domain reverted transaction on assemble: PD210033: Insufficient funds (available=332946279) ""); records Bank A's node got from that try: 0; public transactions from that try: 0
+paladin | Bank B is short of cash 2 | balances as expected | the other bank's node has no balance | Bank B tries to set aside 1,000 in cash: refused (PD012616: Domain reverted transaction on assemble: PD210033: Insufficient funds (available=497509581) ""); records Bank A's node got from that try: 0; public transactions from that try: 0
+paladin | Bank B is short of cash 3 | balances as expected | the other bank's node has no balance | Bank B tries to set aside 1,000 in cash: refused (PD012616: Domain reverted transaction on assemble: PD210033: Insufficient funds (available=390246983) ""); records Bank A's node got from that try: 0; public transactions from that try: 0
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted LockNotActive("0x2ebe8a056fd35ef57024ed2384585f6733060423334f2366e2f092e8679a75d3")
+paladin | price changes 1 | balances as expected | the other bank's node has no balance | the old sale is run after the new trade: refused (PD012216: Transaction reverted LockNotActive("0x2ebe8a056fd35ef57024ed2384585f6733060423334f2366e2f092e8679a75)
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted LockNotActive("0xd95b22e3e4869aed33b737a5ee125f6a09cbcb4dc7dfb394582c4ce9146df967")
+paladin | price changes 2 | balances as expected | the other bank's node has no balance | the old sale is run after the new trade: refused (PD012216: Transaction reverted LockNotActive("0xd95b22e3e4869aed33b737a5ee125f6a09cbcb4dc7dfb394582c4ce9146df9)
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted LockNotActive("0x1f8524fe75f7d843bb1baea5bb426b522407f0f1cad8ad79ce28c51c9f43278d")
+paladin | price changes 3 | balances as expected | the other bank's node has no balance | the old sale is run after the new trade: refused (PD012216: Transaction reverted LockNotActive("0x1f8524fe75f7d843bb1baea5bb426b522407f0f1cad8ad79ce28c51c9f4327)
+paladin | every amount 1 | balances as expected | the other bank's node has no balance | 
+paladin | every amount 2 | balances as expected | the other bank's node has no balance | 
+paladin | every amount 3 | balances as expected | the other bank's node has no balance | 
+paladin: 33 trades or attempts saved
+every-amount-1.json.gz | bankB looks for the bonds Bank A kept | 4200007 tries, 0 matches | controls found [[4278320000],[10000000]], real 4278320000 and 10000000
+every-amount-1.json.gz | bankA looks for the cash Bank B kept | 1800003 tries, 0 matches | controls found [[2170500000],[1000000000]], real 2170500000 and 1000000000
+every-amount-2.json.gz | bankB looks for the bonds Bank A kept | 4200007 tries, 0 matches | controls found [[3907980000],[10000000]], real 3907980000 and 10000000
+every-amount-2.json.gz | bankA looks for the cash Bank B kept | 1800003 tries, 0 matches | controls found [[3251010000],[1000000000]], real 3251010000 and 1000000000
+every-amount-3.json.gz | bankB looks for the bonds Bank A kept | 4200007 tries, 0 matches | controls found [[3330980000],[10000000]], real 3330980000 and 10000000
+every-amount-3.json.gz | bankA looks for the cash Bank B kept | 1800003 tries, 0 matches | controls found [[2667910000],[1000000000]], real 2667910000 and 1000000000
+canton-v1 | normal 1 | balances as expected | the other bank's node has no balance | the venue tries to settle before Bank B has set anything aside: refused (Allocation cid and extra arg is missing for leg cash); the venue settles the same trade a second time: refused (Contract could not be found with id (id))
+canton-v1 | normal 2 | balances as expected | the other bank's node has no balance | the venue tries to settle before Bank B has set anything aside: refused (Allocation cid and extra arg is missing for leg cash); the venue settles the same trade a second time: refused (Contract could not be found with id (id))
+canton-v1 | normal 3 | balances as expected | the other bank's node has no balance | the venue tries to settle before Bank B has set anything aside: refused (Allocation cid and extra arg is missing for leg cash); the venue settles the same trade a second time: refused (Contract could not be found with id (id))
+canton-v1 | straight payment 1 | balances as expected | the other bank's node has no balance | 
+canton-v1 | straight payment 2 | balances as expected | the other bank's node has no balance | 
+canton-v1 | straight payment 3 | balances as expected | the other bank's node has no balance | 
+canton-v1 | sells everything 1 | balances as expected | the other bank's node has no balance | 
+canton-v1 | sells everything 2 | balances as expected | the other bank's node has no balance | 
+canton-v1 | sells everything 3 | balances as expected | the other bank's node has no balance | 
+canton-v1 | holds its bonds in five pieces 1 | balances as expected | the other bank's node has no balance | 
+canton-v1 | holds its bonds in five pieces 2 | balances as expected | the other bank's node has no balance | 
+canton-v1 | holds its bonds in five pieces 3 | balances as expected | the other bank's node has no balance | 
+canton-v1 | sells 1 bond 1 | balances as expected | the other bank's node has no balance | 
+canton-v1 | sells 1 bond 2 | balances as expected | the other bank's node has no balance | 
+canton-v1 | sells 1 bond 3 | balances as expected | the other bank's node has no balance | 
+canton-v1 | sells 4,000 bonds 1 | balances as expected | the other bank's node has no balance | 
+canton-v1 | sells 4,000 bonds 2 | balances as expected | the other bank's node has no balance | 
+canton-v1 | sells 4,000 bonds 3 | balances as expected | the other bank's node has no balance | 
+canton-v1 | buys instead of sells 1 | balances as expected | the other bank's node has no balance | 
+canton-v1 | buys instead of sells 2 | balances as expected | the other bank's node has no balance | 
+canton-v1 | buys instead of sells 3 | balances as expected | the other bank's node has no balance | 
+canton-v1 | takes the bonds back 1 | balances as expected | the other bank's node has no balance | the venue tries to settle after Bank A took its bonds back: refused (Allocation cid and extra arg is missing for leg bonds)
+canton-v1 | takes the bonds back 2 | balances as expected | the other bank's node has no balance | the venue tries to settle after Bank A took its bonds back: refused (Allocation cid and extra arg is missing for leg bonds)
+canton-v1 | takes the bonds back 3 | balances as expected | the other bank's node has no balance | the venue tries to settle after Bank A took its bonds back: refused (Allocation cid and extra arg is missing for leg bonds)
+canton-v1 | deadline passes 1 | balances as expected | the other bank's node has no balance | the venue tries to settle after the deadline: refused (The requirement 'Settlement deadline has not passed' was not met.)
+canton-v1 | deadline passes 2 | balances as expected | the other bank's node has no balance | the venue tries to settle after the deadline: refused (The requirement 'Settlement deadline has not passed' was not met.)
+canton-v1 | deadline passes 3 | balances as expected | the other bank's node has no balance | the venue tries to settle after the deadline: refused (The requirement 'Settlement deadline has not passed' was not met.)
+canton-v1 | Bank B is short of cash 1 | balances as expected | the other bank's node has no balance | Bank B tries to set aside 1,000 in cash: refused ('input amount' is less than 'transfer.amount'. input amount: 317.172197 transfer.amount: 1000.0 ); transactions Bank A's node got from that try: 0; transactions the venue's node got from that try: 0; the venue tries to settle with Bank A's side alone: refused (Allocation cid and extra arg is missing for leg cash)
+canton-v1 | Bank B is short of cash 2 | balances as expected | the other bank's node has no balance | Bank B tries to set aside 1,000 in cash: refused ('input amount' is less than 'transfer.amount'. input amount: 487.129772 transfer.amount: 1000.0 ); transactions Bank A's node got from that try: 0; transactions the venue's node got from that try: 0; the venue tries to settle with Bank A's side alone: refused (Allocation cid and extra arg is missing for leg cash)
+canton-v1 | Bank B is short of cash 3 | balances as expected | the other bank's node has no balance | Bank B tries to set aside 1,000 in cash: refused ('input amount' is less than 'transfer.amount'. input amount: 457.738382 transfer.amount: 1000.0 ); transactions Bank A's node got from that try: 0; transactions the venue's node got from that try: 0; the venue tries to settle with Bank A's side alone: refused (Allocation cid and extra arg is missing for leg cash)
+canton-v1 | price changes 1 | balances as expected | the other bank's node has no balance | the venue tries to settle when Bank B set aside 900 for a price of 1,000: refused (The requirement 'Allocation matches expected allocation' was not met.); the venue tries the old terms after the new trade: refused (Allocation cid and extra arg is missing for leg cash)
+canton-v1 | price changes 2 | balances as expected | the other bank's node has no balance | the venue tries to settle when Bank B set aside 900 for a price of 1,000: refused (The requirement 'Allocation matches expected allocation' was not met.); the venue tries the old terms after the new trade: refused (Allocation cid and extra arg is missing for leg cash)
+canton-v1 | price changes 3 | balances as expected | the other bank's node has no balance | the venue tries to settle when Bank B set aside 900 for a price of 1,000: refused (The requirement 'Allocation matches expected allocation' was not met.); the venue tries the old terms after the new trade: refused (Allocation cid and extra arg is missing for leg cash)
+canton-v1: 33 trades or attempts saved
+canton-v2 | normal 1 | balances as expected | the other bank's node has no balance | the venue tries to settle before Bank B has set anything aside: refused ('missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'Ban); the venue settles the same trade a second time: refused (Contract could not be found with id (id))
+canton-v2 | normal 2 | balances as expected | the other bank's node has no balance | the venue tries to settle before Bank B has set anything aside: refused ('missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'Ban); the venue settles the same trade a second time: refused (Contract could not be found with id (id))
+canton-v2 | normal 3 | balances as expected | the other bank's node has no balance | the venue tries to settle before Bank B has set anything aside: refused ('missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'Ban); the venue settles the same trade a second time: refused (Contract could not be found with id (id))
+canton-v2 | straight payment 1 | balances as expected | the other bank's node has no balance | 
+canton-v2 | straight payment 2 | balances as expected | the other bank's node has no balance | 
+canton-v2 | straight payment 3 | balances as expected | the other bank's node has no balance | 
+canton-v2 | sells everything 1 | balances as expected | the other bank's node has no balance | 
+canton-v2 | sells everything 2 | balances as expected | the other bank's node has no balance | 
+canton-v2 | sells everything 3 | balances as expected | the other bank's node has no balance | 
+canton-v2 | holds its bonds in five pieces 1 | balances as expected | the other bank's node has no balance | 
+canton-v2 | holds its bonds in five pieces 2 | balances as expected | the other bank's node has no balance | 
+canton-v2 | holds its bonds in five pieces 3 | balances as expected | the other bank's node has no balance | 
+canton-v2 | sells 1 bond 1 | balances as expected | the other bank's node has no balance | 
+canton-v2 | sells 1 bond 2 | balances as expected | the other bank's node has no balance | 
+canton-v2 | sells 1 bond 3 | balances as expected | the other bank's node has no balance | 
+canton-v2 | sells 4,000 bonds 1 | balances as expected | the other bank's node has no balance | 
+canton-v2 | sells 4,000 bonds 2 | balances as expected | the other bank's node has no balance | 
+canton-v2 | sells 4,000 bonds 3 | balances as expected | the other bank's node has no balance | 
+canton-v2 | buys instead of sells 1 | balances as expected | the other bank's node has no balance | 
+canton-v2 | buys instead of sells 2 | balances as expected | the other bank's node has no balance | 
+canton-v2 | buys instead of sells 3 | balances as expected | the other bank's node has no balance | 
+canton-v2 | takes the bonds back 1 | balances as expected | the other bank's node has no balance | the venue tries to settle after Bank A took its bonds back: refused ('missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'Ban)
+canton-v2 | takes the bonds back 2 | balances as expected | the other bank's node has no balance | the venue tries to settle after Bank A took its bonds back: refused ('missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'Ban)
+canton-v2 | takes the bonds back 3 | balances as expected | the other bank's node has no balance | the venue tries to settle after Bank A took its bonds back: refused ('missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'Ban)
+canton-v2 | deadline passes 1 | balances as expected | the other bank's node has no balance | the venue tries to settle after the deadline: refused (Ledger time is at or past deadline 'settlementDeadline' at 2026-12-24T22:28:47.576Z)
+canton-v2 | deadline passes 2 | balances as expected | the other bank's node has no balance | the venue tries to settle after the deadline: refused (Ledger time is at or past deadline 'settlementDeadline' at 2026-12-24T22:29:22.781Z)
+canton-v2 | deadline passes 3 | balances as expected | the other bank's node has no balance | the venue tries to settle after the deadline: refused (Ledger time is at or past deadline 'settlementDeadline' at 2026-12-24T22:29:57.675Z)
+canton-v2 | Bank B is short of cash 1 | balances as expected | the other bank's node has no balance | Bank B tries to set aside 1,000 in cash: refused (Not enough funds for allocation of Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = ""} Instr); transactions Bank A's node got from that try: 0; transactions the venue's node got from that try: 1; the venue tries to settle with Bank A's side alone: refused ('missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'Ban)
+canton-v2 | Bank B is short of cash 2 | balances as expected | the other bank's node has no balance | Bank B tries to set aside 1,000 in cash: refused (Not enough funds for allocation of Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = ""} Instr); transactions Bank A's node got from that try: 0; transactions the venue's node got from that try: 1; the venue tries to settle with Bank A's side alone: refused ('missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'Ban)
+canton-v2 | Bank B is short of cash 3 | balances as expected | the other bank's node has no balance | Bank B tries to set aside 1,000 in cash: refused (Not enough funds for allocation of Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = ""} Instr); transactions Bank A's node got from that try: 0; transactions the venue's node got from that try: 1; the venue tries to settle with Bank A's side alone: refused ('missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'Ban)
+canton-v2 | price changes 1 | balances as expected | the other bank's node has no balance | the venue tries to settle when Bank B set aside 900 for a price of 1,000: refused ('missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'Ban); the venue tries the old terms after the new trade: refused ('missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'Ban)
+canton-v2 | price changes 2 | balances as expected | the other bank's node has no balance | the venue tries to settle when Bank B set aside 900 for a price of 1,000: refused ('missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'Ban); the venue tries the old terms after the new trade: refused ('missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'Ban)
+canton-v2 | price changes 3 | balances as expected | the other bank's node has no balance | the venue tries to settle when Bank B set aside 900 for a price of 1,000: refused ('missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'Ban); the venue tries the old terms after the new trade: refused ('missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'Ban)
+canton-v2: 33 trades or attempts saved

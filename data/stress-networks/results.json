@@ -1,0 +1,484 @@
+{
+ "canton-v1": {
+  "situations": {
+   "Bank B is short of cash": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {
+     "Bank B tries to set aside 1,000 in cash": {
+      "refused": 3,
+      "answers": [
+       "'input amount' is less than 'transfer.amount'. input amount: 317.172197 transfer.amount: 1000.0 ",
+       "'input amount' is less than 'transfer.amount'. input amount: 487.129772 transfer.amount: 1000.0 ",
+       "'input amount' is less than 'transfer.amount'. input amount: 457.738382 transfer.amount: 1000.0 "
+      ]
+     },
+     "transactions Bank A's node got from that try": [
+      0,
+      0,
+      0
+     ],
+     "transactions the venue's node got from that try": [
+      0,
+      0,
+      0
+     ],
+     "the venue tries to settle with Bank A's side alone": {
+      "refused": 3,
+      "answers": [
+       "Allocation cid and extra arg is missing for leg cash"
+      ]
+     }
+    }
+   },
+   "buys instead of sells": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {}
+   },
+   "deadline passes": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {
+     "the venue tries to settle after the deadline": {
+      "refused": 3,
+      "answers": [
+       "The requirement 'Settlement deadline has not passed' was not met."
+      ]
+     }
+    }
+   },
+   "holds its bonds in five pieces": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {}
+   },
+   "normal": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {
+     "the venue tries to settle before Bank B has set anything aside": {
+      "refused": 3,
+      "answers": [
+       "Allocation cid and extra arg is missing for leg cash"
+      ]
+     },
+     "the venue settles the same trade a second time": {
+      "refused": 3,
+      "answers": [
+       "Contract could not be found with id (id)"
+      ]
+     }
+    }
+   },
+   "price changes": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {
+     "the venue tries to settle when Bank B set aside 900 for a price of 1,000": {
+      "refused": 3,
+      "answers": [
+       "The requirement 'Allocation matches expected allocation' was not met."
+      ]
+     },
+     "the venue tries the old terms after the new trade": {
+      "refused": 3,
+      "answers": [
+       "Allocation cid and extra arg is missing for leg cash"
+      ]
+     }
+    }
+   },
+   "sells 1 bond": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {}
+   },
+   "sells 4,000 bonds": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {}
+   },
+   "sells everything": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {}
+   },
+   "straight payment": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {}
+   },
+   "takes the bonds back": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {
+     "the venue tries to settle after Bank A took its bonds back": {
+      "refused": 3,
+      "answers": [
+       "Allocation cid and extra arg is missing for leg bonds"
+      ]
+     }
+    }
+   }
+  },
+  "wholeNode": {
+   "Bank A's balances on its own node": "72 of 72",
+   "Bank A's balances on the other bank's node": "0 of 72",
+   "Bank A's balances on the uninvolved bank's node": "0 of 72",
+   "Bank B's balances on its own node": "66 of 66",
+   "Bank B's balances on the other bank's node": "0 of 66",
+   "Bank B's balances on the uninvolved bank's node": "0 of 66"
+  }
+ },
+ "canton-v2": {
+  "situations": {
+   "Bank B is short of cash": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {
+     "Bank B tries to set aside 1,000 in cash": {
+      "refused": 3,
+      "answers": [
+       "Not enough funds for allocation of Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"} Instrument: InstrumentId {admin = 'CashIssuer-sv2-my24kl58', id = \"TCASH\"} Missing amount: 502.696787 Input amount from locked tokens a",
+       "Not enough funds for allocation of Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"} Instrument: InstrumentId {admin = 'CashIssuer-sv2-my24kl58', id = \"TCASH\"} Missing amount: 673.474644 Input amount from locked tokens a",
+       "Not enough funds for allocation of Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"} Instrument: InstrumentId {admin = 'CashIssuer-sv2-my24kl58', id = \"TCASH\"} Missing amount: 652.206378 Input amount from locked tokens a"
+      ]
+     },
+     "transactions Bank A's node got from that try": [
+      0,
+      0,
+      0
+     ],
+     "transactions the venue's node got from that try": [
+      1,
+      1,
+      1
+     ],
+     "the venue tries to settle with Bank A's side alone": {
+      "refused": 3,
+      "answers": [
+       "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"},TransferLegSide {transferLegId = \"cash\", side = SenderSide, otherside = Account {owner"
+      ]
+     }
+    }
+   },
+   "buys instead of sells": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {}
+   },
+   "deadline passes": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {
+     "the venue tries to settle after the deadline": {
+      "refused": 3,
+      "answers": [
+       "Ledger time is at or past deadline 'settlementDeadline' at 2026-12-24T22:28:47.576Z",
+       "Ledger time is at or past deadline 'settlementDeadline' at 2026-12-24T22:29:22.781Z",
+       "Ledger time is at or past deadline 'settlementDeadline' at 2026-12-24T22:29:57.675Z"
+      ]
+     }
+    }
+   },
+   "holds its bonds in five pieces": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {}
+   },
+   "normal": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {
+     "the venue tries to settle before Bank B has set anything aside": {
+      "refused": 3,
+      "answers": [
+       "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"},TransferLegSide {transferLegId = \"bonds\", side = ReceiverSide, otherside = Account {ow"
+      ]
+     },
+     "the venue settles the same trade a second time": {
+      "refused": 3,
+      "answers": [
+       "Contract could not be found with id (id)"
+      ]
+     }
+    }
+   },
+   "price changes": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {
+     "the venue tries to settle when Bank B set aside 900 for a price of 1,000": {
+      "refused": 3,
+      "answers": [
+       "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankB-sv2-my24kho3', provider = None, id = \"\"},TransferLegSide {transferLegId = \"cash\", side = SenderSide, otherside = Account {owner"
+      ]
+     },
+     "the venue tries the old terms after the new trade": {
+      "refused": 3,
+      "answers": [
+       "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankA-sv2-my24kgo2', provider = None, id = \"\"},TransferLegSide {transferLegId = \"bonds\", side = SenderSide, otherside = Account {owne"
+      ]
+     }
+    }
+   },
+   "sells 1 bond": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {}
+   },
+   "sells 4,000 bonds": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {}
+   },
+   "sells everything": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {}
+   },
+   "straight payment": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {}
+   },
+   "takes the bonds back": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {
+     "the venue tries to settle after Bank A took its bonds back": {
+      "refused": 3,
+      "answers": [
+       "'missing authorizations' is not equal to 'empty set'. missing authorizations: Set [(Account {owner = Some 'BankA-sv2-my24kgo2', provider = None, id = \"\"},TransferLegSide {transferLegId = \"bonds\", side = SenderSide, otherside = Account {owne"
+      ]
+     }
+    }
+   }
+  },
+  "wholeNode": {
+   "Bank A's balances on its own node": "72 of 72",
+   "Bank A's balances on the other bank's node": "0 of 72",
+   "Bank A's balances on the uninvolved bank's node": "0 of 72",
+   "Bank B's balances on its own node": "66 of 66",
+   "Bank B's balances on the other bank's node": "0 of 66",
+   "Bank B's balances on the uninvolved bank's node": "0 of 66"
+  }
+ },
+ "paladin": {
+  "situations": {
+   "Bank B is short of cash": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {
+     "Bank B tries to set aside 1,000 in cash": {
+      "refused": 3,
+      "answers": [
+       "PD012616: Domain reverted transaction on assemble: PD210033: Insufficient funds (available=332946279) \"\"",
+       "PD012616: Domain reverted transaction on assemble: PD210033: Insufficient funds (available=497509581) \"\"",
+       "PD012616: Domain reverted transaction on assemble: PD210033: Insufficient funds (available=390246983) \"\""
+      ]
+     },
+     "records Bank A's node got from that try": [
+      0,
+      0,
+      0
+     ],
+     "public transactions from that try": [
+      0,
+      0,
+      0
+     ]
+    },
+    "onThePublicChain": [
+     "5 transactions, 3636 bytes of calls, 3936 bytes of events"
+    ]
+   },
+   "buys instead of sells": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {},
+    "onThePublicChain": [
+     "7 transactions, 5532 bytes of calls, 5088 bytes of events"
+    ]
+   },
+   "every amount": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {},
+    "onThePublicChain": [
+     "7 transactions, 5532 bytes of calls, 5088 bytes of events"
+    ]
+   },
+   "holds its bonds in five pieces": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {},
+    "onThePublicChain": [
+     "7 transactions, 5660 bytes of calls, 5216 bytes of events"
+    ]
+   },
+   "normal": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {
+     "the swap is run before Bank B has handed over its cash": {
+      "refused": 3,
+      "answers": [
+       "PD012221: No error ABI available to decode 0x9fec262f00d087b762170c0557258b3c5f39d3d71a9aca05bd1fc37e0ba3f4ea233a908700000000000000000000000077196280cc49d18d07272eefd77cef77a6e3311b000000000000000000000000461f50be3741612f76ad57afdb1061be3ac",
+       "PD012221: No error ABI available to decode 0x9fec262f226147e89d9943bdccc4f1c8a8613f908277c76b0ec7c6407a82b5ed54aa196700000000000000000000000077196280cc49d18d07272eefd77cef77a6e3311b0000000000000000000000001da9f7d298ee416a00204bf14dfcf3bddbc",
+       "PD012221: No error ABI available to decode 0x9fec262f26f0442a30c53f6c9d5d93e738546474d9dd089b881155c353e15e52212e17b100000000000000000000000077196280cc49d18d07272eefd77cef77a6e3311b0000000000000000000000006a30353cfdd2eafec042645499a7ff6eba3"
+      ]
+     },
+     "the same swap is run a second time": {
+      "refused": 3,
+      "answers": [
+       "PD012216: Transaction reverted AtomNotPending() {\"code\":-32603,\"message\":\"PD012216: Transaction reverted AtomNotPending()\"}"
+      ]
+     }
+    },
+    "onThePublicChain": [
+     "7 transactions, 5532 bytes of calls, 5088 bytes of events"
+    ]
+   },
+   "price changes": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {
+     "the old sale is run after the new trade": {
+      "refused": 3,
+      "answers": [
+       "PD012216: Transaction reverted LockNotActive(\"0x2ebe8a056fd35ef57024ed2384585f6733060423334f2366e2f092e8679a75d3\") {\"code\":-32603,\"message\":\"PD012216: Transaction reverted LockNotActive(\"0x2ebe8a056fd35ef57024ed2384585f6733060423334f2366e2f",
+       "PD012216: Transaction reverted LockNotActive(\"0xd95b22e3e4869aed33b737a5ee125f6a09cbcb4dc7dfb394582c4ce9146df967\") {\"code\":-32603,\"message\":\"PD012216: Transaction reverted LockNotActive(\"0xd95b22e3e4869aed33b737a5ee125f6a09cbcb4dc7dfb394582",
+       "PD012216: Transaction reverted LockNotActive(\"0x1f8524fe75f7d843bb1baea5bb426b522407f0f1cad8ad79ce28c51c9f43278d\") {\"code\":-32603,\"message\":\"PD012216: Transaction reverted LockNotActive(\"0x1f8524fe75f7d843bb1baea5bb426b522407f0f1cad8ad79ce2"
+      ]
+     }
+    },
+    "onThePublicChain": [
+     "13 transactions, 10292 bytes of calls, 9152 bytes of events"
+    ]
+   },
+   "sells 1 bond": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {},
+    "onThePublicChain": [
+     "7 transactions, 5532 bytes of calls, 5088 bytes of events"
+    ]
+   },
+   "sells 4,000 bonds": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {},
+    "onThePublicChain": [
+     "7 transactions, 5532 bytes of calls, 5088 bytes of events"
+    ]
+   },
+   "sells everything": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 3,
+    "tries": {},
+    "onThePublicChain": [
+     "7 transactions, 5500 bytes of calls, 5056 bytes of events"
+    ]
+   },
+   "straight payment": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {},
+    "onThePublicChain": [
+     "2 transactions, 1384 bytes of calls, 1120 bytes of events"
+    ]
+   },
+   "takes the bonds back": {
+    "times": 3,
+    "balancesAsExpected": 3,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {
+     "the sale is run after Bank A took its bonds back": {
+      "refused": 3,
+      "answers": [
+       "PD012216: Transaction reverted LockNotActive(\"0x0af10916fbd2923a8c7916e63c58777a18297f0bcd60cdf5a28c3cf7bca21498\") {\"code\":-32603,\"message\":\"PD012216: Transaction reverted LockNotActive(\"0x0af10916fbd2923a8c7916e63c58777a18297f0bcd60cdf5a28",
+       "PD012216: Transaction reverted LockNotActive(\"0x23cd623cd2f42f1ff600c0ec4ac3c3212d50bd832f040cdbfa46f4a12f626474\") {\"code\":-32603,\"message\":\"PD012216: Transaction reverted LockNotActive(\"0x23cd623cd2f42f1ff600c0ec4ac3c3212d50bd832f040cdbfa4",
+       "PD012216: Transaction reverted LockNotActive(\"0xf8fb4b4e9aa759221a2c236ac85d6e8848ae9e0801530290cb5485b0024797e3\") {\"code\":-32603,\"message\":\"PD012216: Transaction reverted LockNotActive(\"0xf8fb4b4e9aa759221a2c236ac85d6e8848ae9e0801530290cb5"
+      ]
+     }
+    },
+    "onThePublicChain": [
+     "6 transactions, 4728 bytes of calls, 4032 bytes of events"
+    ]
+   }
+  },
+  "wholeNode": {
+   "Bank A's balances on its own node": "66 of 66",
+   "Bank A's balances on the other bank's node": "0 of 66",
+   "Bank B's balances on its own node": "60 of 60",
+   "Bank B's balances on the other bank's node": "0 of 60"
+  }
+ }
+}
