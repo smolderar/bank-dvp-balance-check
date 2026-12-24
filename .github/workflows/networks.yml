@@ -33,7 +33,9 @@ jobs:
         run: |
           s=$(openssl rand -hex 32); echo "::add-mask::$s"; echo "COIN_SECRET=$s" >> "$GITHUB_ENV"; export COIN_SECRET=$s
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          rm -rf data/networks; mkdir -p data/networks
+          # An earlier run is kept under its own number.
+          if [ -d data/networks ]; then n=1; while [ -d data/networks-run-$n ]; do n=$((n+1)); done; git mv data/networks data/networks-run-$n; fi
+          mkdir -p data/networks
           node networks/anchor.mjs
           bash networks/save.sh "Other networks: plan, scripts and hidden coins locked"
       - name: Canton, 40 rounds per version of the token standard
