@@ -1,1 +1,1 @@
-cd "$(dirname "$0")/../.." && (cd networks/paladin && npm install --no-audit --no-fund > /dev/null 2>&1); VERBOSE=1 DATA=/tmp/lab timeout 1500 node networks/paladin/run.mjs 1,2
+cd "$(dirname "$0")/../.." && (cd networks/paladin && npm install --no-audit --no-fund > /dev/null 2>&1); kubectl get paladindomains,pods -n paladin; kubectl get paladindomains -n paladin -o yaml | grep -A12 "status:" | cut -c1-300; VERBOSE=1 DATA=/tmp/lab timeout 1500 node networks/paladin/run.mjs 1,2

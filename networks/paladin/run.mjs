@@ -1,4 +1,4 @@
-// Plays the 28 rounds on Paladin with its own atomic swap: bonds are a Noto token, cash is a Zeto token.
+// Plays the 40 rounds on Paladin with its own atomic swap: bonds are a Noto token, cash is a Zeto token.
 //   COIN_SECRET=... node networks/paladin/run.mjs [rounds]
 // Node 1: the issuer of both tokens, who is also the Noto notary. Node 2: Bank A. Node 3: Bank B.
 import fs from "node:fs";
@@ -24,6 +24,17 @@ const URLS = { issuer: "http://127.0.0.1:31548", bankA: "http://127.0.0.1:31648"
 const besu = new ethers.JsonRpcProvider("http://127.0.0.1:31545");
 const c = Object.fromEntries(Object.entries(URLS).map(([k, url]) => [k, new PaladinClient({ url })]));
 const raw = async (node, method, ...params) => { const r = await (await fetch(URLS[node], { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ jsonrpc: "2.0", id: 1, method, params }) })).json(); if (r.error) throw new Error(`${method}: ${r.error.message}`); return r.result; };
+
+process.on("uncaughtException", (e) => { console.error("ERROR", e.message, JSON.stringify(e.response?.data?.error ?? "").slice(0, 600)); process.exit(1); });
+
+// The token domains load a little after the nodes start.
+for (const n of Object.keys(URLS)) for (let i = 0; ; i++) {
+  const d = await raw(n, "domain_listDomains").catch((e) => [e.message]);
+  if (d.includes("noto") && d.includes("zeto")) break;
+  if (i === 0 || i % 12 === 0) step(`${n} has the domains ${JSON.stringify(d)}`);
+  if (i > 100) throw new Error("the token domains did not load");
+  await wait(5000);
+}
 
 const [issuer] = c.issuer.getVerifiers("issuer@node1");
 const [A] = c.bankA.getVerifiers("banka@node2");
