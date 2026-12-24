@@ -1,1 +1,1 @@
-check-networks every-clue-networks check-networks:tamper figure
+check-stress-networks check-stress-networks:tamper
