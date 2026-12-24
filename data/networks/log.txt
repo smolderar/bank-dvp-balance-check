@@ -1,0 +1,133 @@
+canton-v1 round 1 settled in 12.5 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 2 settled in 15.5 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 3 settled in 15.6 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 4 settled in 15.2 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 5 settled in 15.1 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 6 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 7 settled in 15.3 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 8 settled in 15.3 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 9 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 10 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 11 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 12 settled in 15.3 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 13 settled in 14.7 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 14 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 15 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 16 settled in 15.0 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 17 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 18 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 19 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 20 settled in 14.8 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 21 settled in 15.0 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 22 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 23 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 24 settled in 15.3 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 25 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 26 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 27 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 28 settled in 14.7 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 29 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 30 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 31 settled in 15.6 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 32 settled in 14.7 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 33 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 34 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 35 settled in 15.1 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 36 settled in 15.0 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 37 settled in 14.7 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 38 settled in 15.1 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 39 settled in 15.4 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v1 round 40 settled in 14.7 s; transactions given to each node: bankA 5, bankB 5, bankC 0, venue 6, registry 3
+canton-v2 round 1 settled in 11.1 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 2 settled in 14.7 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 3 settled in 14.7 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 4 settled in 13.8 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 5 settled in 14.7 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 6 settled in 14.7 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 7 settled in 14.7 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 8 settled in 14.1 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 9 settled in 14.3 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 10 settled in 14.4 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 11 settled in 14.1 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 12 settled in 14.7 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 13 settled in 14.7 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 14 settled in 14.4 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 15 settled in 14.7 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 16 settled in 14.1 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 17 settled in 14.1 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 18 settled in 14.4 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 19 settled in 14.1 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 20 settled in 14.3 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 21 settled in 14.4 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 22 settled in 14.7 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 23 settled in 14.7 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 24 settled in 14.4 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 25 settled in 14.4 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 26 settled in 14.7 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 27 settled in 14.4 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 28 settled in 14.4 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 29 settled in 14.1 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 30 settled in 14.7 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 31 settled in 14.1 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 32 settled in 14.4 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 33 settled in 13.8 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 34 settled in 14.4 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 35 settled in 14.4 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 36 settled in 14.1 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 37 settled in 14.4 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 38 settled in 14.4 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 39 settled in 14.4 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+canton-v2 round 40 settled in 14.4 s; transactions given to each node: bankA 4, bankB 4, bankC 0, venue 7, registry 5
+paladin tokens: bonds 0x0d40ee9be053d3ec21e9da891e51dabebe23d0c7, cash 0x963630308a13b7883121490b8d752311fad93a8c, swap factory 0xac032ade07ad5a3222d6417a7228774ab66d5d21
+paladin round 1 settled in 25 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 2 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 3 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 4 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 5 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 6 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 7 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 8 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+Failed while waiting for receipt: 19ba0968-76c3-4eec-a0f3-f8f281821ae6
+paladin round 9, try 1 stopped: cash back: undefined
+paladin tokens: bonds 0x615e13c02636004afbccd9931e5808894f1416df, cash 0x9f9aa6cea1afe05316e9131804664904f194c902, swap factory 0xac032ade07ad5a3222d6417a7228774ab66d5d21
+paladin round 9 settled in 13 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 10 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 11 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 12 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 13 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 14 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 15 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 16 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+Failed while waiting for receipt: 324a897c-02ea-4528-a5b1-a7719cd7ccfe
+paladin round 17, try 1 stopped: cash locked: undefined
+paladin tokens: bonds 0x014e61687f744f0b5abb45ba09eb470116cf95d8, cash 0x6255455c468e272606f586cb35b61386bb9029bb, swap factory 0xac032ade07ad5a3222d6417a7228774ab66d5d21
+paladin round 17 settled in 13 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 18 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 19 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 20 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 21 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 22 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 23 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 24 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 25 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+Failed while waiting for receipt: 58e10425-bd50-4794-bf00-e9dfddbdca52
+paladin round 26, try 1 stopped: cash back: undefined
+paladin tokens: bonds 0xe33d29807a02d9ec8d25c3370092e5c1c786e3a2, cash 0x24119ed41c61203702a98abbe90144367e95d4cd, swap factory 0xac032ade07ad5a3222d6417a7228774ab66d5d21
+paladin round 26 settled in 13 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 27 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 28 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 29 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 30 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 31 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 32 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 33 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+Failed while waiting for receipt: 253a95ee-81b0-48fe-a5e5-3830f6214dc8
+paladin round 34, try 1 stopped: cash locked: undefined
+paladin tokens: bonds 0xc8e5ba9a2c75780941f870e8a84063848389fc3d, cash 0x9dc704992a27c2f1836f83690199e84d64e8c274, swap factory 0xac032ade07ad5a3222d6417a7228774ab66d5d21
+paladin round 34 settled in 13 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 35 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 36 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 37 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 38 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 39 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 40 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7

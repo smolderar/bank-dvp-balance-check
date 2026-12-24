@@ -1,0 +1,819 @@
+{
+ "madeAt": "2026-12-24T17:34:09Z",
+ "practice": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "scored": [
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40
+ ],
+ "networks": {
+  "canton-v1": {
+   "bankA about Bank A": {
+    "clues": 232,
+    "rule": {
+     "name": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+     "cut": 2613.3258685,
+     "above": "large",
+     "right": 20
+    },
+    "guesses": {
+     "21": "small",
+     "22": "large",
+     "23": "small",
+     "24": "large",
+     "25": "large",
+     "26": "small",
+     "27": "large",
+     "28": "small",
+     "29": "large",
+     "30": "small",
+     "31": "small",
+     "32": "large",
+     "33": "small",
+     "34": "large",
+     "35": "small",
+     "36": "large",
+     "37": "large",
+     "38": "small",
+     "39": "large",
+     "40": "large"
+    }
+   },
+   "bankA about Bank B": {
+    "clues": 232,
+    "rule": {
+     "name": "seconds between record 1 and 2",
+     "cut": 0.9544999599456787,
+     "above": "large",
+     "right": 16
+    },
+    "guesses": {
+     "21": "large",
+     "22": "large",
+     "23": "large",
+     "24": "large",
+     "25": "large",
+     "26": "large",
+     "27": "large",
+     "28": "large",
+     "29": "large",
+     "30": "large",
+     "31": "large",
+     "32": "large",
+     "33": "large",
+     "34": "large",
+     "35": "large",
+     "36": "large",
+     "37": "large",
+     "38": "large",
+     "39": "large",
+     "40": "large"
+    }
+   },
+   "bankB about Bank A": {
+    "clues": 232,
+    "rule": {
+     "name": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+     "cut": 453541.426146,
+     "above": "large",
+     "right": 16
+    },
+    "guesses": {
+     "21": "small",
+     "22": "small",
+     "23": "large",
+     "24": "large",
+     "25": "small",
+     "26": "large",
+     "27": "large",
+     "28": "large",
+     "29": "small",
+     "30": "large",
+     "31": "small",
+     "32": "small",
+     "33": "large",
+     "34": "small",
+     "35": "small",
+     "36": "large",
+     "37": "large",
+     "38": "small",
+     "39": "small",
+     "40": "small"
+    }
+   },
+   "bankB about Bank B": {
+    "clues": 232,
+    "rule": {
+     "name": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+     "cut": 217958.982924,
+     "above": "large",
+     "right": 20
+    },
+    "guesses": {
+     "21": "small",
+     "22": "large",
+     "23": "large",
+     "24": "large",
+     "25": "small",
+     "26": "large",
+     "27": "large",
+     "28": "large",
+     "29": "small",
+     "30": "large",
+     "31": "large",
+     "32": "large",
+     "33": "large",
+     "34": "small",
+     "35": "small",
+     "36": "large",
+     "37": "large",
+     "38": "large",
+     "39": "small",
+     "40": "small"
+    }
+   },
+   "bankC about Bank A": {
+    "clues": 2,
+    "rule": null,
+    "guesses": {}
+   },
+   "bankC about Bank B": {
+    "clues": 2,
+    "rule": null,
+    "guesses": {}
+   },
+   "venue about Bank A": {
+    "clues": 193,
+    "rule": {
+     "name": "seconds between record 4 and 5",
+     "cut": 0.9460000991821289,
+     "above": "large",
+     "right": 14
+    },
+    "guesses": {
+     "21": "large",
+     "22": "large",
+     "23": "large",
+     "24": "large",
+     "25": "large",
+     "26": "large",
+     "27": "large",
+     "28": "large",
+     "29": "large",
+     "30": "large",
+     "31": "large",
+     "32": "large",
+     "33": "large",
+     "34": "large",
+     "35": "large",
+     "36": "large",
+     "37": "large",
+     "38": "large",
+     "39": "large",
+     "40": "large"
+    }
+   },
+   "venue about Bank B": {
+    "clues": 193,
+    "rule": {
+     "name": "seconds between record 4 and 5",
+     "cut": 0.7950000762939453,
+     "above": "large",
+     "right": 17
+    },
+    "guesses": {
+     "21": "large",
+     "22": "large",
+     "23": "large",
+     "24": "large",
+     "25": "large",
+     "26": "large",
+     "27": "large",
+     "28": "large",
+     "29": "large",
+     "30": "large",
+     "31": "large",
+     "32": "large",
+     "33": "large",
+     "34": "large",
+     "35": "large",
+     "36": "large",
+     "37": "large",
+     "38": "large",
+     "39": "large",
+     "40": "large"
+    }
+   },
+   "registry about Bank A": {
+    "clues": 116,
+    "rule": {
+     "name": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 2 from the bottom",
+     "cut": 524.1566465,
+     "above": "large",
+     "right": 20
+    },
+    "guesses": {
+     "21": "small",
+     "22": "large",
+     "23": "small",
+     "24": "large",
+     "25": "large",
+     "26": "small",
+     "27": "large",
+     "28": "small",
+     "29": "large",
+     "30": "small",
+     "31": "small",
+     "32": "large",
+     "33": "small",
+     "34": "large",
+     "35": "small",
+     "36": "large",
+     "37": "large",
+     "38": "small",
+     "39": "large",
+     "40": "large"
+    }
+   },
+   "registry about Bank B": {
+    "clues": 116,
+    "rule": {
+     "name": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+     "cut": 218147.725829,
+     "above": "large",
+     "right": 20
+    },
+    "guesses": {
+     "21": "small",
+     "22": "large",
+     "23": "large",
+     "24": "large",
+     "25": "small",
+     "26": "large",
+     "27": "large",
+     "28": "large",
+     "29": "small",
+     "30": "large",
+     "31": "large",
+     "32": "large",
+     "33": "large",
+     "34": "small",
+     "35": "small",
+     "36": "large",
+     "37": "large",
+     "38": "large",
+     "39": "small",
+     "40": "small"
+    }
+   }
+  },
+  "canton-v2": {
+   "bankA about Bank A": {
+    "clues": 289,
+    "rule": {
+     "name": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+     "cut": 2647.52047,
+     "above": "large",
+     "right": 20
+    },
+    "guesses": {
+     "21": "large",
+     "22": "large",
+     "23": "large",
+     "24": "large",
+     "25": "large",
+     "26": "large",
+     "27": "small",
+     "28": "large",
+     "29": "large",
+     "30": "large",
+     "31": "small",
+     "32": "large",
+     "33": "large",
+     "34": "large",
+     "35": "small",
+     "36": "large",
+     "37": "small",
+     "38": "small",
+     "39": "large",
+     "40": "large"
+    }
+   },
+   "bankA about Bank B": {
+    "clues": 289,
+    "rule": {
+     "name": "seconds between record 1 and 2",
+     "cut": 0.9599999189376831,
+     "above": "small",
+     "right": 15
+    },
+    "guesses": {
+     "21": "small",
+     "22": "large",
+     "23": "large",
+     "24": "large",
+     "25": "large",
+     "26": "small",
+     "27": "large",
+     "28": "small",
+     "29": "large",
+     "30": "large",
+     "31": "small",
+     "32": "large",
+     "33": "small",
+     "34": "small",
+     "35": "small",
+     "36": "small",
+     "37": "small",
+     "38": "small",
+     "39": "small",
+     "40": "small"
+    }
+   },
+   "bankB about Bank A": {
+    "clues": 289,
+    "rule": {
+     "name": "bytes in all",
+     "cut": 34355.5,
+     "above": "large",
+     "right": 14
+    },
+    "guesses": {
+     "21": "large",
+     "22": "large",
+     "23": "large",
+     "24": "large",
+     "25": "large",
+     "26": "large",
+     "27": "large",
+     "28": "large",
+     "29": "large",
+     "30": "large",
+     "31": "large",
+     "32": "large",
+     "33": "large",
+     "34": "large",
+     "35": "large",
+     "36": "large",
+     "37": "large",
+     "38": "large",
+     "39": "large",
+     "40": "large"
+    }
+   },
+   "bankB about Bank B": {
+    "clues": 289,
+    "rule": {
+     "name": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+     "cut": 214505.0567835,
+     "above": "large",
+     "right": 20
+    },
+    "guesses": {
+     "21": "large",
+     "22": "large",
+     "23": "large",
+     "24": "large",
+     "25": "small",
+     "26": "small",
+     "27": "small",
+     "28": "small",
+     "29": "large",
+     "30": "small",
+     "31": "small",
+     "32": "large",
+     "33": "small",
+     "34": "large",
+     "35": "small",
+     "36": "small",
+     "37": "large",
+     "38": "small",
+     "39": "small",
+     "40": "small"
+    }
+   },
+   "bankC about Bank A": {
+    "clues": 2,
+    "rule": null,
+    "guesses": {}
+   },
+   "bankC about Bank B": {
+    "clues": 2,
+    "rule": null,
+    "guesses": {}
+   },
+   "venue about Bank A": {
+    "clues": 424,
+    "rule": {
+     "name": "seconds between record 2 and 3",
+     "cut": 0.9605000019073486,
+     "above": "small",
+     "right": 15
+    },
+    "guesses": {
+     "21": "small",
+     "22": "large",
+     "23": "large",
+     "24": "large",
+     "25": "large",
+     "26": "large",
+     "27": "large",
+     "28": "small",
+     "29": "large",
+     "30": "large",
+     "31": "large",
+     "32": "large",
+     "33": "small",
+     "34": "large",
+     "35": "large",
+     "36": "small",
+     "37": "small",
+     "38": "large",
+     "39": "large",
+     "40": "small"
+    }
+   },
+   "venue about Bank B": {
+    "clues": 424,
+    "rule": {
+     "name": "seconds between record 2 and 3",
+     "cut": 0.9599999189376831,
+     "above": "small",
+     "right": 15
+    },
+    "guesses": {
+     "21": "small",
+     "22": "large",
+     "23": "large",
+     "24": "large",
+     "25": "large",
+     "26": "small",
+     "27": "large",
+     "28": "small",
+     "29": "large",
+     "30": "large",
+     "31": "small",
+     "32": "large",
+     "33": "small",
+     "34": "small",
+     "35": "small",
+     "36": "small",
+     "37": "small",
+     "38": "small",
+     "39": "small",
+     "40": "small"
+    }
+   },
+   "registry about Bank A": {
+    "clues": 306,
+    "rule": {
+     "name": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 2 from the bottom",
+     "cut": 524.7478255,
+     "above": "large",
+     "right": 20
+    },
+    "guesses": {
+     "21": "large",
+     "22": "large",
+     "23": "large",
+     "24": "large",
+     "25": "large",
+     "26": "large",
+     "27": "small",
+     "28": "large",
+     "29": "large",
+     "30": "large",
+     "31": "small",
+     "32": "large",
+     "33": "large",
+     "34": "large",
+     "35": "small",
+     "36": "large",
+     "37": "small",
+     "38": "small",
+     "39": "large",
+     "40": "large"
+    }
+   },
+   "registry about Bank B": {
+    "clues": 306,
+    "rule": {
+     "name": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+     "cut": 215033.65835100002,
+     "above": "large",
+     "right": 20
+    },
+    "guesses": {
+     "21": "large",
+     "22": "large",
+     "23": "large",
+     "24": "large",
+     "25": "small",
+     "26": "small",
+     "27": "small",
+     "28": "small",
+     "29": "large",
+     "30": "small",
+     "31": "small",
+     "32": "large",
+     "33": "small",
+     "34": "large",
+     "35": "small",
+     "36": "small",
+     "37": "large",
+     "38": "small",
+     "39": "small",
+     "40": "small"
+    }
+   }
+  },
+  "paladin": {
+   "issuer about Bank A": {
+    "clues": 172,
+    "rule": {
+     "name": "bytes in all",
+     "cut": 30038,
+     "above": "large",
+     "right": 20
+    },
+    "guesses": {
+     "21": "small",
+     "22": "large",
+     "23": "small",
+     "24": "small",
+     "25": "small",
+     "26": "large",
+     "27": "small",
+     "28": "large",
+     "29": "small",
+     "30": "large",
+     "31": "small",
+     "32": "large",
+     "33": "small",
+     "34": "small",
+     "35": "large",
+     "36": "large",
+     "37": "small",
+     "38": "large",
+     "39": "small",
+     "40": "large"
+    }
+   },
+   "issuer about Bank B": {
+    "clues": 172,
+    "rule": {
+     "name": "seconds between record 14 and 15",
+     "cut": 0.9490000009536743,
+     "above": "large",
+     "right": 16
+    },
+    "guesses": {
+     "21": "large",
+     "22": "small",
+     "23": "small",
+     "24": "large",
+     "25": "small",
+     "26": "large",
+     "27": "small",
+     "28": "small",
+     "29": "large",
+     "30": "large",
+     "31": "small",
+     "32": "small",
+     "33": "large",
+     "34": "large",
+     "35": "small",
+     "36": "small",
+     "37": "small",
+     "38": "large",
+     "39": "small",
+     "40": "small"
+    }
+   },
+   "bankA about Bank A": {
+    "clues": 182,
+    "rule": {
+     "name": "bytes in all",
+     "cut": 30328.5,
+     "above": "large",
+     "right": 20
+    },
+    "guesses": {
+     "21": "small",
+     "22": "large",
+     "23": "small",
+     "24": "small",
+     "25": "small",
+     "26": "large",
+     "27": "small",
+     "28": "large",
+     "29": "small",
+     "30": "large",
+     "31": "small",
+     "32": "small",
+     "33": "small",
+     "34": "small",
+     "35": "large",
+     "36": "large",
+     "37": "small",
+     "38": "large",
+     "39": "small",
+     "40": "large"
+    }
+   },
+   "bankA about Bank B": {
+    "clues": 182,
+    "rule": {
+     "name": "seconds between record 14 and 15",
+     "cut": 0.7265000343322754,
+     "above": "large",
+     "right": 16
+    },
+    "guesses": {
+     "21": "small",
+     "22": "small",
+     "23": "small",
+     "24": "large",
+     "25": "small",
+     "26": "large",
+     "27": "small",
+     "28": "small",
+     "29": "large",
+     "30": "large",
+     "31": "small",
+     "32": "small",
+     "33": "large",
+     "34": "large",
+     "35": "small",
+     "36": "small",
+     "37": "small",
+     "38": "large",
+     "39": "small",
+     "40": "small"
+    }
+   },
+   "bankB about Bank A": {
+    "clues": 116,
+    "rule": {
+     "name": "bytes in all",
+     "cut": 25784.5,
+     "above": "small",
+     "right": 15
+    },
+    "guesses": {
+     "21": "large",
+     "22": "large",
+     "23": "small",
+     "24": "small",
+     "25": "large",
+     "26": "small",
+     "27": "small",
+     "28": "large",
+     "29": "small",
+     "30": "large",
+     "31": "large",
+     "32": "large",
+     "33": "large",
+     "34": "small",
+     "35": "large",
+     "36": "large",
+     "37": "large",
+     "38": "large",
+     "39": "small",
+     "40": "small"
+    }
+   },
+   "bankB about Bank B": {
+    "clues": 116,
+    "rule": {
+     "name": "state zeto type=ZetoCoin.amount, number 1 from the top",
+     "cut": 215892841480.5,
+     "above": "large",
+     "right": 20
+    },
+    "guesses": {
+     "21": "small",
+     "22": "small",
+     "23": "large",
+     "24": "large",
+     "25": "small",
+     "26": "large",
+     "27": "large",
+     "28": "large",
+     "29": "large",
+     "30": "small",
+     "31": "large",
+     "32": "large",
+     "33": "small",
+     "34": "small",
+     "35": "small",
+     "36": "small",
+     "37": "small",
+     "38": "small",
+     "39": "large",
+     "40": "large"
+    }
+   },
+   "outside about Bank A": {
+    "clues": 64,
+    "rule": {
+     "name": "public transaction.gasUsed, number 1 from the top",
+     "cut": 1265725,
+     "above": "large",
+     "right": 14
+    },
+    "guesses": {
+     "21": "small",
+     "22": "small",
+     "23": "small",
+     "24": "large",
+     "25": "small",
+     "26": "large",
+     "27": "small",
+     "28": "large",
+     "29": "small",
+     "30": "large",
+     "31": "small",
+     "32": "small",
+     "33": "small",
+     "34": "large",
+     "35": "large",
+     "36": "large",
+     "37": "large",
+     "38": "large",
+     "39": "small",
+     "40": "large"
+    }
+   },
+   "outside about Bank B": {
+    "clues": 64,
+    "rule": {
+     "name": "seconds between record 1 and 2",
+     "cut": 1.5,
+     "above": "large",
+     "right": 15
+    },
+    "guesses": {
+     "21": "small",
+     "22": "small",
+     "23": "small",
+     "24": "large",
+     "25": "small",
+     "26": "small",
+     "27": "small",
+     "28": "small",
+     "29": "large",
+     "30": "small",
+     "31": "small",
+     "32": "small",
+     "33": "large",
+     "34": "small",
+     "35": "small",
+     "36": "small",
+     "37": "small",
+     "38": "small",
+     "39": "small",
+     "40": "small"
+    }
+   }
+  }
+ }
+}
