@@ -1,0 +1,28 @@
+canton-v1  bankA about Bank A      20 of 20 right      leftover found in the trade: 40 of 40, in the whole node: 40 of 40
+canton-v1  bankA about Bank B      13 of 20 right      leftover found in the trade: 0 of 40, in the whole node: 0 of 40
+canton-v1  bankB about Bank A       8 of 20 right      leftover found in the trade: 0 of 40, in the whole node: 0 of 40
+canton-v1  bankB about Bank B      20 of 20 right      leftover found in the trade: 40 of 40, in the whole node: 40 of 40
+canton-v1  bankC about Bank A      given nothing       leftover found in the trade: 0 of 40, in the whole node: 0 of 40
+canton-v1  bankC about Bank B      given nothing       leftover found in the trade: 0 of 40, in the whole node: 0 of 40
+canton-v1  venue about Bank A      11 of 20 right      leftover found in the trade: 0 of 40, in the whole node: 0 of 40
+canton-v1  venue about Bank B      13 of 20 right      leftover found in the trade: 0 of 40, in the whole node: 0 of 40
+canton-v1  registry about Bank A   20 of 20 right      leftover found in the trade: 40 of 40, in the whole node: 40 of 40
+canton-v1  registry about Bank B   20 of 20 right      leftover found in the trade: 40 of 40, in the whole node: 40 of 40
+canton-v2  bankA about Bank A      20 of 20 right      leftover found in the trade: 40 of 40, in the whole node: 40 of 40
+canton-v2  bankA about Bank B      14 of 20 right      leftover found in the trade: 0 of 40, in the whole node: 0 of 40
+canton-v2  bankB about Bank A      15 of 20 right      leftover found in the trade: 0 of 40, in the whole node: 0 of 40
+canton-v2  bankB about Bank B      20 of 20 right      leftover found in the trade: 40 of 40, in the whole node: 40 of 40
+canton-v2  bankC about Bank A      given nothing       leftover found in the trade: 0 of 40, in the whole node: 0 of 40
+canton-v2  bankC about Bank B      given nothing       leftover found in the trade: 0 of 40, in the whole node: 0 of 40
+canton-v2  venue about Bank A      11 of 20 right      leftover found in the trade: 0 of 40, in the whole node: 0 of 40
+canton-v2  venue about Bank B      14 of 20 right      leftover found in the trade: 0 of 40, in the whole node: 0 of 40
+canton-v2  registry about Bank A   20 of 20 right      leftover found in the trade: 40 of 40, in the whole node: 40 of 40
+canton-v2  registry about Bank B   20 of 20 right      leftover found in the trade: 40 of 40, in the whole node: 40 of 40
+paladin    issuer about Bank A     20 of 20 right      leftover found in the trade: 40 of 40, in the whole node: 40 of 40
+paladin    issuer about Bank B      8 of 20 right      leftover found in the trade: 0 of 40, in the whole node: 37 of 40
+paladin    bankA about Bank A      19 of 20 right      leftover found in the trade: 40 of 40, in the whole node: 40 of 40
+paladin    bankA about Bank B       9 of 20 right      leftover found in the trade: 0 of 40, in the whole node: 0 of 40
+paladin    bankB about Bank A      13 of 20 right      leftover found in the trade: 0 of 40, in the whole node: 0 of 40
+paladin    bankB about Bank B      20 of 20 right      leftover found in the trade: 40 of 40, in the whole node: 40 of 40
+paladin    outside about Bank A    15 of 20 right      leftover found in the trade: 0 of 40, in the whole node: -
+paladin    outside about Bank B    11 of 20 right      leftover found in the trade: 0 of 40, in the whole node: -
