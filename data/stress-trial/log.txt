@@ -19,3 +19,20 @@ Error: ENOENT: no such file or directory, scandir '/home/runner/work/bank-dvp-ba
 }
 
 Node.js v22.23.5
+node:fs:1590
+  const result = binding.readdir(
+                         ^
+
+Error: ENOENT: no such file or directory, scandir 'data/stress-trial/paladin'
+    at Object.readdirSync (node:fs:1590:26)
+    at file:///home/runner/work/bank-dvp-balance-check/bank-dvp-balance-check/stress-networks/every-amount.mjs:39:22
+    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'data/stress-trial/paladin'
+}
+
+Node.js v22.23.5
