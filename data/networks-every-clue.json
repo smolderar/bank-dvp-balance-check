@@ -1,0 +1,202 @@
+{
+ "runs": [
+  "networks",
+  "networks-run-1",
+  "networks-run-2"
+ ],
+ "reshuffled": 1000,
+ "readers": {
+  "canton-v1: bankA about Bank A": {
+   "rounds": 120,
+   "large": 61,
+   "clues": 9,
+   "best": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+   "right": 120,
+   "reshuffled coins do as well": "0.0%"
+  },
+  "canton-v1: bankA about Bank B": {
+   "rounds": 120,
+   "large": 62,
+   "clues": 9,
+   "best": "seconds between record 3 and 4",
+   "right": 76,
+   "reshuffled coins do as well": "7.2%"
+  },
+  "canton-v1: bankB about Bank A": {
+   "rounds": 120,
+   "large": 61,
+   "clues": 7,
+   "best": "seconds between record 2 and 3",
+   "right": 71,
+   "reshuffled coins do as well": "50.9%"
+  },
+  "canton-v1: bankB about Bank B": {
+   "rounds": 120,
+   "large": 62,
+   "clues": 7,
+   "best": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+   "right": 120,
+   "reshuffled coins do as well": "0.0%"
+  },
+  "canton-v1: venue about Bank A": {
+   "rounds": 120,
+   "large": 61,
+   "clues": 6,
+   "best": "seconds between record 3 and 4",
+   "right": 74,
+   "reshuffled coins do as well": "12.9%"
+  },
+  "canton-v1: venue about Bank B": {
+   "rounds": 120,
+   "large": 62,
+   "clues": 6,
+   "best": "seconds between record 3 and 4",
+   "right": 76,
+   "reshuffled coins do as well": "4.5%"
+  },
+  "canton-v1: registry about Bank A": {
+   "rounds": 120,
+   "large": 61,
+   "clues": 9,
+   "best": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 2 from the bottom",
+   "right": 120,
+   "reshuffled coins do as well": "0.0%"
+  },
+  "canton-v1: registry about Bank B": {
+   "rounds": 120,
+   "large": 62,
+   "clues": 9,
+   "best": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+   "right": 120,
+   "reshuffled coins do as well": "0.0%"
+  },
+  "canton-v2: bankA about Bank A": {
+   "rounds": 120,
+   "large": 69,
+   "clues": 8,
+   "best": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+   "right": 120,
+   "reshuffled coins do as well": "0.0%"
+  },
+  "canton-v2: bankA about Bank B": {
+   "rounds": 120,
+   "large": 53,
+   "clues": 8,
+   "best": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 2 from the bottom",
+   "right": 71,
+   "reshuffled coins do as well": "89.7%"
+  },
+  "canton-v2: bankB about Bank A": {
+   "rounds": 120,
+   "large": 69,
+   "clues": 6,
+   "best": "bytes in all",
+   "right": 78,
+   "reshuffled coins do as well": "7.8%"
+  },
+  "canton-v2: bankB about Bank B": {
+   "rounds": 120,
+   "large": 53,
+   "clues": 6,
+   "best": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+   "right": 120,
+   "reshuffled coins do as well": "0.0%"
+  },
+  "canton-v2: venue about Bank A": {
+   "rounds": 120,
+   "large": 69,
+   "clues": 7,
+   "best": "bytes in all",
+   "right": 77,
+   "reshuffled coins do as well": "12.4%"
+  },
+  "canton-v2: venue about Bank B": {
+   "rounds": 120,
+   "large": 53,
+   "clues": 7,
+   "best": "seconds between record 5 and 6",
+   "right": 73,
+   "reshuffled coins do as well": "54.2%"
+  },
+  "canton-v2: registry about Bank A": {
+   "rounds": 120,
+   "large": 69,
+   "clues": 11,
+   "best": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 2 from the bottom",
+   "right": 120,
+   "reshuffled coins do as well": "0.0%"
+  },
+  "canton-v2: registry about Bank B": {
+   "rounds": 120,
+   "large": 53,
+   "clues": 11,
+   "best": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+   "right": 120,
+   "reshuffled coins do as well": "0.0%"
+  },
+  "paladin: issuer about Bank A": {
+   "rounds": 120,
+   "large": 60,
+   "clues": 25,
+   "best": "state noto type=NotoCoin.amount, number 1 from the top",
+   "right": 120,
+   "reshuffled coins do as well": "0.0%"
+  },
+  "paladin: issuer about Bank B": {
+   "rounds": 120,
+   "large": 55,
+   "clues": 25,
+   "best": "state noto type=NotoCoin.amount, number 1 from the top",
+   "right": 70,
+   "reshuffled coins do as well": "99.3%"
+  },
+  "paladin: bankA about Bank A": {
+   "rounds": 120,
+   "large": 60,
+   "clues": 27,
+   "best": "state noto type=NotoCoin.amount, number 1 from the top",
+   "right": 120,
+   "reshuffled coins do as well": "0.0%"
+  },
+  "paladin: bankA about Bank B": {
+   "rounds": 120,
+   "large": 55,
+   "clues": 27,
+   "best": "seconds between record 14 and 15",
+   "right": 72,
+   "reshuffled coins do as well": "87.6%"
+  },
+  "paladin: bankB about Bank A": {
+   "rounds": 120,
+   "large": 60,
+   "clues": 25,
+   "best": "seconds between record 8 and 9",
+   "right": 75,
+   "reshuffled coins do as well": "23.6%"
+  },
+  "paladin: bankB about Bank B": {
+   "rounds": 120,
+   "large": 55,
+   "clues": 25,
+   "best": "state zeto type=ZetoCoin.amount, number 1 from the top",
+   "right": 120,
+   "reshuffled coins do as well": "0.0%"
+  },
+  "paladin: outside about Bank A": {
+   "rounds": 120,
+   "large": 60,
+   "clues": 16,
+   "best": "public transaction.gasUsed, number 1 from the top",
+   "right": 73,
+   "reshuffled coins do as well": "14.7%"
+  },
+  "paladin: outside about Bank B": {
+   "rounds": 120,
+   "large": 55,
+   "clues": 16,
+   "best": "public transaction.gasUsed, number 1 from the top",
+   "right": 69,
+   "reshuffled coins do as well": "94.9%"
+  }
+ }
+}
