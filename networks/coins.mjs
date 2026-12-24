@@ -12,6 +12,6 @@ export function target(net, round, bank) { // in cents, so the arithmetic stays 
   return low * 100 + (draw(net, round, bank).readUInt32BE(4) % ((high - low) * 100)) + 1;
 }
 export const dec = (cents) => `${Math.floor(cents / 100)}.${String(cents % 100).padStart(2, "0")}`;
-export const PRACTICE = Array.from({ length: 8 }, (_, i) => i + 1);
-export const SCORED = Array.from({ length: 20 }, (_, i) => i + 9);
+export const PRACTICE = Array.from({ length: 20 }, (_, i) => i + 1); // more practice than on Rayls, so the reader gets a better chance
+export const SCORED = Array.from({ length: 20 }, (_, i) => i + 21);
 export const BONDS = 1000, CASH = 100000; // every trade: 10 bonds for 1,000 in cash
