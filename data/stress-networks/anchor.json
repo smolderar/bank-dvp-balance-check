@@ -1,0 +1,17 @@
+{
+  "manifest": [
+    "ae1aef82257d74add2a323d11eeb7efb9723dd4bd619fe9ddac30a1dd688966f  PLAN-ADDENDUM-7.md",
+    "5b0d83c9053dbd6e4ae242b936d9caf12fc0ee135bf3cdf7ff0ce85854586c02  stress-networks/anchor.mjs",
+    "54af4c8f06403e332508c549845d2c2e5be4f3b90badf310342a19a1a58728ef  stress-networks/canton.mjs",
+    "c4228d466f87230a875df0ef285860eadcd04457d3eff774411259af40a6c2fb  stress-networks/common.mjs",
+    "ac9d166c33e74968f09cf7166f9dd452a4f0f50002aa4d4d837e26c3db60b5fc  stress-networks/every-amount.mjs",
+    "1e852f1704a3eded327e5a9d920ed6cb8a7693d928fe21af61ff740652757351  stress-networks/job.sh",
+    "bdeedb67e7fd51347a14d2a6e0d934f114489c0cd47513e748f7461fc4e47110  stress-networks/paladin.mjs",
+    "084c6f93fcb2d3053d6f85d8958baed6815311c3b4ed1bcdac57434195ed1857  stress-networks/results.mjs",
+    "2184dea0c8f892982739bf8fd5b13af2d8453b9d9d415c0623743fb090e9148a  networks/canton/api.mjs"
+  ],
+  "manifestSha256": "3c622ee685f46d026aa3e054272b93d0c048167b868544c55c58d6cf50205e07",
+  "tx": "0xb7553fe2e2fce91b04a1a1e9929d2edff122cc15e0838501b0a39aeb82d12057",
+  "block": 30112287,
+  "at": "2026-12-24T21:18:21Z"
+}
