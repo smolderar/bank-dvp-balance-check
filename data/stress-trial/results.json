@@ -1,0 +1,85 @@
+{
+ "paladin": {
+  "situations": {
+   "Bank B is short of cash": {
+    "times": 1,
+    "balancesAsExpected": 1,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {
+     "Bank B tries to set aside 1,000 in cash": {
+      "refused": 1,
+      "answers": [
+       "PD012616: Domain reverted transaction on assemble: PD210033: Insufficient funds (available=465985934) \"\""
+      ]
+     },
+     "records Bank A's node got from that try": [
+      0
+     ],
+     "public transactions from that try": [
+      0
+     ]
+    },
+    "onThePublicChain": [
+     "5 transactions, 3636 bytes of calls, 3936 bytes of events"
+    ]
+   },
+   "every amount": {
+    "times": 1,
+    "balancesAsExpected": 1,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 1,
+    "tries": {},
+    "onThePublicChain": [
+     "7 transactions, 5532 bytes of calls, 5088 bytes of events"
+    ]
+   },
+   "normal": {
+    "times": 1,
+    "balancesAsExpected": 1,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 1,
+    "tries": {
+     "the swap is run before Bank B has handed over its cash": {
+      "refused": 1,
+      "answers": [
+       "PD012221: No error ABI available to decode 0x9fec262f26f86897eef9c27454cbf0d8b2bf2bc9f9b6e3601243640b97182cd9a67d861c0000000000000000000000007a034492dfe28fd63dfbd792abd1b90d9173e718000000000000000000000000e68d66cf3533b66bbe5bdf05534652803da"
+      ]
+     },
+     "the same swap is run a second time": {
+      "refused": 1,
+      "answers": [
+       "PD012216: Transaction reverted AtomNotPending() {\"code\":-32603,\"message\":\"PD012216: Transaction reverted AtomNotPending()\"}"
+      ]
+     }
+    },
+    "onThePublicChain": [
+     "7 transactions, 5532 bytes of calls, 5088 bytes of events"
+    ]
+   },
+   "price changes": {
+    "times": 1,
+    "balancesAsExpected": 1,
+    "otherBankSawABalance": 0,
+    "sameRecordsForBankBAsInANormalTrade": 0,
+    "tries": {
+     "the old sale is run after the new trade": {
+      "refused": 1,
+      "answers": [
+       "PD012216: Transaction reverted LockNotActive(\"0x74d07d35b6eb606ba7ffcc5c6544bd932f1679c55c940f3a0195f30ae5a58e6d\") {\"code\":-32603,\"message\":\"PD012216: Transaction reverted LockNotActive(\"0x74d07d35b6eb606ba7ffcc5c6544bd932f1679c55c940f3a019"
+      ]
+     }
+    },
+    "onThePublicChain": [
+     "13 transactions, 10292 bytes of calls, 9152 bytes of events"
+    ]
+   }
+  },
+  "wholeNode": {
+   "Bank A's balances on its own node": "6 of 6",
+   "Bank A's balances on the other bank's node": "0 of 6",
+   "Bank B's balances on its own node": "6 of 6",
+   "Bank B's balances on the other bank's node": "0 of 6"
+  }
+ }
+}

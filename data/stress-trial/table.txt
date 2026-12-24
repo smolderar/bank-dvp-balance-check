@@ -1,0 +1,5 @@
+paladin   | Bank B is short of cash        | 1 times, balances as expected 1, other bank saw a balance 0 | Bank B tries to set aside 1,000 in cash: refused 1 | records Bank A's node got from that try: 0 | public transactions from that try: 0
+paladin   | every amount                   | 1 times, balances as expected 1, other bank saw a balance 0
+paladin   | normal                         | 1 times, balances as expected 1, other bank saw a balance 0 | the swap is run before Bank B has handed over its cash: refused 1 | the same swap is run a second time: refused 1
+paladin   | price changes                  | 1 times, balances as expected 1, other bank saw a balance 0 | the old sale is run after the new trade: refused 1
+paladin   | whole node: {"Bank A's balances on its own node":"6 of 6","Bank A's balances on the other bank's node":"0 of 6","Bank B's balances on its own node":"6 of 6","Bank B's balances on the other bank's node":"0 of 6"}
