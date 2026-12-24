@@ -1,0 +1,104 @@
+[
+ {
+  "file": "every-amount-1.json.gz",
+  "what": "the bonds Bank A kept",
+  "reader": "bankB",
+  "onThePublicChain": true,
+  "secretNumbersTried": 7,
+  "tries": 4200007,
+  "matches": 0,
+  "control: the same search with the holder's own secret number finds": [
+   4278320000
+  ],
+  "what the holder kept": 4278320000,
+  "control: the reader finds what it was paid": [
+   10000000
+  ],
+  "what the reader was paid": 10000000
+ },
+ {
+  "file": "every-amount-1.json.gz",
+  "what": "the cash Bank B kept",
+  "reader": "bankA",
+  "onThePublicChain": true,
+  "secretNumbersTried": 3,
+  "tries": 1800003,
+  "matches": 0,
+  "control: the same search with the holder's own secret number finds": [
+   2170500000
+  ],
+  "what the holder kept": 2170500000,
+  "control: the reader finds what it was paid": [
+   1000000000
+  ],
+  "what the reader was paid": 1000000000
+ },
+ {
+  "file": "every-amount-2.json.gz",
+  "what": "the bonds Bank A kept",
+  "reader": "bankB",
+  "onThePublicChain": true,
+  "secretNumbersTried": 7,
+  "tries": 4200007,
+  "matches": 0,
+  "control: the same search with the holder's own secret number finds": [
+   3907980000
+  ],
+  "what the holder kept": 3907980000,
+  "control: the reader finds what it was paid": [
+   10000000
+  ],
+  "what the reader was paid": 10000000
+ },
+ {
+  "file": "every-amount-2.json.gz",
+  "what": "the cash Bank B kept",
+  "reader": "bankA",
+  "onThePublicChain": true,
+  "secretNumbersTried": 3,
+  "tries": 1800003,
+  "matches": 0,
+  "control: the same search with the holder's own secret number finds": [
+   3251010000
+  ],
+  "what the holder kept": 3251010000,
+  "control: the reader finds what it was paid": [
+   1000000000
+  ],
+  "what the reader was paid": 1000000000
+ },
+ {
+  "file": "every-amount-3.json.gz",
+  "what": "the bonds Bank A kept",
+  "reader": "bankB",
+  "onThePublicChain": true,
+  "secretNumbersTried": 7,
+  "tries": 4200007,
+  "matches": 0,
+  "control: the same search with the holder's own secret number finds": [
+   3330980000
+  ],
+  "what the holder kept": 3330980000,
+  "control: the reader finds what it was paid": [
+   10000000
+  ],
+  "what the reader was paid": 10000000
+ },
+ {
+  "file": "every-amount-3.json.gz",
+  "what": "the cash Bank B kept",
+  "reader": "bankA",
+  "onThePublicChain": true,
+  "secretNumbersTried": 3,
+  "tries": 1800003,
+  "matches": 0,
+  "control: the same search with the holder's own secret number finds": [
+   2667910000
+  ],
+  "what the holder kept": 2667910000,
+  "control: the reader finds what it was paid": [
+   1000000000
+  ],
+  "what the reader was paid": 1000000000
+ }
+]
