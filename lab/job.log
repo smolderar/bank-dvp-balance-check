@@ -2,3 +2,180 @@
 paladin round 1 settled in 13 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
 paladin round 2 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
 paladin round 3 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 4 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+besu-node1-0: besu 
+paladin-node1-0: postgres paladin 
+paladin-node2-0: postgres paladin 
+paladin-node3-0: postgres paladin 
+paladin-operator-78f5c56468-7xl6r: paladin-operator 
+node1 pod/paladin-node1-0: 1416076 bytes
+pg_dump: warning: there are circular foreign-key constraints on this table:
+pg_dump: detail: reg_entries
+pg_dump: hint: You might not be able to restore the dump without using --disable-triggers or temporarily dropping the constraints.
+pg_dump: hint: Consider using a full dump instead of a --data-on2982
+COPY public.abis (hash, abi, created) FROM stdin;
+COPY public.abi_entries (selector, type, full_hash, abi_hash, definition) FROM stdin;
+COPY public.transactions (id, idempotency_key, created, type, submit_mode, abi_ref, function, domain, "from", "to", data
+COPY public.chained_dispatches (chained_transaction, transaction, sender, domain, contract_address, id) FROM stdin;
+COPY public.dispatches (transaction_id, id, public_transaction_id) FROM stdin;
+COPY public.event_streams (id, created, updated, type, name, config, sources, format, started) FROM stdin;
+COPY public.event_stream_checkpoints (stream, block_number) FROM stdin;
+COPY public.indexed_blocks (hash, number, "timestamp") FROM stdin;
+COPY public.indexed_transactions (hash, block_number, transaction_index, "from", "to", nonce, contract_address, result) 
+COPY public.indexed_events (transaction_hash, block_number, transaction_index, log_index, signature) FROM stdin;
+COPY public.key_paths (parent, index, path) FROM stdin;
+COPY public.key_mappings (identifier, wallet, key_handle) FROM stdin;
+COPY public.key_verifiers (identifier, algorithm, type, verifier) FROM stdin;
+COPY public.message_listeners (name, created, started, filters, options) FROM stdin;
+COPY public.message_listener_checkpoints (listener, sequence, "time") FROM stdin;
+COPY public.pending_private_state_data (contract, state_id, block_number) FROM stdin;
+COPY public.privacy_groups (domain, id, name, created, genesis_tx, genesis_schema, genesis_salt, properties, configurati
+COPY public.pgroup_msgs (local_seq, domain, "group", node, sent, received, id, cid, topic, data) FROM stdin;
+COPY public.prepared_txns (id, created, domain, "to", transaction, metadata) FROM stdin;
+COPY public.schemas (id, created, domain_name, type, signature, definition, labels) FROM stdin;
+COPY public.states (id, created, domain_name, schema, contract_address, data, spent, confirmed) FROM stdin;
+COPY public.prepared_txn_states (transaction, domain_name, state, state_idx, type) FROM stdin;
+COPY public.privacy_group_members ("group", domain, idx, identity) FROM stdin;
+COPY public.private_smart_contracts (deploy_tx, domain_address, address, config_bytes, created, indexed_config_bytes, co
+COPY public.public_txns ("from", nonce, created, "to", gas, fixed_gas_pricing, value, data, suspended, pub_txn_id, dispa
+COPY public.public_completions (created, tx_hash, success, revert_data, pub_txn_id) FROM stdin;
+COPY public.public_submissions (tx_hash, created, gas_pricing, pub_txn_id) FROM stdin;
+COPY public.public_txn_bindings (transaction, tx_type, pub_txn_id, sender, contract_address) FROM stdin;
+COPY public.receipt_listeners (name, created, started, filters, options) FROM stdin;
+COPY public.receipt_listener_checkpoints (listener, sequence, "time") FROM stdin;
+COPY public.receipt_listener_gap (listener, source, transaction, sequence, domain_name, state) FROM stdin;
+COPY public.receipt_listener_incomplete (listener, sequence, domain_name, state) FROM stdin;
+COPY public.reg_entries (registry, id, parent_id, name, created, updated, active, tx_hash, block_number, tx_index, log_i
+COPY public.reg_props (registry, entry_id, name, value, created, updated, active, tx_hash, block_number, tx_index, log_i
+COPY public.reliable_msgs (sequence, id, created, node, msg_type, metadata) FROM stdin;
+COPY public.reliable_msg_acks (id, "time", error) FROM stdin;
+COPY public.schema_migrations (version, dirty) FROM stdin;
+COPY public.sequencer_activities (id, subject_id, "timestamp", transaction_id, activity_type, submitting_node) FROM stdi
+COPY public.state_confirm_records (domain_name, state, transaction, idx) FROM stdin;
+COPY public.state_info_records (domain_name, state, transaction, idx) FROM stdin;
+COPY public.state_int64_labels (domain_name, state, label, value) FROM stdin;
+COPY public.state_labels (domain_name, state, label, value) FROM stdin;
+COPY public.state_nullifiers (domain_name, id, state) FROM stdin;
+COPY public.state_read_records (domain_name, state, transaction, idx) FROM stdin;
+COPY public.state_spend_records (domain_name, state, transaction, idx) FROM stdin;
+COPY public.transaction_chained_deps (transaction, depends_on) FROM stdin;
+COPY public.transaction_deps (transaction, depends_on) FROM stdin;
+COPY public.transaction_history (id, tx_id, idempotency_key, created, type, abi_ref, function, domain, "from", "to", dat
+COPY public.transaction_receipts (sequence, transaction, domain, indexed, success, failure_message, revert_data, tx_hash
+COPY public.transaction_receipts_old (transaction, domain, indexed, success, failure_message, revert_data, tx_hash, tx_i
+node2 pod/paladin-node2-0: 392831 bytes
+pg_dump: warning: there are circular foreign-key constraints on this table:
+pg_dump: detail: reg_entries
+pg_dump: hint: You might not be able to restore the dump without using --disable-triggers or temporarily dropping the constraints.
+pg_dump: hint: Consider using a full dump instead of a --data-on1570
+COPY public.abis (hash, abi, created) FROM stdin;
+COPY public.abi_entries (selector, type, full_hash, abi_hash, definition) FROM stdin;
+COPY public.transactions (id, idempotency_key, created, type, submit_mode, abi_ref, function, domain, "from", "to", data
+COPY public.chained_dispatches (chained_transaction, transaction, sender, domain, contract_address, id) FROM stdin;
+COPY public.dispatches (transaction_id, id, public_transaction_id) FROM stdin;
+COPY public.event_streams (id, created, updated, type, name, config, sources, format, started) FROM stdin;
+COPY public.event_stream_checkpoints (stream, block_number) FROM stdin;
+COPY public.indexed_blocks (hash, number, "timestamp") FROM stdin;
+COPY public.indexed_transactions (hash, block_number, transaction_index, "from", "to", nonce, contract_address, result) 
+COPY public.indexed_events (transaction_hash, block_number, transaction_index, log_index, signature) FROM stdin;
+COPY public.key_paths (parent, index, path) FROM stdin;
+COPY public.key_mappings (identifier, wallet, key_handle) FROM stdin;
+COPY public.key_verifiers (identifier, algorithm, type, verifier) FROM stdin;
+COPY public.message_listeners (name, created, started, filters, options) FROM stdin;
+COPY public.message_listener_checkpoints (listener, sequence, "time") FROM stdin;
+COPY public.pending_private_state_data (contract, state_id, block_number) FROM stdin;
+COPY public.privacy_groups (domain, id, name, created, genesis_tx, genesis_schema, genesis_salt, properties, configurati
+COPY public.pgroup_msgs (local_seq, domain, "group", node, sent, received, id, cid, topic, data) FROM stdin;
+COPY public.prepared_txns (id, created, domain, "to", transaction, metadata) FROM stdin;
+COPY public.schemas (id, created, domain_name, type, signature, definition, labels) FROM stdin;
+COPY public.states (id, created, domain_name, schema, contract_address, data, spent, confirmed) FROM stdin;
+COPY public.prepared_txn_states (transaction, domain_name, state, state_idx, type) FROM stdin;
+COPY public.privacy_group_members ("group", domain, idx, identity) FROM stdin;
+COPY public.private_smart_contracts (deploy_tx, domain_address, address, config_bytes, created, indexed_config_bytes, co
+COPY public.public_txns ("from", nonce, created, "to", gas, fixed_gas_pricing, value, data, suspended, pub_txn_id, dispa
+COPY public.public_completions (created, tx_hash, success, revert_data, pub_txn_id) FROM stdin;
+COPY public.public_submissions (tx_hash, created, gas_pricing, pub_txn_id) FROM stdin;
+COPY public.public_txn_bindings (transaction, tx_type, pub_txn_id, sender, contract_address) FROM stdin;
+COPY public.receipt_listeners (name, created, started, filters, options) FROM stdin;
+COPY public.receipt_listener_checkpoints (listener, sequence, "time") FROM stdin;
+COPY public.receipt_listener_gap (listener, source, transaction, sequence, domain_name, state) FROM stdin;
+COPY public.receipt_listener_incomplete (listener, sequence, domain_name, state) FROM stdin;
+COPY public.reg_entries (registry, id, parent_id, name, created, updated, active, tx_hash, block_number, tx_index, log_i
+COPY public.reg_props (registry, entry_id, name, value, created, updated, active, tx_hash, block_number, tx_index, log_i
+COPY public.reliable_msgs (sequence, id, created, node, msg_type, metadata) FROM stdin;
+COPY public.reliable_msg_acks (id, "time", error) FROM stdin;
+COPY public.schema_migrations (version, dirty) FROM stdin;
+COPY public.sequencer_activities (id, subject_id, "timestamp", transaction_id, activity_type, submitting_node) FROM stdi
+COPY public.state_confirm_records (domain_name, state, transaction, idx) FROM stdin;
+COPY public.state_info_records (domain_name, state, transaction, idx) FROM stdin;
+COPY public.state_int64_labels (domain_name, state, label, value) FROM stdin;
+COPY public.state_labels (domain_name, state, label, value) FROM stdin;
+COPY public.state_nullifiers (domain_name, id, state) FROM stdin;
+COPY public.state_read_records (domain_name, state, transaction, idx) FROM stdin;
+COPY public.state_spend_records (domain_name, state, transaction, idx) FROM stdin;
+COPY public.transaction_chained_deps (transaction, depends_on) FROM stdin;
+COPY public.transaction_deps (transaction, depends_on) FROM stdin;
+COPY public.transaction_history (id, tx_id, idempotency_key, created, type, abi_ref, function, domain, "from", "to", dat
+COPY public.transaction_receipts (sequence, transaction, domain, indexed, success, failure_message, revert_data, tx_hash
+COPY public.transaction_receipts_old (transaction, domain, indexed, success, failure_message, revert_data, tx_hash, tx_i
+node3 pod/paladin-node3-0: 385598 bytes
+pg_dump: warning: there are circular foreign-key constraints on this table:
+pg_dump: detail: reg_entries
+pg_dump: hint: You might not be able to restore the dump without using --disable-triggers or temporarily dropping the constraints.
+pg_dump: hint: Consider using a full dump instead of a --data-on1612
+COPY public.abis (hash, abi, created) FROM stdin;
+COPY public.abi_entries (selector, type, full_hash, abi_hash, definition) FROM stdin;
+COPY public.transactions (id, idempotency_key, created, type, submit_mode, abi_ref, function, domain, "from", "to", data
+COPY public.chained_dispatches (chained_transaction, transaction, sender, domain, contract_address, id) FROM stdin;
+COPY public.dispatches (transaction_id, id, public_transaction_id) FROM stdin;
+COPY public.event_streams (id, created, updated, type, name, config, sources, format, started) FROM stdin;
+COPY public.event_stream_checkpoints (stream, block_number) FROM stdin;
+COPY public.indexed_blocks (hash, number, "timestamp") FROM stdin;
+COPY public.indexed_transactions (hash, block_number, transaction_index, "from", "to", nonce, contract_address, result) 
+COPY public.indexed_events (transaction_hash, block_number, transaction_index, log_index, signature) FROM stdin;
+COPY public.key_paths (parent, index, path) FROM stdin;
+COPY public.key_mappings (identifier, wallet, key_handle) FROM stdin;
+COPY public.key_verifiers (identifier, algorithm, type, verifier) FROM stdin;
+COPY public.message_listeners (name, created, started, filters, options) FROM stdin;
+COPY public.message_listener_checkpoints (listener, sequence, "time") FROM stdin;
+COPY public.pending_private_state_data (contract, state_id, block_number) FROM stdin;
+COPY public.privacy_groups (domain, id, name, created, genesis_tx, genesis_schema, genesis_salt, properties, configurati
+COPY public.pgroup_msgs (local_seq, domain, "group", node, sent, received, id, cid, topic, data) FROM stdin;
+COPY public.prepared_txns (id, created, domain, "to", transaction, metadata) FROM stdin;
+COPY public.schemas (id, created, domain_name, type, signature, definition, labels) FROM stdin;
+COPY public.states (id, created, domain_name, schema, contract_address, data, spent, confirmed) FROM stdin;
+COPY public.prepared_txn_states (transaction, domain_name, state, state_idx, type) FROM stdin;
+COPY public.privacy_group_members ("group", domain, idx, identity) FROM stdin;
+COPY public.private_smart_contracts (deploy_tx, domain_address, address, config_bytes, created, indexed_config_bytes, co
+COPY public.public_txns ("from", nonce, created, "to", gas, fixed_gas_pricing, value, data, suspended, pub_txn_id, dispa
+COPY public.public_completions (created, tx_hash, success, revert_data, pub_txn_id) FROM stdin;
+COPY public.public_submissions (tx_hash, created, gas_pricing, pub_txn_id) FROM stdin;
+COPY public.public_txn_bindings (transaction, tx_type, pub_txn_id, sender, contract_address) FROM stdin;
+COPY public.receipt_listeners (name, created, started, filters, options) FROM stdin;
+COPY public.receipt_listener_checkpoints (listener, sequence, "time") FROM stdin;
+COPY public.receipt_listener_gap (listener, source, transaction, sequence, domain_name, state) FROM stdin;
+COPY public.receipt_listener_incomplete (listener, sequence, domain_name, state) FROM stdin;
+COPY public.reg_entries (registry, id, parent_id, name, created, updated, active, tx_hash, block_number, tx_index, log_i
+COPY public.reg_props (registry, entry_id, name, value, created, updated, active, tx_hash, block_number, tx_index, log_i
+COPY public.reliable_msgs (sequence, id, created, node, msg_type, metadata) FROM stdin;
+COPY public.reliable_msg_acks (id, "time", error) FROM stdin;
+COPY public.schema_migrations (version, dirty) FROM stdin;
+COPY public.sequencer_activities (id, subject_id, "timestamp", transaction_id, activity_type, submitting_node) FROM stdi
+COPY public.state_confirm_records (domain_name, state, transaction, idx) FROM stdin;
+COPY public.state_info_records (domain_name, state, transaction, idx) FROM stdin;
+COPY public.state_int64_labels (domain_name, state, label, value) FROM stdin;
+COPY public.state_labels (domain_name, state, label, value) FROM stdin;
+COPY public.state_nullifiers (domain_name, id, state) FROM stdin;
+COPY public.state_read_records (domain_name, state, transaction, idx) FROM stdin;
+COPY public.state_spend_records (domain_name, state, transaction, idx) FROM stdin;
+COPY public.transaction_chained_deps (transaction, depends_on) FROM stdin;
+COPY public.transaction_deps (transaction, depends_on) FROM stdin;
+COPY public.transaction_history (id, tx_id, idempotency_key, created, type, abi_ref, function, domain, "from", "to", dat
+COPY public.transaction_receipts (sequence, transaction, domain, indexed, success, failure_message, revert_data, tx_hash
+COPY public.transaction_receipts_old (transaction, domain, indexed, success, failure_message, revert_data, tx_hash, tx_i
+total 92
+drwxr-xr-x 3 runner runner  4096 Dec 24 15:57 .
+drwxr-xr-x 3 runner runner  4096 Dec 24 15:57 ..
+-rw-r--r-- 1 runner runner 80274 Dec 24 15:57 node3.sql.gz
+drwxr-xr-x 2 runner runner  4096 Dec 24 15:57 paladin
+exit 0
