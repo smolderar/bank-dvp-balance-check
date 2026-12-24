@@ -1,544 +1,73 @@
-JSON-RPC error from ptx_sendTransaction (200 OK) PD011600: Domain "zeto" not found: PD011600: Domain "zeto" not found
-/home/runner/work/bank-dvp-balance-check/bank-dvp-balance-check/networks/paladin/node_modules/@lfdecentralizedtrust/paladin-sdk/build/paladin.js:557
-            const rpcErr = new axios_1.AxiosError(data.error.message || JSON.stringify(data.error), String(data.error.code), res.config, undefined, res);
-                           ^
+NAME                                  STATUS      DOMAIN_REGISTRY                              DEPLOYMENT            LIBRARY
+paladindomain.core.paladin.io/noto    Available   0xcba74c4f70896d93331e95e1239747cf1228af4d   noto-factory-proxy    /app/domains/libnoto.so
+paladindomain.core.paladin.io/pente   Available   0x6167bd9e5da41016a3d213e6718a7ca05a17bcbf   pente-factory-proxy   /app/domains/pente.jar
+paladindomain.core.paladin.io/zeto    Available   0x21f850a2191f777206ffc0e2a378e92114b770c2   zeto-factory-proxy    /app/domains/libzeto.so
 
-AxiosError: PD011600: Domain "zeto" not found: PD011600: Domain "zeto" not found
-    at PaladinClient.post (/home/runner/work/bank-dvp-balance-check/bank-dvp-balance-check/networks/paladin/node_modules/@lfdecentralizedtrust/paladin-sdk/build/paladin.js:557:28)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async Object.sendTransaction (/home/runner/work/bank-dvp-balance-check/bank-dvp-balance-check/networks/paladin/node_modules/@lfdecentralizedtrust/paladin-sdk/build/paladin.js:59:29)
-    at async ZetoFuture.waitForReceipt (/home/runner/work/bank-dvp-balance-check/bank-dvp-balance-check/networks/paladin/node_modules/@lfdecentralizedtrust/paladin-sdk/build/transaction.js:14:44)
-    at async ZetoFuture.waitForDeploy (/home/runner/work/bank-dvp-balance-check/bank-dvp-balance-check/networks/paladin/node_modules/@lfdecentralizedtrust/paladin-sdk/build/domains/zeto.js:46:25)
-    at async file:///home/runner/work/bank-dvp-balance-check/bank-dvp-balance-check/networks/paladin/run.mjs:35:14 {
-  isAxiosError: true,
-  code: '-32603',
-  config: [Object: null prototype] {
-    transitional: {
-      silentJSONParsing: true,
-      forcedJSONParsing: true,
-      clarifyTimeoutError: false,
-      legacyInterceptorReqResOrdering: true,
-      advertiseZstdAcceptEncoding: false,
-      validateStatusUndefinedResolves: true,
-      encodeBasicAuthUsername: false
-    },
-    adapter: [ 'xhr', 'http', 'fetch' ],
-    transformRequest: [ [Function: transformRequest] ],
-    transformResponse: [ [Function: transformResponse] ],
-    timeout: 0,
-    xsrfCookieName: 'XSRF-TOKEN',
-    xsrfHeaderName: 'X-XSRF-TOKEN',
-    maxContentLength: -1,
-    maxBodyLength: -1,
-    env: {
-      FormData: [Function: FormData] {
-        LINE_BREAK: '\r\n',
-        DEFAULT_CONTENT_TYPE: 'application/octet-stream'
-      },
-      Blob: [class Blob]
-    },
-    validateStatus: [Function: validateStatus],
-    headers: Object [AxiosHeaders] {
-      Accept: 'application/json',
-      'Content-Type': 'application/json',
-      'User-Agent': 'axios/1.23.0',
-      'Content-Length': '261',
-      'Accept-Encoding': 'gzip, compress, deflate, br'
-    },
-    baseURL: 'http://127.0.0.1:31548',
-    method: 'post',
-    url: '/',
-    data: '{"jsonrpc":"2.0","id":1798127613630,"method":"ptx_sendTransaction","params":[{"type":"private","domain":"zeto","abi":[{"type":"constructor","inputs":[{"name":"tokenName","type":"string"}]}],"function":"","from":"issuer@node1","data":{"tokenName":"Zeto_Anon"}}]}',
-    allowAbsoluteUrls: true
-  },
-  response: {
-    status: 200,
-    statusText: 'OK',
-    headers: Object [AxiosHeaders] {
-      'content-type': 'application/json; charset=utf-8',
-      date: 'Thu, 24 Dec 2026 15:53:33 GMT',
-      'content-length': '146'
-    },
-    config: [Object: null prototype] {
-      transitional: {
-        silentJSONParsing: true,
-        forcedJSONParsing: true,
-        clarifyTimeoutError: false,
-        legacyInterceptorReqResOrdering: true,
-        advertiseZstdAcceptEncoding: false,
-        validateStatusUndefinedResolves: true,
-        encodeBasicAuthUsername: false
-      },
-      adapter: [ 'xhr', 'http', 'fetch' ],
-      transformRequest: [ [Function: transformRequest] ],
-      transformResponse: [ [Function: transformResponse] ],
-      timeout: 0,
-      xsrfCookieName: 'XSRF-TOKEN',
-      xsrfHeaderName: 'X-XSRF-TOKEN',
-      maxContentLength: -1,
-      maxBodyLength: -1,
-      env: {
-        FormData: [Function: FormData] {
-          LINE_BREAK: '\r\n',
-          DEFAULT_CONTENT_TYPE: 'application/octet-stream'
-        },
-        Blob: [class Blob]
-      },
-      validateStatus: [Function: validateStatus],
-      headers: Object [AxiosHeaders] {
-        Accept: 'application/json',
-        'Content-Type': 'application/json',
-        'User-Agent': 'axios/1.23.0',
-        'Content-Length': '261',
-        'Accept-Encoding': 'gzip, compress, deflate, br'
-      },
-      baseURL: 'http://127.0.0.1:31548',
-      method: 'post',
-      url: '/',
-      data: '{"jsonrpc":"2.0","id":1798127613630,"method":"ptx_sendTransaction","params":[{"type":"private","domain":"zeto","abi":[{"type":"constructor","inputs":[{"name":"tokenName","type":"string"}]}],"function":"","from":"issuer@node1","data":{"tokenName":"Zeto_Anon"}}]}',
-      allowAbsoluteUrls: true
-    },
-    request: <ref *2> ClientRequest {
-      _events: [Object: null prototype] {
-        abort: [Function (anonymous)],
-        aborted: [Function (anonymous)],
-        connect: [Function (anonymous)],
-        error: [Function (anonymous)],
-        socket: [Function (anonymous)],
-        timeout: [Function (anonymous)],
-        finish: [Function: requestOnFinish]
-      },
-      _eventsCount: 7,
-      _maxListeners: undefined,
-      outputData: [],
-      outputSize: 0,
-      writable: true,
-      destroyed: true,
-      _last: false,
-      chunkedEncoding: false,
-      shouldKeepAlive: true,
-      maxRequestsOnConnectionReached: false,
-      _defaultKeepAlive: true,
-      useChunkedEncodingByDefault: true,
-      sendDate: false,
-      _removedConnection: false,
-      _removedContLen: false,
-      _removedTE: false,
-      strictContentLength: false,
-      _contentLength: 261,
-      _hasBody: true,
-      _trailer: '',
-      finished: true,
-      _headerSent: true,
-      _closed: true,
-      _header: 'POST / HTTP/1.1\r\n' +
-        'Accept: application/json\r\n' +
-        'Content-Type: application/json\r\n' +
-        'User-Agent: axios/1.23.0\r\n' +
-        'Content-Length: 261\r\n' +
-        'Accept-Encoding: gzip, compress, deflate, br\r\n' +
-        'Host: 127.0.0.1:31548\r\n' +
-        'Connection: keep-alive\r\n' +
-        '\r\n',
-      _keepAliveTimeout: 0,
-      _onPendingData: [Function: nop],
-      agent: Agent {
-        _events: [Object: null prototype] {
-          free: [Function (anonymous)],
-          newListener: [Function: maybeEnableKeylog]
-        },
-        _eventsCount: 2,
-        _maxListeners: undefined,
-        options: [Object: null prototype] {
-          keepAlive: true,
-          scheduling: 'lifo',
-          timeout: 5000,
-          proxyEnv: undefined,
-          noDelay: true,
-          path: null
-        },
-        defaultPort: 80,
-        protocol: 'http:',
-        requests: [Object: null prototype] {},
-        sockets: [Object: null prototype] {},
-        freeSockets: [Object: null prototype] { '127.0.0.1:31548:': [ [Socket] ] },
-        keepAliveMsecs: 1000,
-        keepAlive: true,
-        maxSockets: Infinity,
-        maxFreeSockets: 256,
-        scheduling: 'lifo',
-        maxTotalSockets: Infinity,
-        totalSocketCount: 1,
-        agentKeepAliveTimeoutBuffer: 1000,
-        [Symbol(shapeMode)]: false,
-        [Symbol(kCapture)]: false
-      },
-      socketPath: undefined,
-      method: 'POST',
-      maxHeaderSize: undefined,
-      insecureHTTPParser: false,
-      joinDuplicateHeaders: undefined,
-      path: '/',
-      _ended: true,
-      res: IncomingMessage {
-        _events: {
-          close: undefined,
-          error: [Function: handleStreamError],
-          data: [Function: handleStreamData],
-          end: [ [Function: responseOnEnd], [Function: handleStreamEnd] ],
-          readable: undefined,
-          aborted: [Function: handlerStreamAborted]
-        },
-        _readableState: ReadableState {
-          highWaterMark: 65536,
-          buffer: [],
-          bufferIndex: 0,
-          length: 0,
-          pipes: [],
-          awaitDrainWriters: null,
-          [Symbol(kState)]: 194779004
-        },
-        _maxListeners: undefined,
-        socket: null,
-        httpVersionMajor: 1,
-        httpVersionMinor: 1,
-        httpVersion: '1.1',
-        complete: true,
-        rawHeaders: [
-          'Content-Type',
-          'application/json; charset=utf-8',
-          'Date',
-          'Thu, 24 Dec 2026 15:53:33 GMT',
-          'Content-Length',
-          '146'
-        ],
-        rawTrailers: [],
-        joinDuplicateHeaders: undefined,
-        aborted: false,
-        upgrade: false,
-        url: '',
-        method: null,
-        statusCode: 200,
-        statusMessage: 'OK',
-        client: <ref *1> Socket {
-          connecting: false,
-          _hadError: false,
-          _parent: null,
-          _host: null,
-          _closeAfterHandlingError: false,
-          _events: {
-            close: [Function: onClose],
-            error: [Array],
-            prefinish: undefined,
-            finish: undefined,
-            drain: undefined,
-            data: undefined,
-            end: [Function: onReadableStreamEnd],
-            readable: undefined,
-            connect: undefined,
-            free: [Array],
-            timeout: [Function: onTimeout],
-            agentRemove: [Function: onRemove]
-          },
-          _readableState: ReadableState {
-            highWaterMark: 65536,
-            buffer: [],
-            bufferIndex: 0,
-            length: 0,
-            pipes: [],
-            awaitDrainWriters: null,
-            [Symbol(kState)]: 60303620
-          },
-          _writableState: WritableState {
-            highWaterMark: 65536,
-            length: 0,
-            corked: 0,
-            onwrite: [Function: bound onwrite],
-            writelen: 0,
-            bufferedIndex: 0,
-            pendingcb: 0,
-            [Symbol(kState)]: 17563908,
-            [Symbol(kBufferedValue)]: null,
-            [Symbol(kWriteCbValue)]: null,
-            [Symbol(kAfterWriteTickInfoValue)]: null
-          },
-          allowHalfOpen: false,
-          _maxListeners: undefined,
-          _eventsCount: 6,
-          _sockname: null,
-          _pendingData: null,
-          _pendingEncoding: '',
-          server: null,
-          _server: null,
-          timeout: 5000,
-          parser: null,
-          _httpMessage: null,
-          [Symbol(async_id_symbol)]: -1,
-          [Symbol(kHandle)]: TCP {
-            reading: true,
-            onconnection: null,
-            [Symbol(owner_symbol)]: [Circular *1],
-            [Symbol(resource_symbol)]: [ReusedHandle]
-          },
-          [Symbol(lastWriteQueueSize)]: 0,
-          [Symbol(timeout)]: Timeout {
-            _idleTimeout: 5000,
-            _idlePrev: [TimersList],
-            _idleNext: [TimersList],
-            _idleStart: 1215,
-            _onTimeout: [Function: bound ],
-            _timerArgs: undefined,
-            _repeat: null,
-            _destroyed: false,
-            [Symbol(refed)]: false,
-            [Symbol(kHasPrimitive)]: false,
-            [Symbol(asyncId)]: 176,
-            [Symbol(triggerId)]: 174,
-            [Symbol(kAsyncContextFrame)]: undefined
-          },
-          [Symbol(kBuffer)]: null,
-          [Symbol(kBufferCb)]: null,
-          [Symbol(kBufferGen)]: null,
-          [Symbol(shapeMode)]: true,
-          [Symbol(kCapture)]: false,
-          [Symbol(kSetNoDelay)]: true,
-          [Symbol(kSetKeepAlive)]: true,
-          [Symbol(kSetKeepAliveInitialDelay)]: 1,
-          [Symbol(kBytesRead)]: 0,
-          [Symbol(kBytesWritten)]: 0,
-          [Symbol(axios.http.socketListener)]: true,
-          [Symbol(axios.http.currentReq)]: null
-        },
-        _consuming: false,
-        _dumped: false,
-        req: [Circular *2],
-        _eventsCount: 4,
-        responseUrl: 'http://127.0.0.1:31548/',
-        redirects: [],
-        [Symbol(shapeMode)]: true,
-        [Symbol(kCapture)]: false,
-        [Symbol(kHeaders)]: {
-          'content-type': 'application/json; charset=utf-8',
-          date: 'Thu, 24 Dec 2026 15:53:33 GMT',
-          'content-length': '146'
-        },
-        [Symbol(kHeadersCount)]: 6,
-        [Symbol(kTrailers)]: null,
-        [Symbol(kTrailersCount)]: 0
-      },
-      aborted: false,
-      timeoutCb: null,
-      upgradeOrConnect: false,
-      parser: null,
-      maxHeadersCount: null,
-      reusedSocket: true,
-      host: '127.0.0.1',
-      protocol: 'http:',
-      _redirectable: Writable {
-        _events: {
-          close: [Function: bound onceWrapper] {
-            listener: [Function: clearCurrentReq]
-          },
-          error: [Function: handleRequestError],
-          prefinish: undefined,
-          finish: undefined,
-          drain: undefined,
-          response: [Function: handleResponse],
-          socket: [Function: handleRequestSocket]
-        },
-        _writableState: WritableState {
-          highWaterMark: 65536,
-          length: 0,
-          corked: 0,
-          onwrite: [Function: bound onwrite],
-          writelen: 0,
-          bufferedIndex: 0,
-          pendingcb: 0,
-          [Symbol(kState)]: 17580812,
-          [Symbol(kBufferedValue)]: null
-        },
-        _maxListeners: undefined,
-        _options: {
-          maxRedirects: 21,
-          maxBodyLength: Infinity,
-          protocol: 'http:',
-          path: '/',
-          method: 'POST',
-          headers: [Object: null prototype] {
-            Accept: 'application/json',
-            'Content-Type': 'application/json',
-            'User-Agent': 'axios/1.23.0',
-            'Content-Length': '261',
-            'Accept-Encoding': 'gzip, compress, deflate, br'
-          },
-          agents: { http: undefined, https: undefined },
-          auth: undefined,
-          family: undefined,
-          beforeRedirect: [Function: dispatchBeforeRedirect],
-          beforeRedirects: [Object: null prototype] {
-            proxy: [Function: beforeRedirect]
-          },
-          http2Options: undefined,
-          createConnection: undefined,
-          hostname: '127.0.0.1',
-          port: '31548',
-          agent: undefined,
-          sensitiveHeaders: [],
-          followRedirects: undefined,
-          trackRedirects: undefined,
-          insecureHTTPParser: false,
-          nativeProtocols: { 'http:': [Object], 'https:': [Object] },
-          pathname: '/'
-        },
-        _ended: true,
-        _ending: true,
-        _redirectCount: 0,
-        _redirects: [],
-        _requestBodyLength: 261,
-        _requestBodyBuffers: [],
-        _eventsCount: 4,
-        _onNativeResponse: [Function (anonymous)],
-        _headerFilter: /^(?:Authorization|Proxy-Authorization|Cookie)$/i,
-        _currentRequest: [Circular *2],
-        _currentUrl: 'http://127.0.0.1:31548/',
-        [Symbol(shapeMode)]: true,
-        [Symbol(kCapture)]: false
-      },
-      [Symbol(shapeMode)]: false,
-      [Symbol(kCapture)]: false,
-      [Symbol(kBytesWritten)]: 0,
-      [Symbol(kNeedDrain)]: false,
-      [Symbol(corked)]: 0,
-      [Symbol(kChunkedBuffer)]: [],
-      [Symbol(kChunkedLength)]: 0,
-      [Symbol(kSocket)]: <ref *1> Socket {
-        connecting: false,
-        _hadError: false,
-        _parent: null,
-        _host: null,
-        _closeAfterHandlingError: false,
-        _events: {
-          close: [Function: onClose],
-          error: [ [Function: handleSocketError], [Function] ],
-          prefinish: undefined,
-          finish: undefined,
-          drain: undefined,
-          data: undefined,
-          end: [Function: onReadableStreamEnd],
-          readable: undefined,
-          connect: undefined,
-          free: [ [Function: onFree], [Function: releaseSocketOwner] ],
-          timeout: [Function: onTimeout],
-          agentRemove: [Function: onRemove]
-        },
-        _readableState: ReadableState {
-          highWaterMark: 65536,
-          buffer: [],
-          bufferIndex: 0,
-          length: 0,
-          pipes: [],
-          awaitDrainWriters: null,
-          [Symbol(kState)]: 60303620
-        },
-        _writableState: WritableState {
-          highWaterMark: 65536,
-          length: 0,
-          corked: 0,
-          onwrite: [Function: bound onwrite],
-          writelen: 0,
-          bufferedIndex: 0,
-          pendingcb: 0,
-          [Symbol(kState)]: 17563908,
-          [Symbol(kBufferedValue)]: null,
-          [Symbol(kWriteCbValue)]: null,
-          [Symbol(kAfterWriteTickInfoValue)]: null
-        },
-        allowHalfOpen: false,
-        _maxListeners: undefined,
-        _eventsCount: 6,
-        _sockname: null,
-        _pendingData: null,
-        _pendingEncoding: '',
-        server: null,
-        _server: null,
-        timeout: 5000,
-        parser: null,
-        _httpMessage: null,
-        [Symbol(async_id_symbol)]: -1,
-        [Symbol(kHandle)]: <ref *3> TCP {
-          reading: true,
-          onconnection: null,
-          [Symbol(owner_symbol)]: [Circular *1],
-          [Symbol(resource_symbol)]: ReusedHandle { type: 40, handle: [Circular *3] }
-        },
-        [Symbol(lastWriteQueueSize)]: 0,
-        [Symbol(timeout)]: <ref *4> Timeout {
-          _idleTimeout: 5000,
-          _idlePrev: TimersList {
-            _idleNext: [Circular *4],
-            _idlePrev: [Circular *4],
-            expiry: 5347,
-            id: -9007199254740991,
-            msecs: 5000,
-            priorityQueuePosition: 1
-          },
-          _idleNext: TimersList {
-            _idleNext: [Circular *4],
-            _idlePrev: [Circular *4],
-            expiry: 5347,
-            id: -9007199254740991,
-            msecs: 5000,
-            priorityQueuePosition: 1
-          },
-          _idleStart: 1215,
-          _onTimeout: [Function: bound ],
-          _timerArgs: undefined,
-          _repeat: null,
-          _destroyed: false,
-          [Symbol(refed)]: false,
-          [Symbol(kHasPrimitive)]: false,
-          [Symbol(asyncId)]: 176,
-          [Symbol(triggerId)]: 174,
-          [Symbol(kAsyncContextFrame)]: undefined
-        },
-        [Symbol(kBuffer)]: null,
-        [Symbol(kBufferCb)]: null,
-        [Symbol(kBufferGen)]: null,
-        [Symbol(shapeMode)]: true,
-        [Symbol(kCapture)]: false,
-        [Symbol(kSetNoDelay)]: true,
-        [Symbol(kSetKeepAlive)]: true,
-        [Symbol(kSetKeepAliveInitialDelay)]: 1,
-        [Symbol(kBytesRead)]: 0,
-        [Symbol(kBytesWritten)]: 0,
-        [Symbol(axios.http.socketListener)]: true,
-        [Symbol(axios.http.currentReq)]: null
-      },
-      [Symbol(kOutHeaders)]: [Object: null prototype] {
-        accept: [ 'Accept', 'application/json' ],
-        'content-type': [ 'Content-Type', 'application/json' ],
-        'user-agent': [ 'User-Agent', 'axios/1.23.0' ],
-        'content-length': [ 'Content-Length', '261' ],
-        'accept-encoding': [ 'Accept-Encoding', 'gzip, compress, deflate, br' ],
-        host: [ 'Host', '127.0.0.1:31548' ]
-      },
-      [Symbol(errored)]: null,
-      [Symbol(kHighWaterMark)]: 65536,
-      [Symbol(kRejectNonStandardBodyWrites)]: false,
-      [Symbol(kUniqueHeaders)]: null
-    },
-    data: {
-      jsonrpc: '2.0',
-      id: 1798127613630,
-      error: {
-        code: -32603,
-        message: 'PD011600: Domain "zeto" not found: PD011600: Domain "zeto" not found'
-      }
-    },
-    duration: 4
-  },
-  status: 200
-}
-
-Node.js v22.23.5
-exit 1
+NAME                                    READY   STATUS    RESTARTS   AGE
+pod/besu-node1-0                        1/1     Running   0          2m8s
+pod/paladin-node1-0                     2/2     Running   0          51s
+pod/paladin-node2-0                     2/2     Running   0          50s
+pod/paladin-node3-0                     2/2     Running   0          52s
+pod/paladin-operator-78f5c56468-7xl6r   1/1     Running   0          2m12s
+  status:
+    registryAddress: 0xcba74c4f70896d93331e95e1239747cf1228af4d
+    status: Available
+- apiVersion: core.paladin.io/v1alpha1
+  kind: PaladinDomain
+  metadata:
+    annotations:
+      meta.helm.sh/release-name: paladin
+      meta.helm.sh/release-namespace: paladin
+    creationTimestamp: "2026-12-24T15:52:28Z"
+    generation: 1
+    labels:
+      app.kubernetes.io/managed-by: Helm
+      app.kubernetes.io/name: operator-go
+      paladin.io/domain-name: pente
+--
+  status:
+    registryAddress: 0x6167bd9e5da41016a3d213e6718a7ca05a17bcbf
+    status: Available
+- apiVersion: core.paladin.io/v1alpha1
+  kind: PaladinDomain
+  metadata:
+    annotations:
+      meta.helm.sh/release-name: paladin
+      meta.helm.sh/release-namespace: paladin
+    creationTimestamp: "2026-12-24T15:52:28Z"
+    generation: 1
+    labels:
+      app.kubernetes.io/managed-by: Helm
+      app.kubernetes.io/name: operator-go
+      paladin.io/domain-name: zeto
+--
+  status:
+    registryAddress: 0x21f850a2191f777206ffc0e2a378e92114b770c2
+    status: Available
+kind: List
+metadata:
+  resourceVersion: ""
+{"factory":"0xed37421bde41615cadb9469a9698bc772850ce2b","bonds":"0x0a40ba2ca4d33c3ae33c23b7b6ac64ef96b78749","cash":"0x81ef546f84050eb658eec2b5f4f12f0b33a07afd"}
+15:54:45 bonds out
+15:54:46 cash out
+15:54:50 bonds locked
+15:54:51 bond leg prepared
+15:54:52 cash locked
+15:54:52 cash leg prepared
+15:54:54 bond leg handed to the swap
+15:54:55 cash leg handed to the swap
+15:54:56 swapped
+paladin round 1 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+15:54:59 bonds back
+15:55:01 cash back
+15:55:02 bonds out
+15:55:03 cash out
+15:55:05 bonds locked
+15:55:06 bond leg prepared
+15:55:07 cash locked
+15:55:08 cash leg prepared
+15:55:09 bond leg handed to the swap
+15:55:10 cash leg handed to the swap
+15:55:12 swapped
+paladin round 2 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+exit 0
