@@ -3,3 +3,11 @@ JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted 
 paladin | normal 1 | balances as expected | the other bank's node has no balance | the swap is run before Bank B has handed over its cash: refused (PD012221: No error ABI available to decode 0x9fec262f0186a877fc4ddf72d0aadd982312678779cb01ac3475d57d1aa9527e6); the same swap is run a second time: refused (PD012216: Transaction reverted AtomNotPending() {"code":-32603,"message":"PD012216: Transaction reverted AtomN)
 paladin | straight payment 1 | balances as expected | the other bank's node has no balance | 
 paladin | sells everything 1 | balances as expected | the other bank's node has no balance | 
+paladin | holds its bonds in five pieces 1 | balances as expected | the other bank's node has no balance | 
+paladin | sells 1 bond 1 | balances as expected | the other bank's node has no balance | 
+paladin | sells 4,000 bonds 1 | balances as expected | the other bank's node has no balance | 
+paladin | buys instead of sells 1 | balances as expected | the other bank's node has no balance | 
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted LockNotActive("0xe97e9c17336ec6bb4dbe0da1c43c8a55594bc9f4830bbc5b0d78f8f41d6294d9")
+paladin | takes the bonds back 1 | balances as expected | the other bank's node has no balance | the sale is run after Bank A took its bonds back: refused (PD012216: Transaction reverted LockNotActive("0xe97e9c17336ec6bb4dbe0da1c43c8a55594bc9f4830bbc5b0d78f8f41d6294)
+paladin | Bank B is short of cash 1, try 1 stopped: cash entry: no receipt
+paladin | Bank B is short of cash 1, try 2 stopped: cash entry: no receipt
