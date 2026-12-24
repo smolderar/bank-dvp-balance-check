@@ -1,2 +1,1 @@
-trial 3
-normal,Bank B is short of cash,price changes,every amount
+scored 1
