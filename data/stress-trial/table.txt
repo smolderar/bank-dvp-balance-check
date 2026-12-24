@@ -1,9 +1,0 @@
-paladin   | buys instead of sells          | 1 times, balances as expected 1, other bank saw a balance 0
-paladin   | holds its bonds in five pieces | 1 times, balances as expected 1, other bank saw a balance 0
-paladin   | normal                         | 1 times, balances as expected 1, other bank saw a balance 0 | the swap is run before Bank B has handed over its cash: refused 1 | the same swap is run a second time: refused 1
-paladin   | sells 1 bond                   | 1 times, balances as expected 1, other bank saw a balance 0
-paladin   | sells 4,000 bonds              | 1 times, balances as expected 1, other bank saw a balance 0
-paladin   | sells everything               | 1 times, balances as expected 1, other bank saw a balance 0
-paladin   | straight payment               | 1 times, balances as expected 1, other bank saw a balance 0
-paladin   | takes the bonds back           | 1 times, balances as expected 1, other bank saw a balance 0 | the sale is run after Bank A took its bonds back: refused 1
-paladin   | whole node: {"Bank A's balances on its own node":"18 of 18","Bank A's balances on the other bank's node":"0 of 18","Bank B's balances on its own node":"16 of 16","Bank B's balances on the other bank's node":"0 of 16"}
