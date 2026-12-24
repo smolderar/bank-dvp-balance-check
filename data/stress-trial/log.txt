@@ -1,0 +1,8 @@
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012221: No error ABI available to decode 0x9fec262f26f86897eef9c27454cbf0d8b2bf2bc9f9b6e3601243640b97182cd9a67d861c0000000000000000000000007a034492dfe28fd63dfbd792abd1b90d9173e718000000000000000000000000e68d66cf3533b66bbe5bdf05534652803dadddec
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted AtomNotPending()
+paladin | normal 1 | balances as expected | the other bank's node has no balance | the swap is run before Bank B has handed over its cash: refused (PD012221: No error ABI available to decode 0x9fec262f26f86897eef9c27454cbf0d8b2bf2bc9f9b6e3601243640b97182cd9a); the same swap is run a second time: refused (PD012216: Transaction reverted AtomNotPending() {"code":-32603,"message":"PD012216: Transaction reverted AtomN)
+paladin | Bank B is short of cash 1 | balances as expected | the other bank's node has no balance | Bank B tries to set aside 1,000 in cash: refused (PD012616: Domain reverted transaction on assemble: PD210033: Insufficient funds (available=465985934) ""); records Bank A's node got from that try: 0; public transactions from that try: 0
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted LockNotActive("0x74d07d35b6eb606ba7ffcc5c6544bd932f1679c55c940f3a0195f30ae5a58e6d")
+paladin | price changes 1 | balances as expected | the other bank's node has no balance | the old sale is run after the new trade: refused (PD012216: Transaction reverted LockNotActive("0x74d07d35b6eb606ba7ffcc5c6544bd932f1679c55c940f3a0195f30ae5a58e)
+paladin | every amount 1 | balances as expected | the other bank's node has no balance | 
+paladin: 4 trades or attempts saved
