@@ -1,0 +1,588 @@
+{
+ "canton-v1": {
+  "bankA": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount"
+    ]
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "bonds traded": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.OTCTradeProposal.createArgument.transferLegs.bonds.amount",
+     "tx.events.CreatedEvent.OTCTrade.createArgument.transferLegs.bonds.amount",
+     "tx.events.ExercisedEvent.TokenRules.AllocationFactory_Allocate.choiceArgument.allocation.transferLeg.amount",
+     "tx.events.CreatedEvent.TokenAllocation.createArgument.allocation.transferLeg.amount",
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount"
+    ]
+   },
+   "cash paid": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.OTCTradeProposal.createArgument.transferLegs.cash.amount",
+     "tx.events.CreatedEvent.OTCTrade.createArgument.transferLegs.cash.amount",
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount",
+     "tx.events.ExercisedEvent.OTCTradeProposal.OTCTradeProposal_InitiateSettlement.offset",
+     "tx.events.CreatedEvent.OTCTrade.offset"
+    ]
+   }
+  },
+  "bankB": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount"
+    ]
+   },
+   "bonds traded": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.OTCTradeProposal.createArgument.transferLegs.bonds.amount",
+     "tx.events.CreatedEvent.OTCTrade.createArgument.transferLegs.bonds.amount",
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount"
+    ]
+   },
+   "cash paid": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.OTCTradeProposal.createArgument.transferLegs.cash.amount",
+     "tx.events.CreatedEvent.OTCTrade.createArgument.transferLegs.cash.amount",
+     "tx.events.ExercisedEvent.TokenRules.AllocationFactory_Allocate.choiceArgument.allocation.transferLeg.amount",
+     "tx.events.CreatedEvent.TokenAllocation.createArgument.allocation.transferLeg.amount",
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount"
+    ]
+   }
+  },
+  "bankC": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "bonds traded": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "cash paid": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   }
+  },
+  "venue": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "bonds traded": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.OTCTradeProposal.createArgument.transferLegs.bonds.amount",
+     "tx.events.CreatedEvent.OTCTrade.createArgument.transferLegs.bonds.amount",
+     "tx.events.CreatedEvent.TokenAllocation.createArgument.allocation.transferLeg.amount",
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount"
+    ]
+   },
+   "cash paid": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.OTCTradeProposal.createArgument.transferLegs.cash.amount",
+     "tx.events.CreatedEvent.OTCTrade.createArgument.transferLegs.cash.amount",
+     "tx.events.CreatedEvent.TokenAllocation.createArgument.allocation.transferLeg.amount",
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount"
+    ]
+   }
+  },
+  "registry": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount"
+    ]
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount"
+    ]
+   },
+   "bonds traded": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.ExercisedEvent.TokenRules.AllocationFactory_Allocate.choiceArgument.allocation.transferLeg.amount",
+     "tx.events.CreatedEvent.TokenAllocation.createArgument.allocation.transferLeg.amount",
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount"
+    ]
+   },
+   "cash paid": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.ExercisedEvent.TokenRules.AllocationFactory_Allocate.choiceArgument.allocation.transferLeg.amount",
+     "tx.events.CreatedEvent.TokenAllocation.createArgument.allocation.transferLeg.amount",
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount"
+    ]
+   }
+  }
+ },
+ "canton-v2": {
+  "bankA": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount"
+    ]
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "bonds traded": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.OTCTradeAllocationRequest.createArgument.allocations.transferLegSides.amount",
+     "tx.events.ExercisedEvent.TokenRules.AllocationFactory_Allocate.choiceArgument.allocation.transferLegSides.amount",
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount",
+     "tx.events.CreatedEvent.TokenAllocationV2.createArgument.allocation.transferLegSides.amount",
+     "tx.events.ExercisedEvent.TokenRules.EventLog_HoldingsChange.choiceArgument.transferLegSides.amount",
+     "tx.events.CreatedEvent.Token.nodeId"
+    ]
+   },
+   "cash paid": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.OTCTradeAllocationRequest.createArgument.allocations.transferLegSides.amount",
+     "tx.events.ExercisedEvent.TokenRules.AllocationFactory_Allocate.choiceArgument.allocation.transferLegSides.amount",
+     "tx.events.CreatedEvent.TokenAllocationV2.createArgument.allocation.transferLegSides.amount",
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount",
+     "tx.events.ExercisedEvent.TokenRules.EventLog_HoldingsChange.choiceArgument.transferLegSides.amount"
+    ]
+   }
+  },
+  "bankB": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount"
+    ]
+   },
+   "bonds traded": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.OTCTradeAllocationRequest.createArgument.allocations.transferLegSides.amount",
+     "tx.events.ExercisedEvent.TokenRules.AllocationFactory_Allocate.choiceArgument.allocation.transferLegSides.amount",
+     "tx.events.CreatedEvent.TokenAllocationV2.createArgument.allocation.transferLegSides.amount",
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount",
+     "tx.events.ExercisedEvent.TokenRules.EventLog_HoldingsChange.choiceArgument.transferLegSides.amount",
+     "tx.events.ExercisedEvent.Token.Archive.nodeId",
+     "tx.events.ExercisedEvent.Token.Archive.lastDescendantNodeId"
+    ]
+   },
+   "cash paid": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.OTCTradeAllocationRequest.createArgument.allocations.transferLegSides.amount",
+     "tx.events.ExercisedEvent.TokenRules.AllocationFactory_Allocate.choiceArgument.allocation.transferLegSides.amount",
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount",
+     "tx.events.CreatedEvent.TokenAllocationV2.createArgument.allocation.transferLegSides.amount",
+     "tx.events.ExercisedEvent.TokenRules.EventLog_HoldingsChange.choiceArgument.transferLegSides.amount"
+    ]
+   }
+  },
+  "bankC": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "bonds traded": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "cash paid": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   }
+  },
+  "venue": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "bonds traded": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.OTCTrade.createArgument.tradeLegs.leg.amount",
+     "tx.events.CreatedEvent.OTCTradeAllocationRequest.createArgument.allocations.transferLegSides.amount",
+     "tx.events.CreatedEvent.TokenAllocationV2.createArgument.allocation.transferLegSides.amount",
+     "tx.events.ExercisedEvent.TokenRules.AllocationFactory_Allocate.choiceArgument.allocation.transferLegSides.amount",
+     "tx.events.ExercisedEvent.TokenRules.SettlementFactory_SettleBatch.choiceArgument.transferLegs.amount",
+     "tx.events.ExercisedEvent.TokenRules.EventLog_HoldingsChange.choiceArgument.transferLegSides.amount",
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount"
+    ]
+   },
+   "cash paid": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.OTCTrade.createArgument.tradeLegs.leg.amount",
+     "tx.events.CreatedEvent.OTCTradeAllocationRequest.createArgument.allocations.transferLegSides.amount",
+     "tx.events.ExercisedEvent.TokenRules.AllocationFactory_Allocate.choiceArgument.allocation.transferLegSides.amount",
+     "tx.events.CreatedEvent.TokenAllocationV2.createArgument.allocation.transferLegSides.amount",
+     "tx.events.ExercisedEvent.TokenRules.SettlementFactory_SettleBatch.choiceArgument.transferLegs.amount",
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount",
+     "tx.events.ExercisedEvent.TokenRules.EventLog_HoldingsChange.choiceArgument.transferLegSides.amount",
+     "tx.events.ExercisedEvent.TokenRules.AllocationFactory_Allocate.offset",
+     "tx.events.CreatedEvent.TokenAllocationV2.offset"
+    ]
+   }
+  },
+  "registry": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount"
+    ]
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount"
+    ]
+   },
+   "bonds traded": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.ExercisedEvent.TokenRules.AllocationFactory_Allocate.choiceArgument.allocation.transferLegSides.amount",
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount",
+     "tx.events.CreatedEvent.TokenAllocationV2.createArgument.allocation.transferLegSides.amount",
+     "tx.events.ExercisedEvent.TokenRules.SettlementFactory_SettleBatch.choiceArgument.transferLegs.amount",
+     "tx.events.ExercisedEvent.TokenRules.EventLog_HoldingsChange.choiceArgument.transferLegSides.amount",
+     "tx.events.CreatedEvent.Token.nodeId"
+    ]
+   },
+   "cash paid": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "tx.events.ExercisedEvent.TokenRules.AllocationFactory_Allocate.choiceArgument.allocation.transferLegSides.amount",
+     "tx.events.CreatedEvent.TokenAllocationV2.createArgument.allocation.transferLegSides.amount",
+     "tx.events.CreatedEvent.Token.createArgument.holding.amount",
+     "tx.events.ExercisedEvent.TokenRules.SettlementFactory_SettleBatch.choiceArgument.transferLegs.amount",
+     "tx.events.ExercisedEvent.TokenRules.EventLog_HoldingsChange.choiceArgument.transferLegSides.amount"
+    ]
+   }
+  }
+ },
+ "paladin": {
+  "issuer": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "state noto type=NotoCoin.amount"
+    ]
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "bonds traded": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "state noto type=NotoCoin.amount",
+     "state noto type=NotoLockedCoin.amount"
+    ]
+   },
+   "cash paid": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   }
+  },
+  "bankA": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "state noto type=NotoCoin.amount"
+    ]
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "bonds traded": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "state noto type=NotoCoin.amount",
+     "state noto type=NotoLockedCoin.amount"
+    ]
+   },
+   "cash paid": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "state zeto type=ZetoCoin.amount"
+    ]
+   }
+  },
+  "bankB": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "state zeto type=ZetoCoin.amount"
+    ]
+   },
+   "bonds traded": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "state noto type=NotoCoin.amount"
+    ]
+   },
+   "cash paid": {
+    "rounds": 40,
+    "scored": 20,
+    "where": [
+     "state zeto type=ZetoCoin.amount"
+    ]
+   }
+  },
+  "outside": {
+   "Bank A's bonds before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank A's bonds left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash before": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "Bank B's cash left": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "bonds traded": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   },
+   "cash paid": {
+    "rounds": 0,
+    "scored": 0,
+    "where": []
+   }
+  }
+ }
+}

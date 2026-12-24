@@ -1,0 +1,28 @@
+{
+  "manifest": [
+    "c466dd36b2f27a22eefeea99d66722604ca956f6c884d97bd4adfc1011746cb7  PLAN-ADDENDUM-6.md",
+    "0d2531a76863ff5b93699a412873617fbac400e379cbf8e121eeb0ac19d84582  networks/anchor.mjs",
+    "2184dea0c8f892982739bf8fd5b13af2d8453b9d9d415c0623743fb090e9148a  networks/canton/api.mjs",
+    "91905e6349f4d7370d99f408f4b8610720eb50e9c98bdf91b60a434e0171a087  networks/canton/boot.canton",
+    "4bc117ff21c771535e9f7d46c9209812d6e2fc566976d0efcac5fc0a98c7b3c1  networks/canton/net.conf",
+    "9832f6a2d69982322d99bd2691c003a245daf83044f51561ee43212d7ac6b02b  networks/canton/run.mjs",
+    "8db9c360c8ffdef944bc7a17b454851f451d44a51189183aa3e09e09373a1776  networks/canton/start.sh",
+    "042031d745e7c83ec7939c05847552ba19b1f6813438ea2c264ee4adbb7aa8ec  networks/clues.mjs",
+    "d432bf22cb067292bdb1fc0af26518757be0f85133e2770b314d83fc9b56f4e4  networks/coins.mjs",
+    "0a16cef541a625e0ad1d910ae571c358b1f01db47e715f03c2d7f7a4fc653e72  networks/guess.mjs",
+    "42871de268314686b9d5ef550f3eb27d33d2f09e9cb55f3cea360fee5f5b83f9  networks/nodes.mjs",
+    "198d0b1aa9e66ff0b191950ff588b48470ee6056997bf116b95c59b8bdb6299a  networks/paladin/dump.sh",
+    "c58d36533d6c8c520b039040954752e8a40a2078673af19ae0a17a76e4a9a3ed  networks/paladin/job.sh",
+    "1a06f080ae6116a4c3e4b8ae888c271b3ee6f9e530fd77eb35d429e17236aa37  networks/paladin/package.json",
+    "10e16ccc82ac8ec4df73b2c514160236f64b0e4caca258233660b8067afe5936  networks/paladin/run.mjs",
+    "5a0f5a00d9741efd04a5bafa0c8e85329ef0b2ae0f9f28199a3ce2c246856d86  networks/paladin/start.sh",
+    "65d0f03364fa9636548a713fa405539e537973cac5761aba5b8dd7eacb5cb25b  networks/reveal.mjs",
+    "8ff364e575819d204d4d2d6aa122fa3f4781b0ca54e028a543a791d0c5eb3c12  networks/save.sh",
+    "839a1f9c26d740e22c1baf11f93569290fd7113bd9c7862a6ce1872e97fcadef  networks/search.mjs",
+    "568fda8de6c81cd0bf233b4e8936095f6a1ed6bd405d2d9cf2e329626e992306  the hidden random number (32 bytes)"
+  ],
+  "manifestSha256": "7e828bde034ccee9eeaffebabc52a598c643a488326e73202e69f2fed58289ad",
+  "tx": "0x833fc62a684f9398526118643b81cac0cfe10e670fefedd11ce624eb152e8562",
+  "block": 30083463,
+  "at": "2026-12-24T16:55:41Z"
+}

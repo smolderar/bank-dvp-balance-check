@@ -1,0 +1,287 @@
+{
+ "secret": "8207c2ed35520268208bc23be026a1989f516124adb8d3ce547e82665dea0bec",
+ "secretSha256": "568fda8de6c81cd0bf233b4e8936095f6a1ed6bd405d2d9cf2e329626e992306",
+ "locked": {
+  "tx": "0x833fc62a684f9398526118643b81cac0cfe10e670fefedd11ce624eb152e8562",
+  "at": "2026-12-24T16:55:41Z"
+ },
+ "guessedAt": "2026-12-24T17:34:09Z",
+ "networks": {
+  "canton-v1": {
+   "coins": {
+    "Bank A large, of 20 scored": 11,
+    "Bank B large, of 20 scored": 13
+   },
+   "readers": {
+    "bankA about Bank A": {
+     "right": 20,
+     "of": 20,
+     "clues": 232,
+     "clue": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+     "practice": "20 of 20",
+     "foundInTheTrade": "40 of 40",
+     "foundInTheWholeNode": "40 of 40"
+    },
+    "bankA about Bank B": {
+     "right": 13,
+     "of": 20,
+     "clues": 232,
+     "clue": "seconds between record 1 and 2",
+     "practice": "16 of 20",
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": "0 of 40"
+    },
+    "bankB about Bank A": {
+     "right": 8,
+     "of": 20,
+     "clues": 232,
+     "clue": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+     "practice": "16 of 20",
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": "0 of 40"
+    },
+    "bankB about Bank B": {
+     "right": 20,
+     "of": 20,
+     "clues": 232,
+     "clue": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+     "practice": "20 of 20",
+     "foundInTheTrade": "40 of 40",
+     "foundInTheWholeNode": "40 of 40"
+    },
+    "bankC about Bank A": {
+     "right": null,
+     "of": 20,
+     "clues": 2,
+     "clue": "nothing was given to this node",
+     "practice": null,
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": "0 of 40"
+    },
+    "bankC about Bank B": {
+     "right": null,
+     "of": 20,
+     "clues": 2,
+     "clue": "nothing was given to this node",
+     "practice": null,
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": "0 of 40"
+    },
+    "venue about Bank A": {
+     "right": 11,
+     "of": 20,
+     "clues": 193,
+     "clue": "seconds between record 4 and 5",
+     "practice": "14 of 20",
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": "0 of 40"
+    },
+    "venue about Bank B": {
+     "right": 13,
+     "of": 20,
+     "clues": 193,
+     "clue": "seconds between record 4 and 5",
+     "practice": "17 of 20",
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": "0 of 40"
+    },
+    "registry about Bank A": {
+     "right": 20,
+     "of": 20,
+     "clues": 116,
+     "clue": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 2 from the bottom",
+     "practice": "20 of 20",
+     "foundInTheTrade": "40 of 40",
+     "foundInTheWholeNode": "40 of 40"
+    },
+    "registry about Bank B": {
+     "right": 20,
+     "of": 20,
+     "clues": 116,
+     "clue": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+     "practice": "20 of 20",
+     "foundInTheTrade": "40 of 40",
+     "foundInTheWholeNode": "40 of 40"
+    }
+   }
+  },
+  "canton-v2": {
+   "coins": {
+    "Bank A large, of 20 scored": 15,
+    "Bank B large, of 20 scored": 8
+   },
+   "readers": {
+    "bankA about Bank A": {
+     "right": 20,
+     "of": 20,
+     "clues": 289,
+     "clue": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+     "practice": "20 of 20",
+     "foundInTheTrade": "40 of 40",
+     "foundInTheWholeNode": "40 of 40"
+    },
+    "bankA about Bank B": {
+     "right": 14,
+     "of": 20,
+     "clues": 289,
+     "clue": "seconds between record 1 and 2",
+     "practice": "15 of 20",
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": "0 of 40"
+    },
+    "bankB about Bank A": {
+     "right": 15,
+     "of": 20,
+     "clues": 289,
+     "clue": "bytes in all",
+     "practice": "14 of 20",
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": "0 of 40"
+    },
+    "bankB about Bank B": {
+     "right": 20,
+     "of": 20,
+     "clues": 289,
+     "clue": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+     "practice": "20 of 20",
+     "foundInTheTrade": "40 of 40",
+     "foundInTheWholeNode": "40 of 40"
+    },
+    "bankC about Bank A": {
+     "right": null,
+     "of": 20,
+     "clues": 2,
+     "clue": "nothing was given to this node",
+     "practice": null,
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": "0 of 40"
+    },
+    "bankC about Bank B": {
+     "right": null,
+     "of": 20,
+     "clues": 2,
+     "clue": "nothing was given to this node",
+     "practice": null,
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": "0 of 40"
+    },
+    "venue about Bank A": {
+     "right": 11,
+     "of": 20,
+     "clues": 424,
+     "clue": "seconds between record 2 and 3",
+     "practice": "15 of 20",
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": "0 of 40"
+    },
+    "venue about Bank B": {
+     "right": 14,
+     "of": 20,
+     "clues": 424,
+     "clue": "seconds between record 2 and 3",
+     "practice": "15 of 20",
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": "0 of 40"
+    },
+    "registry about Bank A": {
+     "right": 20,
+     "of": 20,
+     "clues": 306,
+     "clue": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 2 from the bottom",
+     "practice": "20 of 20",
+     "foundInTheTrade": "40 of 40",
+     "foundInTheWholeNode": "40 of 40"
+    },
+    "registry about Bank B": {
+     "right": 20,
+     "of": 20,
+     "clues": 306,
+     "clue": "tx.events.CreatedEvent.Token.createArgument.holding.amount, number 1 from the top",
+     "practice": "20 of 20",
+     "foundInTheTrade": "40 of 40",
+     "foundInTheWholeNode": "40 of 40"
+    }
+   }
+  },
+  "paladin": {
+   "coins": {
+    "Bank A large, of 20 scored": 9,
+    "Bank B large, of 20 scored": 10
+   },
+   "readers": {
+    "issuer about Bank A": {
+     "right": 20,
+     "of": 20,
+     "clues": 172,
+     "clue": "bytes in all",
+     "practice": "20 of 20",
+     "foundInTheTrade": "40 of 40",
+     "foundInTheWholeNode": "40 of 40"
+    },
+    "issuer about Bank B": {
+     "right": 8,
+     "of": 20,
+     "clues": 172,
+     "clue": "seconds between record 14 and 15",
+     "practice": "16 of 20",
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": "37 of 40"
+    },
+    "bankA about Bank A": {
+     "right": 19,
+     "of": 20,
+     "clues": 182,
+     "clue": "bytes in all",
+     "practice": "20 of 20",
+     "foundInTheTrade": "40 of 40",
+     "foundInTheWholeNode": "40 of 40"
+    },
+    "bankA about Bank B": {
+     "right": 9,
+     "of": 20,
+     "clues": 182,
+     "clue": "seconds between record 14 and 15",
+     "practice": "16 of 20",
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": "0 of 40"
+    },
+    "bankB about Bank A": {
+     "right": 13,
+     "of": 20,
+     "clues": 116,
+     "clue": "bytes in all",
+     "practice": "15 of 20",
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": "0 of 40"
+    },
+    "bankB about Bank B": {
+     "right": 20,
+     "of": 20,
+     "clues": 116,
+     "clue": "state zeto type=ZetoCoin.amount, number 1 from the top",
+     "practice": "20 of 20",
+     "foundInTheTrade": "40 of 40",
+     "foundInTheWholeNode": "40 of 40"
+    },
+    "outside about Bank A": {
+     "right": 15,
+     "of": 20,
+     "clues": 64,
+     "clue": "public transaction.gasUsed, number 1 from the top",
+     "practice": "14 of 20",
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": null
+    },
+    "outside about Bank B": {
+     "right": 11,
+     "of": 20,
+     "clues": 64,
+     "clue": "seconds between record 1 and 2",
+     "practice": "15 of 20",
+     "foundInTheTrade": "0 of 40",
+     "foundInTheWholeNode": null
+    }
+   }
+  }
+ }
+}

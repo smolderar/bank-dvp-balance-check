@@ -1,0 +1,125 @@
+{
+ "canton-v1": {
+  "bankA": {
+   "bytes": 2224866,
+   "different numbers": 7884,
+   "Bank A's bonds before": 40,
+   "Bank A's bonds left": 40,
+   "Bank B's cash before": 0,
+   "Bank B's cash left": 0,
+   "decoys (amounts never used, of 80)": 0
+  },
+  "bankB": {
+   "bytes": 2226023,
+   "different numbers": 7957,
+   "Bank A's bonds before": 0,
+   "Bank A's bonds left": 0,
+   "Bank B's cash before": 40,
+   "Bank B's cash left": 40,
+   "decoys (amounts never used, of 80)": 0
+  },
+  "bankC": {
+   "bytes": 2,
+   "different numbers": 0,
+   "Bank A's bonds before": 0,
+   "Bank A's bonds left": 0,
+   "Bank B's cash before": 0,
+   "Bank B's cash left": 0,
+   "decoys (amounts never used, of 80)": 0
+  },
+  "registry": {
+   "bytes": 3004487,
+   "different numbers": 10685,
+   "Bank A's bonds before": 40,
+   "Bank A's bonds left": 40,
+   "Bank B's cash before": 40,
+   "Bank B's cash left": 40,
+   "decoys (amounts never used, of 80)": 0
+  },
+  "venue": {
+   "bytes": 1447088,
+   "different numbers": 4998,
+   "Bank A's bonds before": 0,
+   "Bank A's bonds left": 0,
+   "Bank B's cash before": 0,
+   "Bank B's cash left": 0,
+   "decoys (amounts never used, of 80)": 0
+  }
+ },
+ "canton-v2": {
+  "bankA": {
+   "bytes": 3272927,
+   "different numbers": 7635,
+   "Bank A's bonds before": 40,
+   "Bank A's bonds left": 40,
+   "Bank B's cash before": 0,
+   "Bank B's cash left": 0,
+   "decoys (amounts never used, of 80)": 0
+  },
+  "bankB": {
+   "bytes": 3274630,
+   "different numbers": 7624,
+   "Bank A's bonds before": 0,
+   "Bank A's bonds left": 0,
+   "Bank B's cash before": 40,
+   "Bank B's cash left": 40,
+   "decoys (amounts never used, of 80)": 0
+  },
+  "bankC": {
+   "bytes": 2,
+   "different numbers": 0,
+   "Bank A's bonds before": 0,
+   "Bank A's bonds left": 0,
+   "Bank B's cash before": 0,
+   "Bank B's cash left": 0,
+   "decoys (amounts never used, of 80)": 0
+  },
+  "registry": {
+   "bytes": 6396891,
+   "different numbers": 11749,
+   "Bank A's bonds before": 40,
+   "Bank A's bonds left": 40,
+   "Bank B's cash before": 40,
+   "Bank B's cash left": 40,
+   "decoys (amounts never used, of 80)": 0
+  },
+  "venue": {
+   "bytes": 3430805,
+   "different numbers": 6833,
+   "Bank A's bonds before": 0,
+   "Bank A's bonds left": 0,
+   "Bank B's cash before": 0,
+   "Bank B's cash left": 0,
+   "decoys (amounts never used, of 80)": 0
+  }
+ },
+ "paladin": {
+  "bankA": {
+   "bytes": 1909516,
+   "different numbers": 16937,
+   "Bank A's bonds before": 40,
+   "Bank A's bonds left": 40,
+   "Bank B's cash before": 0,
+   "Bank B's cash left": 0,
+   "decoys (amounts never used, of 80)": 0
+  },
+  "bankB": {
+   "bytes": 1598918,
+   "different numbers": 16625,
+   "Bank A's bonds before": 0,
+   "Bank A's bonds left": 0,
+   "Bank B's cash before": 40,
+   "Bank B's cash left": 40,
+   "decoys (amounts never used, of 80)": 0
+  },
+  "issuer": {
+   "bytes": 4256956,
+   "different numbers": 35742,
+   "Bank A's bonds before": 40,
+   "Bank A's bonds left": 40,
+   "Bank B's cash before": 40,
+   "Bank B's cash left": 38,
+   "decoys (amounts never used, of 80)": 0
+  }
+ }
+}

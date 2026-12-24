@@ -1,0 +1,72 @@
+name: other networks
+on:
+  workflow_dispatch:
+  push:
+    branches: ["networks*"]
+    paths: ["run/networks.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: networks-${{ github.ref_name }}
+  cancel-in-progress: false
+defaults:
+  run:
+    shell: bash
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      DATA: data/networks
+      BRANCH: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}", fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - uses: helm/kind-action@v1
+        with: { install_only: true }
+      - run: npm install --no-audit --no-fund --ignore-scripts && (cd networks/paladin && npm install --no-audit --no-fund --ignore-scripts)
+      - name: Draw the hidden coins and lock the plan, the scripts and the coins with one hash on the Rayls testnet
+        env:
+          TESTNET_SENDER_KEY: ${{ secrets.TESTNET_SENDER_KEY }}
+        run: |
+          s=$(openssl rand -hex 32); echo "::add-mask::$s"; echo "COIN_SECRET=$s" >> "$GITHUB_ENV"; export COIN_SECRET=$s
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # An earlier run is kept under its own number.
+          if [ -d data/networks ]; then n=1; while [ -d data/networks-run-$n ]; do n=$((n+1)); done; git mv data/networks data/networks-run-$n; fi
+          mkdir -p data/networks
+          node networks/anchor.mjs
+          bash networks/save.sh "Other networks: plan, scripts and hidden coins locked"
+      - name: Canton, 40 rounds per version of the token standard
+        run: |
+          mkdir -p /tmp/canton && curl -sSfL -o /tmp/canton.tgz https://github.com/digital-asset/canton/releases/download/v3.8.1/canton-open-source-3.8.1.tar.gz
+          echo "11a50e38e322a9a8302ff489716e0a96dc9308a07e9584e69217cd92a8e1ca89  /tmp/canton.tgz" | sha256sum -c
+          tar xzf /tmp/canton.tgz -C /tmp/canton --strip-components=1
+          git clone -q --depth 1 --branch 0.11.0 --filter=blob:none --sparse https://github.com/canton-network/splice /tmp/splice && git -C /tmp/splice sparse-checkout set daml/dars && git -C /tmp/splice rev-parse HEAD
+          CANTON=/tmp/canton DARS_DIR=/tmp/splice/daml/dars HEAP=6g bash networks/canton/start.sh
+          node networks/canton/run.mjs v1 2>&1 | tee -a data/networks/log.txt
+          node networks/canton/run.mjs v2 2>&1 | tee -a data/networks/log.txt
+          pkill -f canton-open-source || true
+      - name: Paladin, 40 rounds
+        run: |
+          bash networks/paladin/start.sh | tail -6
+          node networks/paladin/run.mjs 2>&1 | tee -a data/networks/log.txt
+          bash networks/paladin/dump.sh data/networks/paladin
+      - name: Every reader guesses, and the guesses are saved before anything is opened
+        run: |
+          node networks/guess.mjs data/networks data/networks/guesses.json
+          bash networks/save.sh "Other networks: 120 rounds and every reader's guesses"
+      - name: Open the coins, count, and search every node for the balances
+        run: |
+          node networks/search.mjs data/networks data/networks/search.json
+          node networks/nodes.mjs data/networks data/networks/nodes.json
+          node networks/reveal.mjs | tee data/networks/table.txt
+          bash networks/save.sh "Other networks: results"
+      - name: If something stopped, keep the log
+        if: failure()
+        run: |
+          tail -c 20000 /tmp/canton-net/boot.log > data/networks/stopped.txt 2>/dev/null; tail -20 data/networks/log.txt >> data/networks/stopped.txt 2>/dev/null
+          bash networks/save.sh "Other networks: stopped early"
