@@ -16,3 +16,17 @@ paladin | sells everything 2 | balances as expected | the other bank's node has 
 paladin | sells everything 3 | balances as expected | the other bank's node has no balance | 
 paladin | holds its bonds in five pieces 1 | balances as expected | the other bank's node has no balance | 
 paladin | holds its bonds in five pieces 2 | balances as expected | the other bank's node has no balance | 
+paladin | holds its bonds in five pieces 3 | balances as expected | the other bank's node has no balance | 
+paladin | sells 1 bond 1 | balances as expected | the other bank's node has no balance | 
+paladin | sells 1 bond 2 | balances as expected | the other bank's node has no balance | 
+paladin | sells 1 bond 3 | balances as expected | the other bank's node has no balance | 
+paladin | sells 4,000 bonds 1 | balances as expected | the other bank's node has no balance | 
+paladin | sells 4,000 bonds 2 | balances as expected | the other bank's node has no balance | 
+paladin | sells 4,000 bonds 3 | balances as expected | the other bank's node has no balance | 
+paladin | buys instead of sells 1 | balances as expected | the other bank's node has no balance | 
+paladin | buys instead of sells 2 | balances as expected | the other bank's node has no balance | 
+paladin | buys instead of sells 3 | balances as expected | the other bank's node has no balance | 
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted LockNotActive("0x0af10916fbd2923a8c7916e63c58777a18297f0bcd60cdf5a28c3cf7bca21498")
+paladin | takes the bonds back 1 | balances as expected | the other bank's node has no balance | the sale is run after Bank A took its bonds back: refused (PD012216: Transaction reverted LockNotActive("0x0af10916fbd2923a8c7916e63c58777a18297f0bcd60cdf5a28c3cf7bca214)
+JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted LockNotActive("0x23cd623cd2f42f1ff600c0ec4ac3c3212d50bd832f040cdbfa46f4a12f626474")
+paladin | takes the bonds back 2 | balances as expected | the other bank's node has no balance | the sale is run after Bank A took its bonds back: refused (PD012216: Transaction reverted LockNotActive("0x23cd623cd2f42f1ff600c0ec4ac3c3212d50bd832f040cdbfa46f4a12f6264)

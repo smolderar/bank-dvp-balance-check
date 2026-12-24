@@ -604,5 +604,658 @@
   },
   "otherBankSaw": false,
   "file": "holds-its-bonds-in-five-pieces-2.json.gz"
+ },
+ {
+  "situation": "holds its bonds in five pieces",
+  "repeat": 3,
+  "at": "2026-12-24T21:24:25.192Z",
+  "before": {
+   "a": 42260814,
+   "b": 4107274748
+  },
+  "pieces": [
+   8447512,
+   8443921,
+   8438009,
+   8448466,
+   8482906
+  ],
+  "after": {
+   "a": 32260814,
+   "b": 3107274748
+  },
+  "expected": {
+   "a": 32260814,
+   "b": 3107274748
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {},
+  "tokens": {
+   "bonds": "0x46b7b9c84de9890d406f84b557134434dc4d52c5",
+   "cash": "0x1bbdf2712f8ce8a4213de1dd27b0ef39495ab99a"
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "issuer": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 10,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "holds-its-bonds-in-five-pieces-3.json.gz"
+ },
+ {
+  "situation": "sells 1 bond",
+  "repeat": 1,
+  "at": "2026-12-24T21:24:40.599Z",
+  "before": {
+   "a": 53903864,
+   "b": 5929575565
+  },
+  "after": {
+   "a": 52903864,
+   "b": 5829575565
+  },
+  "expected": {
+   "a": 52903864,
+   "b": 5829575565
+  },
+  "moves": [
+   1000000,
+   100000000
+  ],
+  "notes": {},
+  "tokens": {
+   "bonds": "0x1aba8da565befa84540e8b310d498e62545416d2",
+   "cash": "0xd3f0d744ba427bd20eeab9853b5eacf402d915ce"
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "issuer": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 10,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "sells-1-bond-1.json.gz"
+ },
+ {
+  "situation": "sells 1 bond",
+  "repeat": 2,
+  "at": "2026-12-24T21:24:55.790Z",
+  "before": {
+   "a": 41259833,
+   "b": 4712280764
+  },
+  "after": {
+   "a": 40259833,
+   "b": 4612280764
+  },
+  "expected": {
+   "a": 40259833,
+   "b": 4612280764
+  },
+  "moves": [
+   1000000,
+   100000000
+  ],
+  "notes": {},
+  "tokens": {
+   "bonds": "0xb020821aec6d0aba311427f4f89525053d76c701",
+   "cash": "0x51cc7777d5d5a60fbcc173caddcf549a9fd066e1"
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "issuer": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 10,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "sells-1-bond-2.json.gz"
+ },
+ {
+  "situation": "sells 1 bond",
+  "repeat": 3,
+  "at": "2026-12-24T21:25:11.069Z",
+  "before": {
+   "a": 48475818,
+   "b": 4833603635
+  },
+  "after": {
+   "a": 47475818,
+   "b": 4733603635
+  },
+  "expected": {
+   "a": 47475818,
+   "b": 4733603635
+  },
+  "moves": [
+   1000000,
+   100000000
+  ],
+  "notes": {},
+  "tokens": {
+   "bonds": "0xdb70710fd55f82c9eda4f9f0fae54c7129ce9036",
+   "cash": "0x979105693d6965232157a47800e81153c95496e9"
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "issuer": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 10,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "sells-1-bond-3.json.gz"
+ },
+ {
+  "situation": "sells 4,000 bonds",
+  "repeat": 1,
+  "at": "2026-12-24T21:25:26.364Z",
+  "before": {
+   "a": 4888923213,
+   "b": 425604428113
+  },
+  "after": {
+   "a": 888923213,
+   "b": 25604428113
+  },
+  "expected": {
+   "a": 888923213,
+   "b": 25604428113
+  },
+  "moves": [
+   4000000000,
+   400000000000
+  ],
+  "notes": {},
+  "tokens": {
+   "bonds": "0xe615c3ec0b73e98956190d161c5629756f06dc86",
+   "cash": "0x743351429ebd7b4e1771960f3d7ef0024a07b191"
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "issuer": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 10,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "sells-4-000-bonds-1.json.gz"
+ },
+ {
+  "situation": "sells 4,000 bonds",
+  "repeat": 2,
+  "at": "2026-12-24T21:25:41.641Z",
+  "before": {
+   "a": 4483711003,
+   "b": 480098733575
+  },
+  "after": {
+   "a": 483711003,
+   "b": 80098733575
+  },
+  "expected": {
+   "a": 483711003,
+   "b": 80098733575
+  },
+  "moves": [
+   4000000000,
+   400000000000
+  ],
+  "notes": {},
+  "tokens": {
+   "bonds": "0xe2e0e0c8ab211723aeb9e4568b218b7d03d36f44",
+   "cash": "0x5d27074b3399b2ffbacc3bdd2cf4e22cb638875c"
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "issuer": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 10,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "sells-4-000-bonds-2.json.gz"
+ },
+ {
+  "situation": "sells 4,000 bonds",
+  "repeat": 3,
+  "at": "2026-12-24T21:25:56.914Z",
+  "before": {
+   "a": 4725608529,
+   "b": 573977932061
+  },
+  "after": {
+   "a": 725608529,
+   "b": 173977932061
+  },
+  "expected": {
+   "a": 725608529,
+   "b": 173977932061
+  },
+  "moves": [
+   4000000000,
+   400000000000
+  ],
+  "notes": {},
+  "tokens": {
+   "bonds": "0xf41e07125286d81822c230d5256922df7d33fe9f",
+   "cash": "0x1eba1b8bbad69686801dfb4939ce4ba64b455b8a"
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "issuer": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 10,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "sells-4-000-bonds-3.json.gz"
+ },
+ {
+  "situation": "buys instead of sells",
+  "repeat": 1,
+  "at": "2026-12-24T21:26:12.198Z",
+  "before": {
+   "a": 4455441849,
+   "b": 52209393
+  },
+  "after": {
+   "a": 3455441849,
+   "b": 42209393
+  },
+  "expected": {
+   "a": 3455441849,
+   "b": 42209393
+  },
+  "moves": [
+   1000000000,
+   10000000
+  ],
+  "notes": {},
+  "tokens": {
+   "bonds": "0x8083c7ac72d3753bd85520e2cb8fec555f9a3057",
+   "cash": "0x55fae819bfc1d827a85922916a1835b542ce931e"
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "issuer": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankA": {
+    "records": 10,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "buys-instead-of-sells-1.json.gz"
+ },
+ {
+  "situation": "buys instead of sells",
+  "repeat": 2,
+  "at": "2026-12-24T21:26:28.554Z",
+  "before": {
+   "a": 4324760283,
+   "b": 48927986
+  },
+  "after": {
+   "a": 3324760283,
+   "b": 38927986
+  },
+  "expected": {
+   "a": 3324760283,
+   "b": 38927986
+  },
+  "moves": [
+   1000000000,
+   10000000
+  ],
+  "notes": {},
+  "tokens": {
+   "bonds": "0xb4cfa196981a6470583351ad05f7fc4142a27549",
+   "cash": "0x91ee9caa6cf48c23235a956d5dad02c52d2eebff"
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "issuer": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankA": {
+    "records": 10,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "buys-instead-of-sells-2.json.gz"
+ },
+ {
+  "situation": "buys instead of sells",
+  "repeat": 3,
+  "at": "2026-12-24T21:26:43.751Z",
+  "before": {
+   "a": 5133385177,
+   "b": 41237075
+  },
+  "after": {
+   "a": 4133385177,
+   "b": 31237075
+  },
+  "expected": {
+   "a": 4133385177,
+   "b": 31237075
+  },
+  "moves": [
+   1000000000,
+   10000000
+  ],
+  "notes": {},
+  "tokens": {
+   "bonds": "0x65d92a3f37884ce7e34fe9bc14fb09e5a7ff388a",
+   "cash": "0x8e867e53232701fe05b8ba6e1b8a46bb8fb4c34b"
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "issuer": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   },
+   "bankA": {
+    "records": 10,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "buys-instead-of-sells-3.json.gz"
+ },
+ {
+  "situation": "takes the bonds back",
+  "repeat": 1,
+  "at": "2026-12-24T21:27:00.058Z",
+  "before": {
+   "a": 45011514,
+   "b": 5777239576
+  },
+  "after": {
+   "a": 45011514,
+   "b": 5777239576
+  },
+  "expected": {
+   "a": 45011514,
+   "b": 5777239576
+  },
+  "moves": [
+   0,
+   0
+  ],
+  "notes": {
+   "the sale is run after Bank A took its bonds back": {
+    "refused": true,
+    "answer": "PD012216: Transaction reverted LockNotActive(\"0x0af10916fbd2923a8c7916e63c58777a18297f0bcd60cdf5a28c3cf7bca21498\") {\"code\":-32603,\"message\":\"PD012216: Transaction reverted LockNotActive(\"0x0af10916fbd2923a8c7916e63c58777a18297f0bcd60cdf5a28"
+   }
+  },
+  "tokens": {
+   "bonds": "0x5469607e070fa46e173ad8ceba4c3ea2b65b31ef",
+   "cash": "0xf02b2ca438d4458311558f807ad4361716d80d69"
+  },
+  "settled": false,
+  "asExpected": true,
+  "given": {
+   "issuer": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankA": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 6,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   }
+  },
+  "otherBankSaw": false,
+  "file": "takes-the-bonds-back-1.json.gz"
+ },
+ {
+  "situation": "takes the bonds back",
+  "repeat": 2,
+  "at": "2026-12-24T21:27:15.222Z",
+  "before": {
+   "a": 54822399,
+   "b": 5361575361
+  },
+  "after": {
+   "a": 54822399,
+   "b": 5361575361
+  },
+  "expected": {
+   "a": 54822399,
+   "b": 5361575361
+  },
+  "moves": [
+   0,
+   0
+  ],
+  "notes": {
+   "the sale is run after Bank A took its bonds back": {
+    "refused": true,
+    "answer": "PD012216: Transaction reverted LockNotActive(\"0x23cd623cd2f42f1ff600c0ec4ac3c3212d50bd832f040cdbfa46f4a12f626474\") {\"code\":-32603,\"message\":\"PD012216: Transaction reverted LockNotActive(\"0x23cd623cd2f42f1ff600c0ec4ac3c3212d50bd832f040cdbfa4"
+   }
+  },
+  "tokens": {
+   "bonds": "0xb3765976281451a6deaf5a1c240707cd521b94ce",
+   "cash": "0x89a94b7bd7cf025b4483fdcffab25b0a081f4296"
+  },
+  "settled": false,
+  "asExpected": true,
+  "given": {
+   "issuer": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankA": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 6,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": false
+   }
+  },
+  "otherBankSaw": false,
+  "file": "takes-the-bonds-back-2.json.gz"
  }
 ]
