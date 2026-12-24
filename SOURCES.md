@@ -47,6 +47,11 @@ Not on the page: which Rayls product each one uses.
 Read: 23 Dec 2026.  
 Live on testnet, with test tokens that have no value.
 
+**[Rayls: The auditor's view, a demo with sample data](https://enygma-testnet.rayls.com/auditor-demo/explorer?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar)**  
+Read: 23 Dec 2026.  
+"Sample data, no wallet. An auditor sees this for every shielded transaction, past ones included: who paid whom, and how much. It can't move or freeze funds." Next to each of the five sample payments it shows the payer's change.  
+Not on the page: a DvP.
+
 ## Canton
 
 **[Canton: Use cases](https://docs.canton.network/overview/understand/use-cases)**  
