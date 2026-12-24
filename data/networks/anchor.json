@@ -19,10 +19,10 @@
     "65d0f03364fa9636548a713fa405539e537973cac5761aba5b8dd7eacb5cb25b  networks/reveal.mjs",
     "8ff364e575819d204d4d2d6aa122fa3f4781b0ca54e028a543a791d0c5eb3c12  networks/save.sh",
     "839a1f9c26d740e22c1baf11f93569290fd7113bd9c7862a6ce1872e97fcadef  networks/search.mjs",
-    "568fda8de6c81cd0bf233b4e8936095f6a1ed6bd405d2d9cf2e329626e992306  the hidden random number (32 bytes)"
+    "3175a234cf2856f01b6b69ed341400e9abed069bfc4f6abccc75e16adc15602c  the hidden random number (32 bytes)"
   ],
-  "manifestSha256": "7e828bde034ccee9eeaffebabc52a598c643a488326e73202e69f2fed58289ad",
-  "tx": "0x833fc62a684f9398526118643b81cac0cfe10e670fefedd11ce624eb152e8562",
-  "block": 30083463,
-  "at": "2026-12-24T16:55:41Z"
+  "manifestSha256": "42f7b8cb2ea2f118faaf8569768ae4a251854022c937443528c5a3609dfd68c2",
+  "tx": "0x5c8e28b596442f63d64ba3bde8df29e34ad839fadfc55068c780c1dfe001fa2d",
+  "block": 30087830,
+  "at": "2026-12-24T17:35:29Z"
 }
