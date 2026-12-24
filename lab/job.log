@@ -5,3 +5,19 @@ paladin round 3 settled in 15 s; private states given to each node: issuer 16, b
 paladin round 4 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
 paladin round 5 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
 paladin round 6 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+Failed while waiting for receipt: e420afd9-46b1-4fe2-90ae-75e12a3f939f
+ERROR cash back: undefined ""
+
+real	3m36.179s
+user	0m4.011s
+sys	0m0.381s
+issuer: 1916696 bytes
+bankA: 655228 bytes
+bankB: 597945 bytes
+736K	/tmp/lab/paladin
+-rw-r--r-- 1 runner runner   6104 Dec 24 16:05 R05.json.gz
+-rw-r--r-- 1 runner runner   6096 Dec 24 16:05 R06.json.gz
+-rw-r--r-- 1 runner runner 143280 Dec 24 16:07 node-bankA.sql.gz
+-rw-r--r-- 1 runner runner 140212 Dec 24 16:07 node-bankB.sql.gz
+-rw-r--r-- 1 runner runner 412456 Dec 24 16:07 node-issuer.sql.gz
+exit 0
