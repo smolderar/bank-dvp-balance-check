@@ -1775,5 +1775,58 @@
   },
   "otherBankSaw": false,
   "file": "every-amount-2.json.gz"
+ },
+ {
+  "situation": "every amount",
+  "repeat": 3,
+  "at": "2026-12-24T21:30:12.923Z",
+  "before": {
+   "a": 3340980000,
+   "b": 3667910000
+  },
+  "after": {
+   "a": 3330980000,
+   "b": 2667910000
+  },
+  "expected": {
+   "a": 3330980000,
+   "b": 2667910000
+  },
+  "moves": [
+   10000000,
+   1000000000
+  ],
+  "notes": {},
+  "tokens": {
+   "bonds": "0x86535aacc5d4fb42a4fb5ee4f97d3e77d990a537",
+   "cash": "0xcbb89965da894d967fb03278a022ca35d60e5db0"
+  },
+  "settled": true,
+  "asExpected": true,
+  "given": {
+   "issuer": {
+    "records": 16,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankA": {
+    "records": 18,
+    "Bank A before": false,
+    "Bank A after": true,
+    "Bank B before": false,
+    "Bank B after": false
+   },
+   "bankB": {
+    "records": 10,
+    "Bank A before": false,
+    "Bank A after": false,
+    "Bank B before": false,
+    "Bank B after": true
+   }
+  },
+  "otherBankSaw": false,
+  "file": "every-amount-3.json.gz"
  }
 ]

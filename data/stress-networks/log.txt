@@ -43,3 +43,5 @@ JSON-RPC error from ptx_sendTransaction (200 OK) PD012216: Transaction reverted 
 paladin | price changes 3 | balances as expected | the other bank's node has no balance | the old sale is run after the new trade: refused (PD012216: Transaction reverted LockNotActive("0x1f8524fe75f7d843bb1baea5bb426b522407f0f1cad8ad79ce28c51c9f4327)
 paladin | every amount 1 | balances as expected | the other bank's node has no balance | 
 paladin | every amount 2 | balances as expected | the other bank's node has no balance | 
+paladin | every amount 3 | balances as expected | the other bank's node has no balance | 
+paladin: 33 trades or attempts saved
