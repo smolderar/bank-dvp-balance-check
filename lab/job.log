@@ -29,3 +29,7 @@ paladin round 20, try 1 stopped: cash locked: undefined
 paladin tokens: bonds 0x2440b90f3be8d2f42e3b94916413024ac954ab10, cash 0xf1e42263f1eda3295fe1dab5154cc3e2eca035f8, swap factory 0x44075717b97c043cf6cf9eabf138881a359d7d29
 paladin round 20 settled in 13 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
 paladin round 21 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 22 settled in 14 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 23 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 24 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
+paladin round 25 settled in 15 s; private states given to each node: issuer 16, bankA 18, bankB 10; public transactions 7
