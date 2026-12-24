@@ -1,1 +1,1 @@
-by-hand
+check-networks every-clue-networks check-networks:tamper figure
