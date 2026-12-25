@@ -38,6 +38,11 @@ Page date: updated 23 Dec 2026. Read: 23 Dec 2026.
 A Private Network settles "(DvP today, with PvP and FX as custom development)".  
 Not on the page: which institution settles bank-to-bank DvP.
 
+**[Rayls: The Rayls PQAI roadmap](https://www.rayls.com/blog/rayls-post-quantum-roadmap?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar)**  
+Page date: 23 Dec 2026. Read: 24 Dec 2026.  
+"Shielded payments move from Groth16 proofs on BN254 to hash-based post-quantum proofs." "Rayls Enygma will move to quantum-secure proofs before its mainnet launch". "The order of steps is set, but we aren't committing to dates."  
+Not on the page: anything new about who can read a trade.
+
 **[Rayls: High-level architecture](https://docs.rayls.com/docs/rayls-high-level-architecture?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar)**  
 Page date: modified 11 Nov 2026. Read: 23 Dec 2026.  
 Lists XP Inc., Núclea and AmFi as "In production".  
@@ -71,6 +76,11 @@ About version 1 (CIP-0056): "to show a receiver of a transfer the `TransactionFa
 Page date: 28 Oct 2026. Read: 23 Dec 2026.  
 "currently integrated with the Canton Network and DTCC's private Besu network"; "20 DTC Participants (clients) have signed agreements to access DTS".
 
+**[Canton 3.8.1](https://github.com/digital-asset/canton/releases/tag/v3.8.1)** and the **[test tokens and example trading apps](https://github.com/canton-network/splice/tree/c73201833f52b48d72a4e5daa8250818755f6dea/token-standard/examples)** from its repository  
+Release of 10 Dec 2026; Splice tag 0.11.0, commit c732018. Run: 24 Dec 2026, by `networks/canton`.  
+What the seller's node, the issuer's node and the venue's node got in one trade, and what the buyer's node didn't: `data/networks/canton-v1/R01.json.gz` and the other rounds.  
+Stress tests on both networks, 24 Dec 2026: `data/stress-networks`, played by `stress-networks`.
+
 ## Paladin and Project Agorá
 
 **[Paladin: Noto](https://lf-decentralized-trust-labs.github.io/paladin/head/architecture/noto)**, **[Zeto](https://lf-decentralized-trust-labs.github.io/paladin/head/architecture/zeto)** and the **[atomic swap tutorial](https://lf-decentralized-trust-labs.github.io/paladin/head/tutorials/atomic-swap)**  
@@ -79,8 +89,13 @@ Noto: "The notary checks that these states would be a valid expression of the re
 Not on the pages: what the counterparty sees of a balance. So I read the code:
 
 **[Paladin code: Noto transfer](https://github.com/LFDT-Paladin/paladin/blob/67b3c0cf35193a4baa56995d4d843f531d35beb9/domains/noto/internal/noto/handler_transfer_common.go#L69-L87)** and **[Zeto notes](https://github.com/LFDT-Paladin/paladin/blob/67b3c0cf35193a4baa56995d4d843f531d35beb9/domains/zeto/internal/zeto/fungible/states.go#L62)**  
-Commit 67b3c0c of LFDT-Paladin/paladin, 15 Dec 2026. Read, not run: 23 Dec 2026.  
+Commit 67b3c0c of LFDT-Paladin/paladin, 15 Dec 2026. Read: 23 Dec 2026.  
 Noto sends the paid note to `identityList{notaryID, senderID, fromID, toID}` and the remainder to `identityList{notaryID, senderID, fromID}`, without the receiver. Zeto sends each new note to `[]string{owner}`.
+
+**[Paladin 1.0.1-rc.2](https://github.com/LFDT-Paladin/paladin/releases/tag/v1.0.1-rc.2)**  
+Release of 16 Dec 2026. Run: 24 Dec 2026, by `networks/paladin`, with the three-node development network and the atomic swap of its tutorial, with a basic notary instead of private hooks.  
+How an entry becomes the hash on the public chain: `HashStruct` in `core/go/internal/statemgr/abi_schema.go` for Noto, `ZetoCoin.Hash` in `domains/zeto/pkg/types/states.go` for Zeto. `stress-networks/every-amount.mjs` rebuilds both; the hashes of what each bank kept were on the chain in all three trades.  
+The swap contract of the tutorial (`solidity/contracts/shared/Atom.sol`) has no deadline.
 
 **[SUERF: Privacy in wholesale cross-border payments: Assessing Project Agorá (Policy Note 420)](https://www.suerf.org/publications/suerf-policy-notes-and-briefs/privacy-in-wholesale-cross-border-payments-assessing-project-agora/)**  
 Page date: 10 Sep 2026. Read: 21 and 23 Dec 2026.  
@@ -100,6 +115,10 @@ Page date: 10 Nov 2026. Read: 23 Dec 2026.
 **[Prividium access model](https://docs.prividium.com/getting-started/introduction/access-model)**  
 Page date: no date shown. Read: 21 and 22 Dec 2026.  
 "Prividium denies access by default for ordinary users." "Filtered RPC methods return only data associated with the caller's wallets unless the caller has an elevated read permission in the relevant scope."
+
+**[Prividium's local version](https://github.com/matter-labs/local-prividium)**  
+Page date: no date shown. Read: 24 Dec 2026.  
+"Request access to our private docker registry before continuing with these instructions." So I couldn't run it.
 
 **[Ledger Insights: Prividium Connect launches](https://www.ledgerinsights.com/prividium-connect-launches-to-link-private-institutional-blockchains-without-a-bridge/)**  
 Page date: 10 Nov 2026. Read: 23 Dec 2026.  
