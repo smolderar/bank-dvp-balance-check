@@ -50,7 +50,7 @@ picture("1-cover", 900, "After a private trade the other bank can open the trade
     ["ZKsync Prividium", "live · Quant", ["the chain's operator"]],
     ["ERC-7984 tokens (Zama)", "live · code, checked on-chain", ["an observer, if the", "seller names one"]],
     ["CMTAT Confidential (Taurus)", "test networks · docs", ["observers the", "issuer registers"]],
-    ["Paladin, Zeto tokens", "open source · tested locally", ["nobody, in", "my test"]],
+    ["Paladin, Zeto tokens", "open source · tested locally", ["nobody,", "from the trade"]],
     ["Rayls Private Network", "in production · docs", ["the network", "operator"]],
     ["Rayls Enygma Public", "testnet pilot · docs", ["the designated", "auditor"]],
     ["Ordinary public token", "live · tested", ["everyone"], true],
@@ -197,13 +197,13 @@ if (RUNS.length) {
   const of = (p) => `${p[0]} of ${p[1]}`;
   const rows = [
     ["Ordinary public token", "my trades, Rayls testnet", [20, 20], ["everyone"]],
-    ["Canton, version 1", "token standard, local network", right("canton-v1", "bankB about Bank A"), ["the token's issuer", of(right("canton-v1", "registry about Bank A"))]],
-    ["Canton, version 2", "token standard, local network", right("canton-v2", "bankB about Bank A"), ["the token's issuer", of(right("canton-v2", "registry about Bank A"))]],
-    ["Paladin, Noto bonds", "local network", right("paladin", "bankB about Bank A"), ["the notary", of(right("paladin", "issuer about Bank A"))]],
-    ["Paladin, Zeto cash", "local network", right("paladin", "bankA about Bank B"), ["nobody,", "in my test"]],
+    ["Canton", "token standard 1, local", right("canton-v1", "bankB about Bank A"), ["the token's issuer", of(right("canton-v1", "registry about Bank A"))]],
+    ["Canton", "token standard 2, local", right("canton-v2", "bankB about Bank A"), ["the token's issuer", of(right("canton-v2", "registry about Bank A"))]],
+    ["Paladin, Noto bonds", "local", right("paladin", "bankB about Bank A"), ["the notary", of(right("paladin", "issuer about Bank A"))]],
+    ["Paladin, Zeto cash", "local", right("paladin", "bankA about Bank B"), ["nobody,", "from the trade"]],
     ["Rayls Enygma Public", "testnet pilot", [12, 20], ["the designated", "auditor (docs)"]],
   ];
-  const out = [heading(["Same trade, other network:", "who knows what is left?"], ["A script guessed a hidden balance from everything", "a node was given. A coin flip gets half of them right."])];
+  const out = [heading(["Same trade, other network:", "who knows what is left?"], ["A script guessed a hidden balance from what each", "reader could see. Luck: 22 to 38 of 60, 6 to 14 of 20."])];
   out.push(text(600, 350, ["The other bank", "guessed right"], 28, WHITE, 700, "middle"), text(870, 350, ["Who else", "can read it"], 28, WHITE, 700, "middle"));
   rows.forEach(([name, where, other, who], r) => {
     const y = 412 + r * 126;
@@ -211,7 +211,7 @@ if (RUNS.length) {
     out.push(text(70, y + 52, name, 34, WHITE, 700), text(70, y + 94, where, 27, GREY), text(600, y + 74, of(other), 42, r ? WHITE : YELLOW, 700, "middle"));
     out.push(text(870, y + (who.length > 1 ? 50 : 70), who, 32, r === 4 ? GREY : YELLOW, 700, "middle"));
   });
-  out.push(text(60, 1216, ["The seller's bonds; for Zeto the buyer's cash. Canton and", "Paladin: official test tokens, 24 December 2026 (UTC)."], 30, GREY));
+  out.push(text(60, 1216, ["The seller's bonds; for Zeto the buyer's cash. Canton and", "Paladin: my local test networks, 24 December 2026 (UTC)."], 30, GREY));
   picture("10-other-networks", 1290, "The other bank guessed a hidden balance no better than luck on Canton, Paladin and Rayls; the token's issuer on Canton and the notary of Paladin's Noto bonds knew it every time", out);
 }
 
