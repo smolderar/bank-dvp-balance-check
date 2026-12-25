@@ -1,8 +1,10 @@
 # How can two banks settle tokenized assets on-chain without revealing their balances to each other?
 
-Two banks can settle tokenized assets on-chain without revealing their balances to each other by swapping both sides in one atomic trade (delivery versus payment, or DvP) on a network that shares the terms of the trade but not the balances. Canton, Paladin, ZKsync Prividium and Rayls each hide trades from outsiders in their own way; in my 28 private test trades on Rayls' [Enygma Public testnet pilot](https://docs.rayls.com/docs/try-enygma-public-on-testnet?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar), the other bank could open the terms, but not what the seller had left. The designated auditor can read both sides, according to [Rayls](https://www.rayls.com/blog/rayls-enygma-dvp-testnet?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar).
+Two banks can settle tokenized assets on-chain without revealing their balances to each other by swapping both sides in one atomic trade (delivery versus payment, or DvP) on a network that shares the terms of the trade but not the balances. Canton, Paladin, ZKsync Prividium and Rayls each offer that in their own way; in my test trades on local networks of Canton and Paladin and on Rayls' [Enygma Public testnet pilot](https://docs.rayls.com/docs/try-enygma-public-on-testnet?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar), the other bank could read the terms, but not what the seller had left. By design, others can often read it too: on Enygma Public, the designated auditor, according to [Rayls](https://www.rayls.com/blog/rayls-enygma-dvp-testnet?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar).
 
-Most pages I read say what the public can see. I wanted to know what the *other bank* can see, so I tested that on 21 and 22 December 2026 (UTC). This page has the answer, the data and the scripts.
+Most pages I read say what the public can see. I wanted to know what the *other bank* can see, so I tested that on Rayls on 21 and 22 December 2026 (UTC), and on Canton and Paladin on 24 December. This page has the answer, the data and the scripts.
+
+The same answer is also an [article with all ten pictures](https://medium.com/@halfgamerar/how-can-two-banks-settle-tokenized-assets-on-chain-without-revealing-their-balances-to-each-other-d5d9569d015f) and a [video of four and a half minutes](https://www.youtube.com/watch?v=XmfcJnYJAso).
 
 ## What I found
 
@@ -17,7 +19,47 @@ I made two test banks trade 10 test bonds for 1,000 test cash, 28 times. Before 
 
 Pure chance gives 10 of 20, and 6 to 14 is the 95% chance range. So the private trades told the script no more than luck would, and the public trades gave the balance away every time.
 
-Five more results:
+### The same test on Canton and Paladin
+
+<img src="data/pictures/10-other-networks.png" width="560" alt="Table. How often each reader guessed a hidden balance right. Ordinary public token: the other bank 20 of 20. Canton, token standard version 1: the other bank 26 of 60, the token's issuer 60 of 60. Canton, version 2: the other bank 37 of 60, the token's issuer 60 of 60. Paladin, Noto bonds: the other bank 30 of 60, the notary 60 of 60. Paladin, Zeto cash: the other bank 25 of 60, the trade told nobody else. Rayls Enygma Public: the other bank 12 of 20; the designated auditor can read it (docs).">
+
+On local networks, the script read as each node in turn, with the numbers in everything the network sent to it during the trade (identifiers and clock times left out). 40 trades each on Canton's token standard version 1, on version 2 and with Paladin's atomic swap, in three runs on fresh machines: 360 trades. 20 trades of each set of 40 were practice and 20 were scored, so every guess below is out of 60. A coin flip gets 30, and 22 to 38 is the 95% range.
+
+| Balance of | The other bank guessed right | Found on its node | Who else could read it |
+|---|---|---|---|
+| Canton, standard version 1, the seller | 26 of 60 | 0 of 120 | The token's issuer: 60 of 60, found after 120 of 120 trades |
+| Canton, standard version 1, the buyer | 29 of 60 | 0 of 120 | The token's issuer: 60 of 60, found after 120 of 120 trades |
+| Canton, standard version 2, the seller | 37 of 60 | 0 of 120 | The token's issuer: 60 of 60, found after 120 of 120 trades |
+| Canton, standard version 2, the buyer | 34 of 60 | 0 of 120 | The token's issuer: 60 of 60, found after 120 of 120 trades |
+| Paladin, the seller of Noto bonds | 30 of 60 | 0 of 120 | The notary, here also the issuer: 60 of 60, found after 120 of 120 trades |
+| Paladin, the buyer with Zeto cash | 25 of 60 | 0 of 120 | Nobody: the issuer got nothing about the cash in the trade and guessed 26 of 60 |
+
+"Found" means that a search went through what the node holds after all trades (every transaction Canton's node API shows, or a dump of Paladin's whole database) and found what the bank had left. Amounts that were never used were never found.
+
+Why the other bank gets nothing on Canton, even with version 1: the seller first sets exactly 10 bonds aside, and its node, the issuer's and the venue's get that step, the buyer's doesn't. The venue sees the 10 and not the rest. On Paladin the notary also gets the remainder of a Noto trade; a Zeto remainder went only to its owner.
+
+The trading venue on Canton guessed 30 to 37 of 60, somebody who only reads Paladin's public transactions 31 and 32 of 60, and Canton sent the uninvolved bank nothing. One thing to know if you open the data: the database of Paladin's issuer does hold 112 of the 120 amounts of Zeto cash that were left, and all 120 from before the trades, but from my set-up, not from a trade. Between two rounds Bank B hands its test cash back to the issuer, and the issuer hands out the next amount.
+
+After trial rounds with other coins I had planned one run, and I repeated it for good measure. In run 2, two readers got 15 of 20: the other bank on Canton's version 2, and somebody who only reads Paladin's public transactions. For a score of 15 to 17 the plan asks for 20 more rounds, so there is a third run, in which those two got 8 and 7. The first 15 has a simple reason: the clue the script had picked made it answer "large" 20 times out of 20, and 15 of the 20 coins were large. A second look at every clue over all 120 rounds is in [`data/networks-every-clue.json`](https://github.com/smolderar/bank-dvp-balance-check/blob/2effbab00ef513a76398fc0dbcfda95bdd29a841/data/networks-every-clue.json): for the 11 readers who were given the balance, one clue sorts every round. For the other 13, reshuffled coins did as well as the best clue 4.5% to 99.3% of the time. The 4.5% is the trading venue on Canton's version 1, not the other bank; with 13 readers, one that low is no surprise.
+
+### What happens when a trade on Canton or Paladin goes wrong?
+
+The coin test always plays the same good trade. So I also played 99 trades and attempts, most of which go wrong or look odd: eleven situations three times each on Canton 1, Canton 2 and Paladin, with random balances ([plan](https://github.com/smolderar/bank-dvp-balance-check/blob/73dcde4c913034512536b66e261b848953a91e06/PLAN-ADDENDUM-7.md), locked with a [hash on the Rayls testnet](https://testnet-explorer.rayls.com/tx/0xb7553fe2e2fce91b04a1a1e9929d2edff122cc15e0838501b0a39aeb82d12057) before the run). The other bank's node held none of the balances, neither in the records of a situation nor in the whole node at the end. (The search of the whole node leaves out the "every amount" trades: their balances have only two decimals and could turn up by accident. A balance that is zero or equals the trade is left out too, as when Bank A sells everything: that number is the trade itself, so finding it would show nothing.)
+
+| Situation | What happened |
+|---|---|
+| Bank A sells 1 bond, 4,000 bonds or everything it has, or holds its bonds in five pieces | Settled. Bank B's node got the same kinds of records as in a normal trade |
+| Bank A buys instead of selling, or the banks pay each other straight from a larger holding | Settled. The receiver's node got the payment, not what was left |
+| Bank A takes its bonds back before the settlement (on Paladin, before handing them to the swap contract) | It had all of them again, and settling after that was refused |
+| The deadline passes (Canton; Paladin's swap has none) | The late settlement was refused, and both banks took their tokens back |
+| Bank B holds 300 to 500 and owes 1,000 | Refused on Bank B's own node. Bank A's node got nothing from that try. On Canton 2 the venue's node got Bank B's step for receiving the bonds, not its balance |
+| The price drops to 900 | The old terms were refused, the new trade settled |
+| Somebody settles too early, or twice | Refused |
+| The other bank tries every amount from 0.00 to 6,000.00 against the hashes on Paladin's public chain, with every secret number it was given | 18,000,030 tries in 3 trades, no match. With the owner's own secret number the search found the amount each time |
+
+Paladin's public chain does show some things, for example how many entries a trade uses. A normal trade took 10,620 bytes of calls and events, for 1, 10 or 4,000 bonds. With nothing left over it was 64 bytes shorter, with five pieces 256 bytes longer. The amounts don't show. I didn't play these two cases on Enygma Public.
+
+### Five more results
 
 - **Who can open the messages.** 336 sealed messages from the 28 trades, each tried with three keys. Bank B's key opened what it was offered, what it had to pay, where to pay, and its own change. Bank A's change opened only with Bank A's key. An uninvolved Bank C opened none.
 - **Trying every amount.** Bank B knows how a balance is hashed, so in the last trade I let it try all 600,001 amounts from 0.00 to 6,000.00 with the six salts it was given and with none: 4,200,007 tries, no match. With Bank A's own salt, the same search found the 35.55 bonds Bank A had left.
@@ -82,19 +124,19 @@ One run each, on the same testnet, except two that I set up again and repeated: 
 
 If you sell 10 bonds out of 45.55, the other 35.55 come back to you as a new entry. Whoever can open that entry sees what you have left. So I looked for one thing in each design: who can open the change?
 
-| Design | Status, 23 December 2026 | Who else can open what you have left | How I know |
+| Design | Status, 24 December 2026 | Who else can open what you have left | How I know |
 |---|---|---|---|
-| Canton (each party sees its own share) | Live. DTCC's tokenization service, [launched on 28 October 2026](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live), is integrated with it | [Your validator](https://docs.canton.network/appdev/deep-dives/privacy-model) and the token's registry. In version 1 of the token standard, sender, receiver and executor "see all consequences of the settlement", and to show a receiver a transfer event "one would also have to show them the input holding pre-split". Version 2, approved on 12 June 2026, gives tokens finer control | [CIP-0112](https://github.com/canton-foundation/cips/blob/9024f6398a2d5255eb169aa861c791766429bf84/cip-0112/cip-0112.md), [docs](https://docs.canton.network/overview/understand/use-cases) |
-| Paladin, Noto tokens (a notary checks each move) | In the prototype of Project Agorá. Agorá ran a [real-value test](https://www.bis.org/project/agora) of about CHF 800,000 in July 2026, "not designed to test the privacy properties" ([SUERF](https://www.suerf.org/publications/suerf-policy-notes-and-briefs/privacy-in-wholesale-cross-border-payments-assessing-project-agora/)) | The notary. The change isn't sent to the receiver | [Code](https://github.com/LFDT-Paladin/paladin/blob/67b3c0cf35193a4baa56995d4d843f531d35beb9/domains/noto/internal/noto/handler_transfer_common.go#L69-L87), [SUERF](https://www.suerf.org/publications/suerf-policy-notes-and-briefs/privacy-in-wholesale-cross-border-payments-assessing-project-agora/) |
+| Canton (each party sees its own share) | Live. DTCC's tokenization service, [launched on 28 October 2026](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live), is integrated with it | [Your validator](https://docs.canton.network/appdev/deep-dives/privacy-model) and the registry of the token's issuer. In version 1 of the token standard, sender, receiver and executor "see all consequences of the settlement"; version 2, approved on 12 June 2026, gives tokens finer control. In my test neither version sent the change to the other bank | [CIP-0112](https://github.com/canton-foundation/cips/blob/9024f6398a2d5255eb169aa861c791766429bf84/cip-0112/cip-0112.md), [docs](https://docs.canton.network/overview/understand/use-cases), tested locally |
+| Paladin, Noto tokens (a notary checks each move) | In the prototype of Project Agorá. Agorá ran a [real-value test](https://www.bis.org/project/agora) of about CHF 800,000 in July 2026, "not designed to test the privacy properties" ([SUERF](https://www.suerf.org/publications/suerf-policy-notes-and-briefs/privacy-in-wholesale-cross-border-payments-assessing-project-agora/)) | The notary. The change isn't sent to the receiver | [Code](https://github.com/LFDT-Paladin/paladin/blob/67b3c0cf35193a4baa56995d4d843f531d35beb9/domains/noto/internal/noto/handler_transfer_common.go#L69-L87), [SUERF](https://www.suerf.org/publications/suerf-policy-notes-and-briefs/privacy-in-wholesale-cross-border-payments-assessing-project-agora/), tested locally |
 | ZKsync Prividium (one operator runs the chain) | Live. [Prividium Connect](https://prividium.com/newsroom/introducing-prividium-connect) launched on mainnet on 10 November 2026 | The operator, which "can still read every balance" on its chain ([Quant](https://quant.network/perspectives/what-privacy-really-means-for-tokenised-money/)). Counterparties get what the trade needs, "while other balances, positions and client records remain private" | [ZKsync](https://prividium.com/newsroom/introducing-prividium-connect), [docs](https://docs.prividium.com/getting-started/introduction/access-model) |
 | ERC-7984 tokens on Zama (encrypted balances) | [Live on Ethereum](https://www.zama.org/post/erc-7984-the-confidential-token-standard-explained) | An [observer](https://github.com/OpenZeppelin/openzeppelin-confidential-contracts/blob/9e108ffcb611f24d706c1785cf943936f0ad775c/contracts/token/ERC7984/extensions/ERC7984ObserverAccess.sol), if the owner names one. A group of nodes does the decrypting: "Nobody, unless enough trustees collude" ([Quant](https://quant.network/perspectives/what-privacy-really-means-for-tokenised-money/)) | [Code](https://github.com/OpenZeppelin/openzeppelin-confidential-contracts/blob/9e108ffcb611f24d706c1785cf943936f0ad775c/contracts/token/ERC7984/ERC7984.sol#L392-L413), checked on-chain (below) |
 | CMTAT Confidential, Taurus (encrypted balances) | [Test networks and pilots](https://www.taurushq.com/security/privacy-enabled-tokenization/) | Observers the issuer registers | [Taurus](https://www.taurushq.com/security/privacy-enabled-tokenization/) |
-| Paladin, Zeto tokens (zero-knowledge notes) | Open source | Nobody, in the code I read: each new note goes only to its owner | [Code](https://github.com/LFDT-Paladin/paladin/blob/67b3c0cf35193a4baa56995d4d843f531d35beb9/domains/zeto/internal/zeto/fungible/states.go#L62) |
+| Paladin, Zeto tokens (zero-knowledge notes) | Open source | Nobody, from the trade and in the code: each new note goes only to its owner | [Code](https://github.com/LFDT-Paladin/paladin/blob/67b3c0cf35193a4baa56995d4d843f531d35beb9/domains/zeto/internal/zeto/fungible/states.go#L62), tested locally |
 | Rayls Private Network (zero-knowledge notes) | [In production](https://www.rayls.com/what-is-rayls?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar) | The network operator, for what crosses the Hub. A participant can't see "The other participants' messages and balances" | [Docs](https://docs.rayls.com/docs/enygma-privacy-and-auditing?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar); the operator's view of the terms tested locally |
 | Rayls Enygma Public (zero-knowledge notes) | Testnet pilot | The [designated auditor](https://docs.rayls.com/docs/enygma-public-who-sees-what?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar) | [Docs](https://docs.rayls.com/docs/how-enygma-public-works?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar); tested that Bank B can't |
 | Ordinary public token | Live | Everyone | Tested: 20 of 20 |
 
-I read the code and specs on 23 December 2026 at pinned commits; I didn't run Canton, Paladin or Prividium. [Quant's overview](https://quant.network/perspectives/what-privacy-really-means-for-tokenised-money/) of 6 November 2026 sorts such schemes by where the trust sits, and puts Rayls Enygma next to Aztec, Zeto and Zcash, under mathematics. It doesn't mention the designated auditor.
+I read the code and specs on 23 December 2026 at pinned commits and ran Canton and Paladin on 24 December. I didn't run Prividium: the images for its local version need [a login from Matter Labs](https://github.com/matter-labs/local-prividium). [Quant's overview](https://quant.network/perspectives/what-privacy-really-means-for-tokenised-money/) of 6 November 2026 sorts such schemes by where the trust sits, and puts Rayls Enygma next to Aztec, Zeto and Zcash, under mathematics. It doesn't mention the designated auditor.
 
 Atomic doesn't mean private, by the way. Solana's [DvP program](https://solana.com/developers/docs/defi/dvp-program) settles both legs in one transaction on mainnet, and its docs say "[A trade settled onchain is public by default](https://solana.com/developers/docs/defi/confidential-settlement)", then list ways to hide parts of it.
 
@@ -143,7 +185,7 @@ My answers for Rayls after these tests:
 
 ## FAQ
 
-**Can the other bank see my balance in an on-chain DvP?** With public token balances, yes: anyone can read it. In my private test trades on Rayls, the other bank opened the terms and its own change, and nothing about what was left.
+**Can the other bank see my balance in an on-chain DvP?** With public token balances, yes: anyone can read it. In my private test trades on Rayls and on local networks of Canton and Paladin, the other bank got the terms and its own change, and nothing about what was left.
 
 **What is atomic DvP?** Delivery versus payment in one step: the asset and the cash move together, or neither moves.
 
@@ -165,9 +207,13 @@ npx playwright install chromium   # only for the full check and the pictures
 node src/check.mjs offline   # re-derives every score from the saved rounds
 node src/check.mjs           # also re-reads every transaction from the testnet
 node src/check-local.mjs     # the local Private Network runs
+node src/check-networks.mjs  # Canton and Paladin
+node src/check-stress-networks.mjs  # their stress tests
 ```
 
-The last full run on a fresh GitHub runner passed 43 of 43 checks (22 December 2026, 08:16 UTC); the check of the local networks passed 14 of 14. `src/tamper.mjs` changes copies of the results on purpose; the checker caught all 7 changed copies.
+To play the trades on Canton and Paladin yourself, follow `.github/workflows/networks.yml`: it downloads both networks, plays 120 trades and scores them in about 40 minutes on a free GitHub runner. `.github/workflows/stress-networks.yml` plays the stress tests in about 75 minutes. Both first lock the plan on the Rayls testnet, so they need a funded testnet key as the secret `TESTNET_SENDER_KEY`.
+
+The last full run on a fresh GitHub runner passed 43 of 43 checks (22 December 2026, 08:16 UTC); the check of the local Rayls networks passed 14 of 14. The one for Canton and Paladin passed 54 of 54 on 24 December, and caught 5 of 5 changed copies; the one for their stress tests passed 39 of 39 and caught 4 of 4. `src/tamper.mjs` changes copies of the results on purpose; the checker caught all 7 changed copies.
 
 | Claim | File |
 |---|---|
@@ -179,25 +225,30 @@ The last full run on a fresh GitHub runner passed 43 of 43 checks (22 December 2
 | Trades that don't go to plan | `data/stress.json` |
 | Two live encrypted tokens | `data/encrypted-1.json`, `data/encrypted-2.json` |
 | Local Private Network, member and operator view | `local/run-1` to `run-3`, `local/operator-view` |
-| Plan and its additions | `PLAN.md`, `PLAN-ADDENDUM.md` to `-5.md`, `local/PLAN-LOCAL.md` |
+| Canton and Paladin: rounds, guesses, searches, results | `data/networks-run-1`, `data/networks-run-2`, `data/networks` (run 3), scripts in `networks` |
+| Canton and Paladin: every clue over all rounds | `data/networks-every-clue.json` |
+| Canton and Paladin: stress tests, every record | `data/stress-networks` (the last trial before it: `data/stress-trial`), scripts in `stress-networks` |
+| Plan and its additions | `PLAN.md`, `PLAN-ADDENDUM.md` to `-7.md`, `local/PLAN-LOCAL.md` |
 | Pictures | `data/pictures`, drawn by `src/figure.mjs` |
 
 ## Scope
 
 - Test tokens on a public testnet, and throwaway local networks. All banks are my own test accounts, run by script.
 - "Settled" here means that both test tokens moved in one transaction, not legal settlement.
+- Canton and Paladin ran as development networks on one machine, with the test tokens and example flows from their own repositories. On Paladin the bonds are a Noto token with a basic notary (its tutorial adds private hooks), and the cash is Zeto_Anon, one of several Zeto tokens. An app that settles in another way could show more. The stress tests were played three times each, and no node was switched off in the middle of a trade. I didn't read the records of Canton's synchronizer, which carries the encrypted messages.
 - The coin test covers one trade size and two balance ranges per bank. It shows that this script found no clue, with planted clues as a control; it is not a security proof or an audit.
 - With clues planted on purpose, the script caught one extra byte of data and a 100,000 gas difference. It missed 1,000 and 10,000 gas, because gas varies more than that from trade to trade.
+- In my Paladin set-up a step sometimes stopped, mostly because its receipt never came. I played 14 of the 120 rounds again from the start, with new tokens and the same coins; the logs say which.
 - For Bank A, the clue the script picked in practice gave the same answer in all 20 scored rounds. So I also tried every clue over all 28 rounds, one by one and all together. Neither did better than reshuffled coins.
 - Rounds 8 to 22 and 24 to 28 ran with a revised set-up script after two stops; `PLAN-ADDENDUM-2.md` says what changed and why.
-- This is about what the other bank can read, not about the proof system. Rayls says it "is moving Enygma's proofs off BN254 and will share an update in early 2027" ([editor's note, 7 December 2026](https://www.rayls.com/blog/rayls-enygma-dvp-testnet?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar)).
+- This is about what the other bank can read, not about the proof system. Enygma's testnet proofs use the BN254 curve; Rayls says Enygma "will move to quantum-secure proofs before its mainnet launch", without committing to dates ([roadmap, 23 December 2026](https://www.rayls.com/blog/rayls-post-quantum-roadmap?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar)).
 - The auditor's view on Enygma Public comes from the Rayls blog and docs. I tested the operator's view on a local Private Network only.
 
 ## Sources
 
-Read between 21 and 23 December 2026. The full list with quotes is in [SOURCES.md](SOURCES.md).
+Read between 21 and 24 December 2026. The full list with quotes is in [SOURCES.md](SOURCES.md).
 
-- [DvP on the Rayls Enygma Public testnet](https://www.rayls.com/blog/rayls-enygma-dvp-testnet?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar), Rayls, 27 November 2026; [What is Rayls](https://www.rayls.com/what-is-rayls?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar), 23 December 2026
+- [DvP on the Rayls Enygma Public testnet](https://www.rayls.com/blog/rayls-enygma-dvp-testnet?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar), Rayls, 27 November 2026; [What is Rayls](https://www.rayls.com/what-is-rayls?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar), 23 December 2026; [Post-quantum roadmap](https://www.rayls.com/blog/rayls-post-quantum-roadmap?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar), 23 December 2026
 - [How Enygma Public works](https://docs.rayls.com/docs/how-enygma-public-works?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar), [Who sees what in Enygma Public](https://docs.rayls.com/docs/enygma-public-who-sees-what?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar), [Private DvP with Enygma](https://docs.rayls.com/docs/enygma-private-dvp?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar), [Privacy and auditing](https://docs.rayls.com/docs/enygma-privacy-and-auditing?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=smolderar), Rayls docs
 - [Use cases](https://docs.canton.network/overview/understand/use-cases) and [privacy model](https://docs.canton.network/appdev/deep-dives/privacy-model), Canton docs; [CIP-0112](https://github.com/canton-foundation/cips/blob/9024f6398a2d5255eb169aa861c791766429bf84/cip-0112/cip-0112.md), Canton token standard version 2, 12 June 2026
 - [Tokenization service goes live](https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live), DTCC, 28 October 2026
