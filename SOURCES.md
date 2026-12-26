@@ -83,7 +83,7 @@ Stress tests on both networks, 24 Dec 2026: `data/stress-networks`, played by `s
 
 ## Paladin and Project Agorá
 
-**[Paladin: Noto](https://lf-decentralized-trust-labs.github.io/paladin/head/architecture/noto)**, **[Zeto](https://lf-decentralized-trust-labs.github.io/paladin/head/architecture/zeto)** and the **[atomic swap tutorial](https://lf-decentralized-trust-labs.github.io/paladin/head/tutorials/atomic-swap)**  
+**[Paladin: Noto](https://lfdt-paladin.github.io/paladin/head/architecture/noto)**, **[Zeto](https://lfdt-paladin.github.io/paladin/head/architecture/zeto)** and the **[atomic swap tutorial](https://lfdt-paladin.github.io/paladin/head/tutorials/atomic-swap)**  
 Page date: no date shown. Read: 21 Dec 2026.  
 Noto: "The notary checks that these states would be a valid expression of the requested operation". Zeto: "an account's balance is not known by querying the smart contract". Tutorial: "Either both transfers complete successfully, or neither does."  
 Not on the pages: what the counterparty sees of a balance. So I read the code:
