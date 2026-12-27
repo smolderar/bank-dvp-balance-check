@@ -169,6 +169,14 @@ Page date: no date shown. Read: 23 Dec 2026.
 Read: 23 Dec 2026.  
 "ERC-7573 itself hides no amounts, identities, or timing."
 
+**[Ethereum Foundation: a security warning about the BN254 curve](https://blog.ethereum.org/2026/12/06/bn254-security-warning)**  
+Justin Drake and Antonio Sanso, 6 Dec 2026. Read: 26 Dec 2026.  
+"BN254 should now be treated as insecure, including against classical, non-quantum attackers."
+
+**[Paladin: README with a note on BN254](https://github.com/LFDT-Paladin/paladin/blob/67b3c0cf35193a4baa56995d4d843f531d35beb9/README.md)**  
+Commit 67b3c0c, 15 Dec 2026. Read: 26 Dec 2026.  
+Lists its Zeto tokens as "potentially affected" and its Noto tokens as "not affected".
+
 **[NIST: FIPS 203](https://csrc.nist.gov/pubs/fips/203/final)**, ML-KEM, 13 Aug 2024. Read: 23 Dec 2026.
 
 **[Bundesbank, MAS: Project Simbolon report](https://www.mas.gov.sg/-/media/mas-media-library/development/fintech/project-simbolon/project-simbolon-report.pdf)**  
